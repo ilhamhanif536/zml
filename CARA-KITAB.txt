@@ -1,0 +1,14 @@
+KITAB — kitab.zml.ai.id
+========================
+1) unzip -qo zml-kitab.zip
+2) git add -A && git commit -m "situs kitab" && git push
+3) Cloudflare: Pages -> Create -> Connect to Git -> repo zml
+   Project name ............. kitab-situs
+   Production branch ........ main
+   Framework preset ......... None
+   Build command ............ (kosongkan)
+   Build output directory ... sites/kitab
+4) Custom domains -> kitab.zml.ai.id -> Activate
+
+Catatan: PDF belum diunggah. Tautan PDF otomatis berlabel "belum diunggah".
+Situs tetap tampil normal. R2 menyusul.

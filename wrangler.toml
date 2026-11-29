@@ -1,0 +1,12 @@
+# Cloudflare Pages — satu file, dua situs.
+name = "kitab-situs"
+compatibility_date = "2026-11-01"
+
+# R2 dipakai BELAKANGAN (setelah PDF diunggah).
+# Blok di bawah sengaja dikomentari supaya build Pages tidak gagal
+# saat bucket zml-arsip belum ada. Aktifkan dgn menghapus tanda #.
+#
+# [[r2_buckets]]
+# binding = "PUSTAKA"
+# bucket_name = "zml-arsip"
+# preview_bucket_name = "zml-arsip"

@@ -1,0 +1,1145 @@
+{
+ "01": {
+  "folder": "01_Tema-Mayor-1",
+  "tema": "Konsep Dasar dan Filosofi Halal dalam Keluarga Muslim",
+  "sitasi": [
+   {
+    "kode": "01",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Kitab Adab al-Akl (etika makan)",
+    "keyword": "آداب الأكل",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "02",
+    "kitab": "Al-Muwafaqat fi Ushul asy-Syariah",
+    "penulis": "Imam Asy-Syatibi",
+    "bagian": "Hifzh al-Nafs (perlindungan jiwa)",
+    "keyword": "حفظ النفس",
+    "folder_pustaka": "02_Al-Muwafaqat",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    ]
+   },
+   {
+    "kode": "03",
+    "kitab": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+    "penulis": "Imam Al-Qurthubi",
+    "bagian": "Tafsir QS. Al-Baqarah: 168 (Halalan Thayyiban)",
+    "keyword": "حلالا طيبا",
+    "folder_pustaka": "03_Tafsir-Al-Qurthubi",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    ]
+   },
+   {
+    "kode": "04",
+    "kitab": "Bidayatul Hidayah",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bab Adab al-Ma'isyah (etika kehidupan)",
+    "keyword": "آداب المعيشة",
+    "folder_pustaka": "04_Bidayatul-Hidayah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/04_Bidayatul-Hidayah/Bidayatul-Hidayah_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "05",
+    "kitab": "Al-Fiqh al-Manhaji",
+    "penulis": "Mustafa al-Khin, Mustafa al-Bugha, Ali asy-Syarbaji",
+    "bagian": "Bab Al-Ath'imah (makanan)",
+    "keyword": "الأطعمة",
+    "folder_pustaka": "05_Al-Fiqh-al-Manhaji",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-1.pdf",
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-2.pdf",
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-3.pdf"
+    ]
+   }
+  ]
+ },
+ "02": {
+  "folder": "02_Tema-Mayor-2",
+  "tema": "Peran Literasi Halal Keluarga dalam Pengambilan Keputusan Konsumsi",
+  "sitasi": [
+   {
+    "kode": "11",
+    "kitab": "Ta'lim al-Muta'allim Thariq at-Ta'allum",
+    "penulis": "Syaikh Az-Zarnuji",
+    "bagian": "Pentingnya Wara' dalam mencari ilmu",
+    "keyword": "الورع",
+    "folder_pustaka": "06_Talim-al-Mutaallim",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/06_Talim-al-Mutaallim/Talim-al-Mutaallim_Az-Zarnuji.pdf"
+    ]
+   },
+   {
+    "kode": "12",
+    "kitab": "Minhajul 'Abidin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bab Al-'Awa'iq — rintangan dari makanan haram/syubhat",
+    "keyword": "العوائق",
+    "folder_pustaka": "07_Minhajul-Abidin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "13",
+    "kitab": "Al-Halal wa al-Haram fi al-Islam",
+    "penulis": "Yusuf Al-Qardhawi",
+    "bagian": "Bab Syubhat",
+    "keyword": "الشبهات",
+    "folder_pustaka": "08_Al-Halal-wa-al-Haram",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/08_Al-Halal-wa-al-Haram/Al-Halal-wa-al-Haram_Al-Qardhawi.pdf"
+    ]
+   },
+   {
+    "kode": "14",
+    "kitab": "Fathul Qarib al-Mujib",
+    "penulis": "Ibnu Qasim Al-Ghazzi",
+    "bagian": "Bab Al-Ath'imah (makanan)",
+    "keyword": "الأطعمة",
+    "folder_pustaka": "09_Fathul-Qarib",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/09_Fathul-Qarib/Fathul-Qarib_Ibnu-Qasim.pdf"
+    ]
+   },
+   {
+    "kode": "15",
+    "kitab": "Al-Adab al-Mufrad",
+    "penulis": "Imam Al-Bukhari",
+    "bagian": "Hadits tentang tanggung jawab keluarga",
+    "keyword": "كلكم راع",
+    "folder_pustaka": "10_Al-Adab-al-Mufrad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/10_Al-Adab-al-Mufrad/Al-Adab-al-Mufrad_Imam-Bukhari.pdf"
+    ]
+   }
+  ]
+ },
+ "03": {
+  "folder": "03_Tema-Mayor-3",
+  "tema": "Implementasi Kepatuhan Syariah & Halal Lifestyle dalam Rumah Tangga",
+  "sitasi": [
+   {
+    "kode": "21",
+    "kitab": "Minhajul 'Abidin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Konsep Al-Ihtiyat (kehati-hatian)",
+    "keyword": "الاحتياط",
+    "folder_pustaka": "07_Minhajul-Abidin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "22",
+    "kitab": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+    "penulis": "Imam As-Suyuthi",
+    "bagian": "Kaidah Al-Aslu fi al-Asyya' al-Ibahah",
+    "keyword": "الأصل في الأشياء الإباحة",
+    "folder_pustaka": "11_Al-Asybah-wa-an-Nazhair",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    ]
+   },
+   {
+    "kode": "23",
+    "kitab": "Riyadhus Shalihin",
+    "penulis": "Imam An-Nawawi",
+    "bagian": "Bab Al-Wara' (kehati-hatian)",
+    "keyword": "الورع",
+    "folder_pustaka": "12_Riyadhus-Shalihin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/12_Riyadhus-Shalihin/Riyadhus-Shalihin_An-Nawawi.pdf"
+    ]
+   },
+   {
+    "kode": "24",
+    "kitab": "Al-Umm",
+    "penulis": "Imam Asy-Syafi'i",
+    "bagian": "Bab Al-Buyu' (jual beli) — tinjauan transaksi halal",
+    "keyword": "البيوع",
+    "folder_pustaka": "13_Al-Umm",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-1.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-2.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-3.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-4.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-5.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-6.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-7.pdf",
+     "../_PUSTAKA/13_Al-Umm/Al-Umm_jilid-8.pdf"
+    ]
+   },
+   {
+    "kode": "25",
+    "kitab": "Al-Adab al-Mufrad",
+    "penulis": "Imam Al-Bukhari",
+    "bagian": "Bab Silaturahim — etika sosial dalam konsumsi",
+    "keyword": "صلة الرحم",
+    "folder_pustaka": "10_Al-Adab-al-Mufrad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/10_Al-Adab-al-Mufrad/Al-Adab-al-Mufrad_Imam-Bukhari.pdf"
+    ]
+   }
+  ]
+ },
+ "04": {
+  "folder": "04_Tema-Mayor-4",
+  "tema": "Dinamika Fiqih Kontemporer dan Fatwa Ulama Terkait Produk Halal",
+  "sitasi": [
+   {
+    "kode": "31",
+    "kitab": "Al-Ijtihad fi asy-Syari'ah al-Islamiyyah",
+    "penulis": "Abdul Wahhab Khallaf",
+    "bagian": "Metode ijtihad",
+    "keyword": "الاجتهاد",
+    "folder_pustaka": "14_Al-Ijtihad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/14_Al-Ijtihad/Al-Ijtihad-EDISI-QARDHAWI_bukan-Khallaf.pdf"
+    ]
+   },
+   {
+    "kode": "32",
+    "kitab": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+    "penulis": "Imam As-Suyuthi",
+    "bagian": "Kaidah Al-Yaqin la Yuzalu bi asy-Syakk",
+    "keyword": "اليقين لا يزول بالشك",
+    "folder_pustaka": "11_Al-Asybah-wa-an-Nazhair",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    ]
+   },
+   {
+    "kode": "33",
+    "kitab": "Ushul Fiqh",
+    "penulis": "Muhammad Abu Zahrah",
+    "bagian": "Bab Istihalah (perubahan zat)",
+    "keyword": "الاستحالة",
+    "folder_pustaka": "15_Ushul-Fiqh-Abu-Zahrah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/15_Ushul-Fiqh-Abu-Zahrah/Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf"
+    ]
+   },
+   {
+    "kode": "34",
+    "kitab": "Nazariyat ad-Darurah asy-Syar'iyyah",
+    "penulis": "(karya setema)",
+    "bagian": "Konsep Darurat (keterpaksaan)",
+    "keyword": "الضرورة",
+    "folder_pustaka": "16_Ad-Darurah-asy-Syariyyah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/16_Ad-Darurah-asy-Syariyyah/Ad-Darurah-asy-Syariyyah_karya-setema.pdf"
+    ]
+   },
+   {
+    "kode": "35",
+    "kitab": "Bidayatul Mujtahid wa Nihayatul Muqtashid",
+    "penulis": "Ibnu Rusyd",
+    "bagian": "Bab Al-Ath'imah — perbedaan pendapat ulama",
+    "keyword": "الأطعمة",
+    "folder_pustaka": "17_Bidayatul-Mujtahid",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-1.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-2.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-3.pdf"
+    ]
+   }
+  ]
+ },
+ "05": {
+  "folder": "05_Tema-Mayor-5",
+  "tema": "Halal Lifestyle sebagai Pembentuk Karakter dan Etika Keluarga Muslim",
+  "sitasi": [
+   {
+    "kode": "41",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Kitab Adab al-Akl — dampak makanan pada hati",
+    "keyword": "آداب الأكل",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "42",
+    "kitab": "Adab al-'Alim wa al-Muta'allim",
+    "penulis": "KH. Hasyim Asy'ari",
+    "bagian": "Etika mencari rezeki halal",
+    "keyword": "الكسب الحلال",
+    "folder_pustaka": "18_Adab-al-Alim-wa-al-Mutaallim",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/18_Adab-al-Alim-wa-al-Mutaallim/Adab-al-Alim-wa-al-Mutaallim_KH-Hasyim-Asyari.pdf"
+    ]
+   },
+   {
+    "kode": "43",
+    "kitab": "Tarbiyatul Aulad fil Islam",
+    "penulis": "Abdullah Nashih Ulwan",
+    "bagian": "Pendidikan anak dalam konsumsi",
+    "keyword": "تربية الأولاد",
+    "folder_pustaka": "19_Tarbiyatul-Aulad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/19_Tarbiyatul-Aulad/Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf"
+    ]
+   },
+   {
+    "kode": "44",
+    "kitab": "Daurul Qiyam wal Akhlaq fil Iqtishadil Islami",
+    "penulis": "Yusuf Al-Qardhawi",
+    "bagian": "Etika konsumsi",
+    "keyword": "الاستهلاك",
+    "folder_pustaka": "20_Daurul-Qiyam-wal-Akhlaq",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/20_Daurul-Qiyam-wal-Akhlaq/Daurul-Qiyam-wal-Akhlaq_Al-Qardhawi.pdf"
+    ]
+   },
+   {
+    "kode": "45",
+    "kitab": "Mukashafah al-Qulub",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bab dampak makanan",
+    "keyword": "الطعام",
+    "folder_pustaka": "21_Mukashafah-al-Qulub",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/21_Mukashafah-al-Qulub/Mukashafah-al-Qulub_Al-Ghazali.pdf"
+    ]
+   }
+  ]
+ },
+ "06": {
+  "folder": "06_Tema-Minor-1",
+  "tema": "Analisis Kritis Konsep Thayyib (Goodness) dalam Konsumsi Keluarga",
+  "sitasi": [
+   {
+    "kode": "51",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Pembahasan Thayyib (kualitas dan kebaikan)",
+    "keyword": "الطيب",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "52",
+    "kitab": "Tafsir Al-Jawahir fi Tafsir al-Qur'an al-Karim",
+    "penulis": "Thanthawi Jauhari",
+    "bagian": "Tafsir ayat Halalan Thayyiban",
+    "keyword": "حلالا طيبا",
+    "folder_pustaka": "22_Tafsir-Al-Jawahir",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-01.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-02.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-03.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-04.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-05.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-06.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-07.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-08.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-09.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-10.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-11.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-12.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-13.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-14.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-15.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-16.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-17.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-18.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-19.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-20.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-21.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-22.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-23.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-24.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-25.pdf",
+     "../_PUSTAKA/22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-26.pdf"
+    ]
+   },
+   {
+    "kode": "53",
+    "kitab": "Al-Muwafaqat fi Ushul asy-Syariah",
+    "penulis": "Imam Asy-Syatibi",
+    "bagian": "Hifzh al-Mal (perlindungan harta) dari konsumsi sia-sia",
+    "keyword": "حفظ المال",
+    "folder_pustaka": "02_Al-Muwafaqat",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    ]
+   },
+   {
+    "kode": "54",
+    "kitab": "Al-Fiqh al-Islami wa Adillatuhu",
+    "penulis": "Wahbah Az-Zuhaili",
+    "bagian": "Bab Al-Israf (berlebihan) dalam konsumsi",
+    "keyword": "الإسراف",
+    "folder_pustaka": "23_Al-Fiqh-al-Islami-wa-Adillatuhu",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf"
+    ]
+   },
+   {
+    "kode": "55",
+    "kitab": "Mukashafah al-Qulub",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bahaya makanan yang tidak thayyib",
+    "keyword": "الغفلة",
+    "folder_pustaka": "21_Mukashafah-al-Qulub",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/21_Mukashafah-al-Qulub/Mukashafah-al-Qulub_Al-Ghazali.pdf"
+    ]
+   }
+  ]
+ },
+ "07": {
+  "folder": "07_Tema-Minor-2",
+  "tema": "Analisis Konsep Wara' dalam Memilih Produk Syubhat",
+  "sitasi": [
+   {
+    "kode": "61",
+    "kitab": "Ta'lim al-Muta'allim Thariq at-Ta'allum",
+    "penulis": "Syaikh Az-Zarnuji",
+    "bagian": "Bab Wara'",
+    "keyword": "الورع",
+    "folder_pustaka": "06_Talim-al-Mutaallim",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/06_Talim-al-Mutaallim/Talim-al-Mutaallim_Az-Zarnuji.pdf"
+    ]
+   },
+   {
+    "kode": "62",
+    "kitab": "Riyadhus Shalihin",
+    "penulis": "Imam An-Nawawi",
+    "bagian": "Bab Al-Wara' — Hadits Nu'man bin Basyir",
+    "keyword": "الحلال بين",
+    "folder_pustaka": "12_Riyadhus-Shalihin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/12_Riyadhus-Shalihin/Riyadhus-Shalihin_An-Nawawi.pdf"
+    ]
+   },
+   {
+    "kode": "63",
+    "kitab": "Minhajul 'Abidin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Tahapan Wara'",
+    "keyword": "الورع",
+    "folder_pustaka": "07_Minhajul-Abidin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "64",
+    "kitab": "Al-Adab al-Mufrad",
+    "penulis": "Imam Al-Bukhari",
+    "bagian": "Hadits tentang meninggalkan keraguan",
+    "keyword": "دع ما يريبك",
+    "folder_pustaka": "10_Al-Adab-al-Mufrad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/10_Al-Adab-al-Mufrad/Al-Adab-al-Mufrad_Imam-Bukhari.pdf"
+    ]
+   },
+   {
+    "kode": "65",
+    "kitab": "Kitab Al-Luma' fi at-Tasawwuf",
+    "penulis": "Abu Nashr As-Sarraj",
+    "bagian": "Konsep Wara' dalam tasawuf",
+    "keyword": "الورع",
+    "folder_pustaka": "24_Al-Luma",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/24_Al-Luma/Al-Luma-fi-at-Tasawwuf_As-Sarraj.pdf"
+    ]
+   }
+  ]
+ },
+ "08": {
+  "folder": "08_Tema-Minor-3",
+  "tema": "Peran Ayah dan Ibu dalam Edukasi Halal & Pembentukan Halal Lifestyle Anak",
+  "sitasi": [
+   {
+    "kode": "71",
+    "kitab": "Tarbiyatul Aulad fil Islam",
+    "penulis": "Abdullah Nashih Ulwan",
+    "bagian": "Metode pendidikan anak",
+    "keyword": "الأولاد",
+    "folder_pustaka": "19_Tarbiyatul-Aulad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/19_Tarbiyatul-Aulad/Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf"
+    ]
+   },
+   {
+    "kode": "72",
+    "kitab": "Adab al-'Alim wa al-Muta'allim",
+    "penulis": "KH. Hasyim Asy'ari",
+    "bagian": "Etika orang tua dalam mendidik",
+    "keyword": "التعليم",
+    "folder_pustaka": "18_Adab-al-Alim-wa-al-Mutaallim",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/18_Adab-al-Alim-wa-al-Mutaallim/Adab-al-Alim-wa-al-Mutaallim_KH-Hasyim-Asyari.pdf"
+    ]
+   },
+   {
+    "kode": "73",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Kewajiban orang tua terhadap anak",
+    "keyword": "الوالدين",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "74",
+    "kitab": "Taj al-'Arus min Jawahir al-Qamus",
+    "penulis": "Sayyid Muhammad Murtadha az-Zabidi",
+    "bagian": "Kewajiban nafkah halal (Fikih Nafkah)",
+    "keyword": "النفقة",
+    "folder_pustaka": "25_Taj-al-Arus",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-01.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-02.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-03.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-04.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-05.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-06.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-07.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-08.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-09.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-10.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-11.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-12.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-13.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-14.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-15.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-16.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-17.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-18.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-19.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-20.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-21.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-22.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-23.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-24.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-25.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-26.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-27.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-28.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-29.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-30.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-31.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-32.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-33.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-34.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-35.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-36.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-37.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-38.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-39.pdf",
+     "../_PUSTAKA/25_Taj-al-Arus/Taj-al-Arus_jilid-40.pdf"
+    ]
+   },
+   {
+    "kode": "75",
+    "kitab": "Al-Fiqh al-Manhaji",
+    "penulis": "Mustafa al-Khin, Mustafa al-Bugha, Ali asy-Syarbaji",
+    "bagian": "Bab Al-Usrah (keluarga)",
+    "keyword": "الأسرة",
+    "folder_pustaka": "05_Al-Fiqh-al-Manhaji",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-1.pdf",
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-2.pdf",
+     "../_PUSTAKA/05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-3.pdf"
+    ]
+   }
+  ]
+ },
+ "09": {
+  "folder": "09_Tema-Minor-4",
+  "tema": "Tinjauan Fiqih terhadap BTP dan PRG dalam Perspektif Halal",
+  "sitasi": [
+   {
+    "kode": "81",
+    "kitab": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+    "penulis": "Imam As-Suyuthi",
+    "bagian": "Kaidah Istihalah (perubahan zat)",
+    "keyword": "الاستحالة",
+    "folder_pustaka": "11_Al-Asybah-wa-an-Nazhair",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    ]
+   },
+   {
+    "kode": "82",
+    "kitab": "Bidayatul Mujtahid wa Nihayatul Muqtashid",
+    "penulis": "Ibnu Rusyd",
+    "bagian": "Bab Al-Ath'imah — sumber bahan",
+    "keyword": "الأطعمة",
+    "folder_pustaka": "17_Bidayatul-Mujtahid",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-1.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-2.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-3.pdf"
+    ]
+   },
+   {
+    "kode": "83",
+    "kitab": "Ushul Fiqh",
+    "penulis": "Muhammad Abu Zahrah",
+    "bagian": "Bab Istihsan (kemaslahatan)",
+    "keyword": "الاستحسان",
+    "folder_pustaka": "15_Ushul-Fiqh-Abu-Zahrah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/15_Ushul-Fiqh-Abu-Zahrah/Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf"
+    ]
+   },
+   {
+    "kode": "84",
+    "kitab": "Al-Fiqh al-Islami wa Adillatuhu",
+    "penulis": "Wahbah Az-Zuhaili",
+    "bagian": "Bab Al-Istihalah",
+    "keyword": "الاستحالة",
+    "folder_pustaka": "23_Al-Fiqh-al-Islami-wa-Adillatuhu",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf"
+    ]
+   },
+   {
+    "kode": "85",
+    "kitab": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+    "penulis": "Imam Al-Qurthubi",
+    "bagian": "Tafsir ayat tentang bahan yang dilarang",
+    "keyword": "الخنزير",
+    "folder_pustaka": "03_Tafsir-Al-Qurthubi",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "folder": "10_Tema-Minor-5",
+  "tema": "Dampak Konsumsi Produk Halal terhadap Kesehatan Fisik dan Spiritual",
+  "sitasi": [
+   {
+    "kode": "91",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Kitab Adab al-Akl — korelasi makanan & spiritualitas",
+    "keyword": "آداب الأكل",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "92",
+    "kitab": "Minhajul 'Abidin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Dampak makanan haram pada ibadah",
+    "keyword": "العبادة",
+    "folder_pustaka": "07_Minhajul-Abidin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "93",
+    "kitab": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+    "penulis": "Imam Al-Qurthubi",
+    "bagian": "Tafsir QS. Al-Baqarah: 168 (Halalan Thayyiban)",
+    "keyword": "طيبات",
+    "folder_pustaka": "03_Tafsir-Al-Qurthubi",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    ]
+   },
+   {
+    "kode": "94",
+    "kitab": "Al-Hisbah fi al-Islam",
+    "penulis": "Ibnu Taimiyyah",
+    "bagian": "Pengawasan makanan untuk kemaslahatan umum",
+    "keyword": "الحسبة",
+    "folder_pustaka": "26_Al-Hisbah-fi-al-Islam",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/26_Al-Hisbah-fi-al-Islam/Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf"
+    ]
+   },
+   {
+    "kode": "95",
+    "kitab": "Riyadhus Shalihin",
+    "penulis": "Imam An-Nawawi",
+    "bagian": "Hadits doa yang tidak dikabulkan karena makanan haram",
+    "keyword": "الدعاء",
+    "folder_pustaka": "12_Riyadhus-Shalihin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/12_Riyadhus-Shalihin/Riyadhus-Shalihin_An-Nawawi.pdf"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "folder": "11_Metodologi-1",
+  "tema": "Pendekatan Maqasid Syariah dalam Analisis Komitmen Halal Keluarga",
+  "sitasi": [
+   {
+    "kode": "101",
+    "kitab": "Al-Muwafaqat fi Ushul asy-Syariah",
+    "penulis": "Imam Asy-Syatibi",
+    "bagian": "Prinsip Maqasid",
+    "keyword": "المقاصد",
+    "folder_pustaka": "02_Al-Muwafaqat",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    ]
+   },
+   {
+    "kode": "102",
+    "kitab": "Al-Mustashfa min 'Ilm al-Ushul",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bab Maslahah Mursalah",
+    "keyword": "المصلحة المرسلة",
+    "folder_pustaka": "27_Al-Mustashfa",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/27_Al-Mustashfa/Al-Mustashfa_jilid-1.pdf",
+     "../_PUSTAKA/27_Al-Mustashfa/Al-Mustashfa_jilid-2.pdf",
+     "../_PUSTAKA/27_Al-Mustashfa/Al-Mustashfa_jilid-3.pdf",
+     "../_PUSTAKA/27_Al-Mustashfa/Al-Mustashfa_jilid-4.pdf"
+    ]
+   },
+   {
+    "kode": "103",
+    "kitab": "Nazariyat ad-Darurah asy-Syar'iyyah",
+    "penulis": "(karya setema)",
+    "bagian": "Penerapan Maqasid dalam kondisi darurat",
+    "keyword": "الضرورة",
+    "folder_pustaka": "16_Ad-Darurah-asy-Syariyyah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/16_Ad-Darurah-asy-Syariyyah/Ad-Darurah-asy-Syariyyah_karya-setema.pdf"
+    ]
+   },
+   {
+    "kode": "104",
+    "kitab": "Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah",
+    "penulis": "Abdul Karim Zaidan",
+    "bagian": "Pengantar Ushul Fiqh",
+    "keyword": "المدخل",
+    "folder_pustaka": "28_Al-Madkhal-Zaidan",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/28_Al-Madkhal-Zaidan/Al-Madkhal-Zaidan.pdf"
+    ]
+   },
+   {
+    "kode": "105",
+    "kitab": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+    "penulis": "Imam As-Suyuthi",
+    "bagian": "Kaidah Dar'u al-Mafasid Muqaddam 'ala Jalbi al-Mashalih",
+    "keyword": "درء المفاسد",
+    "folder_pustaka": "11_Al-Asybah-wa-an-Nazhair",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "folder": "12_Metodologi-2",
+  "tema": "Metode Ijtihad Kontemporer dalam Menetapkan Status Halal Produk Baru",
+  "sitasi": [
+   {
+    "kode": "111",
+    "kitab": "Al-Ijtihad fi asy-Syari'ah al-Islamiyyah",
+    "penulis": "Abdul Wahhab Khallaf",
+    "bagian": "Jenis dan syarat ijtihad",
+    "keyword": "شروط الاجتهاد",
+    "folder_pustaka": "14_Al-Ijtihad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/14_Al-Ijtihad/Al-Ijtihad-EDISI-QARDHAWI_bukan-Khallaf.pdf"
+    ]
+   },
+   {
+    "kode": "112",
+    "kitab": "Ushul Fiqh",
+    "penulis": "Muhammad Abu Zahrah",
+    "bagian": "Metode Istihalah dan Istishab",
+    "keyword": "الاستصحاب",
+    "folder_pustaka": "15_Ushul-Fiqh-Abu-Zahrah",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/15_Ushul-Fiqh-Abu-Zahrah/Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf"
+    ]
+   },
+   {
+    "kode": "113",
+    "kitab": "Bidayatul Mujtahid wa Nihayatul Muqtashid",
+    "penulis": "Ibnu Rusyd",
+    "bagian": "Metode komparasi mazhab (Fiqh Muqaran)",
+    "keyword": "الخلاف",
+    "folder_pustaka": "17_Bidayatul-Mujtahid",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-1.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-2.pdf",
+     "../_PUSTAKA/17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-3.pdf"
+    ]
+   },
+   {
+    "kode": "114",
+    "kitab": "Al-Fiqh al-Islami wa Adillatuhu",
+    "penulis": "Wahbah Az-Zuhaili",
+    "bagian": "Bab Istinbath hukum",
+    "keyword": "الاستنباط",
+    "folder_pustaka": "23_Al-Fiqh-al-Islami-wa-Adillatuhu",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf"
+    ]
+   },
+   {
+    "kode": "115",
+    "kitab": "Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah",
+    "penulis": "Abdul Karim Zaidan",
+    "bagian": "Sumber hukum Islam",
+    "keyword": "مصادر التشريع",
+    "folder_pustaka": "28_Al-Madkhal-Zaidan",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/28_Al-Madkhal-Zaidan/Al-Madkhal-Zaidan.pdf"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "folder": "13_Metodologi-3",
+  "tema": "Pendekatan Interdisipliner (Fiqih, Sains, Sosiologi) dalam Sertifikasi Halal",
+  "sitasi": [
+   {
+    "kode": "121",
+    "kitab": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+    "penulis": "Imam Al-Qurthubi",
+    "bagian": "Integrasi tafsir dan sains",
+    "keyword": "الآيات",
+    "folder_pustaka": "03_Tafsir-Al-Qurthubi",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    ]
+   },
+   {
+    "kode": "122",
+    "kitab": "Al-Hisbah fi al-Islam",
+    "penulis": "Ibnu Taimiyyah",
+    "bagian": "Pengawasan pasar (aspek sosiologi & praktik)",
+    "keyword": "السوق",
+    "folder_pustaka": "26_Al-Hisbah-fi-al-Islam",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/26_Al-Hisbah-fi-al-Islam/Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf"
+    ]
+   },
+   {
+    "kode": "123",
+    "kitab": "Al-Muwafaqat fi Ushul asy-Syariah",
+    "penulis": "Imam Asy-Syatibi",
+    "bagian": "Keterkaitan hukum dengan realitas (Tahqiq al-Manath)",
+    "keyword": "تحقيق المناط",
+    "folder_pustaka": "02_Al-Muwafaqat",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    ]
+   },
+   {
+    "kode": "124",
+    "kitab": "Al-Fiqh al-Islami wa Adillatuhu",
+    "penulis": "Wahbah Az-Zuhaili",
+    "bagian": "Bab Al-Istihalah (sains dalam fiqih)",
+    "keyword": "الاستحالة",
+    "folder_pustaka": "23_Al-Fiqh-al-Islami-wa-Adillatuhu",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf",
+     "../_PUSTAKA/23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf"
+    ]
+   },
+   {
+    "kode": "125",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Pentingnya ilmu dunia (sains) untuk mendukung agama",
+    "keyword": "العلوم",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "folder": "14_Metodologi-4",
+  "tema": "Metode Penelitian Kualitatif: Pendapat Ulama Fiqih Lokal & Komitmen Keluarga",
+  "sitasi": [
+   {
+    "kode": "131",
+    "kitab": "Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah",
+    "penulis": "Abdul Karim Zaidan",
+    "bagian": "Metode penggalian hukum (Istinbath)",
+    "keyword": "الاستنباط",
+    "folder_pustaka": "28_Al-Madkhal-Zaidan",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/28_Al-Madkhal-Zaidan/Al-Madkhal-Zaidan.pdf"
+    ]
+   },
+   {
+    "kode": "132",
+    "kitab": "Al-Madkhal ila Dirasat Ushul Fiqh al-Islami",
+    "penulis": "Mohd. Fuad Md. Sawari",
+    "bagian": "Pengantar Ushul Fiqh",
+    "keyword": "أصول الفقه",
+    "folder_pustaka": "29_BELUM-TERSEDIA_Madkhal-Usul-Fiqh-Sawari",
+    "tersedia": false,
+    "files": []
+   },
+   {
+    "kode": "133",
+    "kitab": "Kitab Al-Luma' fi at-Tasawwuf",
+    "penulis": "Abu Nashr As-Sarraj",
+    "bagian": "Metode penelitian sufistik (Tafsir Isyari)",
+    "keyword": "الإشارة",
+    "folder_pustaka": "24_Al-Luma",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/24_Al-Luma/Al-Luma-fi-at-Tasawwuf_As-Sarraj.pdf"
+    ]
+   },
+   {
+    "kode": "134",
+    "kitab": "Al-Madkhal ila Dirasat al-Fiqh al-Islami",
+    "penulis": "Ali asy-Syarbaji",
+    "bagian": "Studi perbandingan fiqih",
+    "keyword": "الفقه المقارن",
+    "folder_pustaka": "30_BELUM-TERSEDIA_Madkhal-Fiqh-Syarbaji",
+    "tersedia": false,
+    "files": []
+   },
+   {
+    "kode": "135",
+    "kitab": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+    "penulis": "Imam Al-Qurthubi",
+    "bagian": "Metode Tafsir Ahkam",
+    "keyword": "أحكام القرآن",
+    "folder_pustaka": "03_Tafsir-Al-Qurthubi",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "../_PUSTAKA/03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "folder": "15_Metodologi-5",
+  "tema": "Metode Penelitian Kuantitatif: Mengukur Tingkat Literasi Halal & Komitmen",
+  "sitasi": [
+   {
+    "kode": "141",
+    "kitab": "Al-Hisbah fi al-Islam",
+    "penulis": "Ibnu Taimiyyah",
+    "bagian": "Metode pengawasan & pengukuran praktik keagamaan",
+    "keyword": "الحسبة",
+    "folder_pustaka": "26_Al-Hisbah-fi-al-Islam",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/26_Al-Hisbah-fi-al-Islam/Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf"
+    ]
+   },
+   {
+    "kode": "142",
+    "kitab": "Ihya' 'Ulumuddin",
+    "penulis": "Imam Al-Ghazali",
+    "bagian": "Bab Al-Muhasabah (evaluasi diri)",
+    "keyword": "المحاسبة",
+    "folder_pustaka": "01_Ihya-Ulumuddin",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    ]
+   },
+   {
+    "kode": "143",
+    "kitab": "Al-Muwafaqat fi Ushul asy-Syariah",
+    "penulis": "Imam Asy-Syatibi",
+    "bagian": "Pengukuran Maslahah (kemaslahatan)",
+    "keyword": "المصلحة",
+    "folder_pustaka": "02_Al-Muwafaqat",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    ]
+   },
+   {
+    "kode": "144",
+    "kitab": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+    "penulis": "Imam As-Suyuthi",
+    "bagian": "Kaidah Al-'Adatu Muhakkamah (pengukuran kebiasaan)",
+    "keyword": "العادة محكمة",
+    "folder_pustaka": "11_Al-Asybah-wa-an-Nazhair",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    ]
+   },
+   {
+    "kode": "145",
+    "kitab": "Tarbiyatul Aulad fil Islam",
+    "penulis": "Abdullah Nashih Ulwan",
+    "bagian": "Evaluasi pendidikan anak",
+    "keyword": "التقويم",
+    "folder_pustaka": "19_Tarbiyatul-Aulad",
+    "tersedia": true,
+    "files": [
+     "../_PUSTAKA/19_Tarbiyatul-Aulad/Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf"
+    ]
+   }
+  ]
+ }
+}

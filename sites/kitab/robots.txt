@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pustaka/
+
+Sitemap: https://kitab.zml.ai.id/sitemap.xml
