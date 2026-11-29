@@ -76,10 +76,12 @@ code,.cd,td.cd,.kw code{font-family:'JetBrains Mono',ui-monospace,monospace!impo
 <div id="status-rinci" style="margin-top:8px;font-size:12px;color:#9a9a97"></div>
 <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
   <button class="btn g" id="unduh-sumber">Unduh sumber.json</button>
+  <a class="btn g" href="/katalog-sumber.csv" download>Katalog CSV</a>
+  <a class="btn g" href="/katalog-sumber.txt" download>Katalog TXT</a>
   <a class="btn g" href="https://archive.org" target="_blank" rel="noopener">archive.org ↗</a>
 </div>
 <div style="margin-top:8px;font-size:11.5px;color:#8b8b88">
-Setiap baris katalog punya tautan <b>sumber</b> ke halaman asal (archive.org) di samping tautan PDF.
+Setiap berkas punya tautan <b>sumber ↗</b> ke alamat aslinya di archive.org — di tabel tema maupun di katalog. Daftar lengkapnya bisa diunduh sebagai <b>CSV</b> atau <b>TXT</b> (kolom <code>sumber_berkas</code>), jadi tetap bisa dilacak walau tanpa membuka situs ini.
 Ketersediaan ditandai langsung dari server — tidak ada tautan mati.
 </div>
 </div>
@@ -333,6 +335,46 @@ function ringkasanDariData(d){
   return { judul: k.length, total, ada };
 }
 
+/* Peta folder/nama-berkas -> url sumber, dari sumber.json */
+function petaSumber(d){
+  const peta = new Map();
+  if (!d || !d.kitab) return peta;
+  Object.entries(d.kitab).forEach(([slug, v]) => {
+    (v.berkas || []).forEach(b => {
+      peta.set(slug + '/' + b.nama, b.sumber);
+      peta.set(b.nama, b.sumber);            // chip katalog memakai nama saja
+    });
+  });
+  return peta;
+}
+
+/* Tambahkan tautan "sumber ↗" di samping SETIAP tautan PDF,
+   termasuk 108 tautan pada tabel tema (bukan hanya katalog). */
+function sisipkanSumber(d){
+  const peta = petaSumber(d);
+  if (!peta.size) return 0;
+  let n = 0;
+  document.querySelectorAll('a[data-g]').forEach(a => {
+    const sel = a.closest('td') || a.parentElement;
+    if (!sel || sel.querySelector('.src')) return;      // sudah ada (katalog)
+    const g = a.dataset.g || '';
+    const f = (a.dataset.f || '').split('/').pop();
+    const url = peta.get(g + '/' + f) || peta.get(f);
+    if (!url) return;
+    const kecil = document.createElement('a');
+    kecil.className = 'src';
+    kecil.href = url;
+    kecil.target = '_blank';
+    kecil.rel = 'noopener';
+    kecil.textContent = 'sumber ↗';
+    kecil.title = 'alamat asli berkas: ' + url;
+    a.insertAdjacentElement('afterend', document.createTextNode(' '));
+    a.insertAdjacentElement('afterend', kecil);
+    n++;
+  });
+  return n;
+}
+
 async function tandaiKetersediaan(){
   const tautan = [...document.querySelectorAll('a[data-g]')];
   const info = document.getElementById('status-berkas');
@@ -341,6 +383,7 @@ async function tandaiKetersediaan(){
   // 1) ringkasan dari data (tanpa jaringan)
   const d = await muatSumber();
   const r = ringkasanDariData(d);
+  const jumlahSumber = sisipkanSumber(d);
 
   // 2) label per tautan: cek HEAD, maksimal 40 agar tidak membanjiri server
   let adaNyata = 0;
@@ -373,7 +416,7 @@ async function tandaiKetersediaan(){
     const sisa = r.total - r.ada;
     rinci.innerHTML = 'Tersimpan: <b class="ada">' + r.ada + '</b> berkas'
       + ' · belum tersimpan: <b>' + sisa + '</b> berkas'
-      + ' · tautan sumber tersedia untuk <b>' + r.judul + '</b> kitab.'
+      + ' · tautan sumber terpasang di <b>' + jumlahSumber + '</b> titik akses PDF.'
       + (sisa > 0 ? ' Berkas yang belum ada tetap bisa dibaca di sumber asalnya (tautan <i>sumber ↗</i>).' : '');
   }
 }

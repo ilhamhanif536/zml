@@ -58,6 +58,32 @@ find . -name '*.pdf' -print0 | while IFS= read -r -d '' f; do
       --content-type application/pdf \
       --cache-control "public, max-age=31536000, immutable" --remote --force >/dev/null \
     || { echo "    GAGAL: $kunci"; GAGAL=$((GAGAL+1)); }
+
+  # --- berkas pendamping: URL sumber asli ikut tersimpan di sebelah PDF ---
+  SRC=$(python3 - "$f" <<'PY2'
+import json,os,sys
+rel=sys.argv[1].lstrip('./')
+akar=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+try:
+    d=json.load(open(os.path.join(akar,'data','sumber.json')))
+except Exception:
+    print(''); raise SystemExit
+for slug,v in d.get('kitab',{}).items():
+    for b in v.get('berkas',[]):
+        if b.get('simpan','').endswith(rel) or os.path.basename(b.get('simpan',''))==os.path.basename(rel):
+            print(b.get('url') or b.get('sumber') or ''); raise SystemExit
+print('')
+PY2
+)
+  if [ -n "$SRC" ]; then
+    TMP=$(mktemp)
+    printf 'Berkas   : %s\nSumber   : %s\nHalaman  : %s\nDiunduh  : %s\nSitus    : https://%s\n' \
+      "${f#./}" "$SRC" "$(dirname "$SRC")" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$SITUS" > "$TMP"
+    $WR r2 object put "$R2_BUCKET/$kunci.sumber.txt" --file "$TMP" \
+        --content-type "text/plain; charset=utf-8" --remote --force >/dev/null 2>&1 \
+      && echo "    + sumber.txt" || echo "    (sumber.txt gagal, tidak fatal)"
+    rm -f "$TMP"
+  fi
 done
 
 echo

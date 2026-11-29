@@ -1,0 +1,370 @@
+KATALOG SUMBER KITAB — zml.ai.id
+Setiap berkas dicatat bersama alamat asalnya di archive.org.
+
+01. Ihya' 'Ulumuddin — Imam Al-Ghazali
+    arab: إحياء علوم الدين
+    berkas: 01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/20250322_20250322_2355/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%20%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86.pdf
+    halaman: https://archive.org/details/20250322_20250322_2355
+
+02. Al-Muwafaqat fi Ushul asy-Syariah — Imam Asy-Syatibi
+    arab: الموافقات
+    berkas: 02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf
+    sumber: https://archive.org/download/20260426_20260426_1829/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A7%D8%AA%20%D9%84%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%20%D8%AA%20%D8%A3%D9%8A%D8%AA%20%D8%B3%D8%B9%D9%8A%D8%AF.pdf
+    halaman: https://archive.org/details/20260426_20260426_1829
+
+03. Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an) — Imam Al-Qurthubi
+    arab: الجامع لأحكام القرآن
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_01_Tafsir_AlQurtubi_2.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_02_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_03_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_04_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_05_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_06_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_07_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_08_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_09_Tafsir_AlQurtubi.pdf
+    berkas: 03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/way2sona_201705/es_10_Tafsir_AlQurtubi.pdf
+    halaman: https://archive.org/details/way2sona_201705
+
+04. Bidayatul Hidayah — Imam Al-Ghazali
+    arab: بداية الهداية
+    berkas: 04_Bidayatul-Hidayah/Bidayatul-Hidayah_Al-Ghazali.pdf
+    sumber: https://archive.org/download/alfirdwsiy2018_gmail_176_20180905/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20176.pdf
+    halaman: https://archive.org/details/alfirdwsiy2018_gmail_176_20180905
+
+05. Al-Fiqh al-Manhaji — Mustafa al-Khin, Mustafa al-Bugha, Ali asy-Syarbaji
+    arab: الفقه المنهجي
+    berkas: 05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-1.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fmhji/fmhji1.pdf
+    berkas: 05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-2.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fmhji/fmhji2.pdf
+    berkas: 05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-3.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fmhji/fmhji3.pdf
+    halaman: https://archive.org/details/fmhji
+
+06. Ta'lim al-Muta'allim Thariq at-Ta'allum — Syaikh Az-Zarnuji
+    arab: تعليم المتعلم
+    berkas: 06_Talim-al-Mutaallim/Talim-al-Mutaallim_Az-Zarnuji.pdf
+    sumber: https://archive.org/download/0716ZPdf/0716%20-%20%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%85%20%D8%B7%D8%B1%D9%82%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85%20%20z%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20%20%20pdf%20%20.pdf
+    halaman: https://archive.org/details/0716ZPdf
+
+07. Minhajul 'Abidin — Imam Al-Ghazali
+    arab: منهاج العابدين
+    berkas: 07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf
+    sumber: https://archive.org/download/20211016_20211016_0223/%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D8%A5%D9%84%D9%89%20%D8%AC%D9%86%D8%A9%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D9%86%20-%20%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85%20%D8%A7%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A.pdf
+    halaman: https://archive.org/details/20211016_20211016_0223
+
+08. Al-Halal wa al-Haram fi al-Islam — Yusuf Al-Qardhawi
+    arab: الحلال والحرام في الإسلام
+    berkas: 08_Al-Halal-wa-al-Haram/Al-Halal-wa-al-Haram_Al-Qardhawi.pdf
+    sumber: https://archive.org/download/834Pdf/834%D9%83%D8%AA%D8%A7%D8%A8%20%20pdf%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf
+    halaman: https://archive.org/details/834Pdf
+
+09. Fathul Qarib al-Mujib — Ibnu Qasim Al-Ghazzi
+    arab: فتح القريب المجيب
+    berkas: 09_Fathul-Qarib/Fathul-Qarib_Ibnu-Qasim.pdf
+    sumber: https://archive.org/download/figh-08403/Figh%2008403.pdf
+    halaman: https://archive.org/details/figh-08403
+
+10. Al-Adab al-Mufrad — Imam Al-Bukhari
+    arab: الأدب المفرد
+    berkas: 10_Al-Adab-al-Mufrad/Al-Adab-al-Mufrad_Imam-Bukhari.pdf
+    sumber: https://archive.org/download/Adb-Mfrd/Adb_Mfrd.pdf
+    halaman: https://archive.org/details/Adb-Mfrd
+
+11. Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir) — Imam As-Suyuthi
+    arab: الأشباه والنظائر
+    berkas: 11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf
+    sumber: https://archive.org/download/Pdf0724/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200724%20-%20%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%A6%D8%B1%20%D9%84%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A%20-%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9.pdf
+    halaman: https://archive.org/details/Pdf0724
+
+12. Riyadhus Shalihin — Imam An-Nawawi
+    arab: رياض الصالحين
+    berkas: 12_Riyadhus-Shalihin/Riyadhus-Shalihin_An-Nawawi.pdf
+    sumber: https://archive.org/download/alfirdwsiy2018_gmail_0821/0821%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86%20%D9%85%D9%86%20%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86%20-%20%D8%AA%20%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A.pdf
+    halaman: https://archive.org/details/alfirdwsiy2018_gmail_0821
+
+13. Al-Umm — Imam Asy-Syafi'i
+    arab: الأم
+    berkas: 13_Al-Umm/Al-Umm_jilid-1.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/1.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-2.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/2.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-3.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/3.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-4.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/4.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-5.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/5.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-6.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/6.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-7.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/7.pdf
+    berkas: 13_Al-Umm/Al-Umm_jilid-8.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/hm5100/8.pdf
+    halaman: https://archive.org/details/hm5100
+
+14. Al-Ijtihad fi asy-Syari'ah al-Islamiyyah — Abdul Wahhab Khallaf
+    arab: الاجتهاد في الشريعة الإسلامية
+    berkas: 14_Al-Ijtihad/Al-Ijtihad-EDISI-QARDHAWI_bukan-Khallaf.pdf
+    sumber: https://archive.org/download/Pdf0558/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200558%20-%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%87%D8%A7%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20-%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%8A.pdf
+    halaman: https://archive.org/details/Pdf0558
+
+15. Ushul Fiqh — Muhammad Abu Zahrah
+    arab: أصول الفقه
+    berkas: 15_Ushul-Fiqh-Abu-Zahrah/Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf
+    sumber: https://archive.org/download/Pdf0433/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200433%20-%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9.pdf
+    halaman: https://archive.org/details/Pdf0433
+
+16. Nazariyat ad-Darurah asy-Syar'iyyah — (karya setema)
+    arab: الضرورة الشرعية
+    berkas: 16_Ad-Darurah-asy-Syariyyah/Ad-Darurah-asy-Syariyyah_karya-setema.pdf
+    sumber: https://archive.org/download/20260607_20260607_0216/%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%88%D8%AA%D8%B7%D8%A8%D9%82%D8%A7%D8%AA%D9%87%D8%A7_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.pdf
+    halaman: https://archive.org/details/20260607_20260607_0216
+
+17. Bidayatul Mujtahid wa Nihayatul Muqtashid — Ibnu Rusyd
+    arab: بداية المجتهد
+    berkas: 17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-1.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-0.pdf
+    berkas: 17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-2.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-1.pdf
+    berkas: 17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-3.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-2.pdf
+    halaman: https://archive.org/details/bnr23394-2
+
+18. Adab al-'Alim wa al-Muta'allim — KH. Hasyim Asy'ari
+    arab: آداب العالم والمتعلم
+    berkas: 18_Adab-al-Alim-wa-al-Mutaallim/Adab-al-Alim-wa-al-Mutaallim_KH-Hasyim-Asyari.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari/Adab_Alim_Mutaalim_KH_Hasyim_Asyari.pdf%3Bfilename%2A%3D%20UTF-8%27%27Adab%2520Alim%2520Mutaalim%2520KH%2520Hasyim%2520Asyari.pdf
+    halaman: https://archive.org/details/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari
+
+19. Tarbiyatul Aulad fil Islam — Abdullah Nashih Ulwan
+    arab: تربية الأولاد في الإسلام
+    berkas: 19_Tarbiyatul-Aulad/Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/iqraaEBook62/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf
+    halaman: https://archive.org/details/iqraaEBook62
+
+20. Daurul Qiyam wal Akhlaq fil Iqtishadil Islami — Yusuf Al-Qardhawi
+    arab: دور القيم والأخلاق في الاقتصاد الإسلامي
+    berkas: 20_Daurul-Qiyam-wal-Akhlaq/Daurul-Qiyam-wal-Akhlaq_Al-Qardhawi.pdf
+    sumber: https://archive.org/download/4092pdf5071/4092%20-%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%205071.pdf
+    halaman: https://archive.org/details/4092pdf5071
+
+21. Mukashafah al-Qulub — Imam Al-Ghazali
+    arab: مكاشفة القلوب
+    berkas: 21_Mukashafah-al-Qulub/Mukashafah-al-Qulub_Al-Ghazali.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/20250323_20250323_1430/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A%20%20%D9%85%D9%83%D8%A7%D8%B4%D9%81%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A8%20%D8%A5%D9%84%D9%89%20%D8%AD%D8%B6%D8%B1%D8%A9%20%D8%B9%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D8%A8.pdf
+    halaman: https://archive.org/details/20250323_20250323_1430
+
+22. Tafsir Al-Jawahir fi Tafsir al-Qur'an al-Karim — Thanthawi Jauhari
+    arab: الجواهر في تفسير القرآن
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-01.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT01.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-02.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT02.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-03.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT03.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-04.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT04.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-05.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT05.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-06.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT06.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-07.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT07.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-08.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT08.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-09.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT09.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-10.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT10.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-11.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT11.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-12.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT12.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-13.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT13.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-14.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT14.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-15.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT15.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-16.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT16.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-17.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT17.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-18.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT18.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-19.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT19.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-20.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT20.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-21.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT21.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-22.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT22.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-23.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT23.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-24.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT24.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-25.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT25.pdf
+    berkas: 22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-26.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/gt-01/GT26.pdf
+    halaman: https://archive.org/details/gt-01
+
+23. Al-Fiqh al-Islami wa Adillatuhu — Wahbah Az-Zuhaili
+    arab: الفقه الإسلامي وأدلته
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia1.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia2.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia3.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia4.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia5.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia6.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia7.pdf
+    berkas: 23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia8.pdf
+    halaman: https://archive.org/details/fia2_20200228
+
+24. Kitab Al-Luma' fi at-Tasawwuf — Abu Nashr As-Sarraj
+    arab: اللمع في التصوف
+    berkas: 24_Al-Luma/Al-Luma-fi-at-Tasawwuf_As-Sarraj.pdf
+    sumber: https://archive.org/download/alloma3/alloma3.pdf
+    halaman: https://archive.org/details/alloma3
+
+25. Taj al-'Arus min Jawahir al-Qamus — Sayyid Muhammad Murtadha az-Zabidi
+    arab: تاج العروس
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-01.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga01.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-02.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga02.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-03.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga03.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-04.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga04.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-05.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga05.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-06.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga06.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-07.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga07.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-08.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga08.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-09.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga09.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-10.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga10.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-11.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga11.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-12.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga12.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-13.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga13.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-14.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga14.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-15.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga15.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-16.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga16.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-17.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga17.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-18.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga18.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-19.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga19.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-20.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga20.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-21.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga21.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-22.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga22.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-23.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga23.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-24.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga24.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-25.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga25.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-26.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga26.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-27.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga27.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-28.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga28.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-29.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga29.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-30.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga30.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-31.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga31.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-32.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga32.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-33.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga33.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-34.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga34.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-35.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga35.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-36.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga36.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-37.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga37.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-38.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga38.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-39.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga39.pdf
+    berkas: 25_Taj-al-Arus/Taj-al-Arus_jilid-40.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/alhelawy09/taga40.pdf
+    halaman: https://archive.org/details/alhelawy09
+
+26. Al-Hisbah fi al-Islam — Ibnu Taimiyyah
+    arab: الحسبة في الإسلام
+    berkas: 26_Al-Hisbah-fi-al-Islam/Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf
+    sumber: https://archive.org/download/alfirdwsiy2018_gmail_602_201809/%D8%A7%D8%A8%D9%86%20%D8%AA%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A8%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%A3%D9%88%20%D9%88%D8%B8%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20602.pdf
+    halaman: https://archive.org/details/alfirdwsiy2018_gmail_602_201809
+
+27. Al-Mustashfa min 'Ilm al-Ushul — Imam Al-Ghazali
+    arab: المستصفى
+    berkas: 27_Al-Mustashfa/Al-Mustashfa_jilid-1.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_1_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf
+    berkas: 27_Al-Mustashfa/Al-Mustashfa_jilid-2.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_2_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf
+    berkas: 27_Al-Mustashfa/Al-Mustashfa_jilid-3.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_3_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf
+    berkas: 27_Al-Mustashfa/Al-Mustashfa_jilid-4.pdf  [belum tersimpan]
+    sumber: https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_4_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf
+    halaman: https://archive.org/details/1_20200201_20200201_1051
+
+28. Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah — Abdul Karim Zaidan
+    arab: المدخل لدراسة الشريعة
+    berkas: 28_Al-Madkhal-Zaidan/Al-Madkhal-Zaidan.pdf
+    sumber: https://archive.org/download/eidhossam770_gmail_20181104/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9.pdf
+    halaman: https://archive.org/details/eidhossam770_gmail_20181104
+
+29. Al-Madkhal ila Dirasat Ushul Fiqh al-Islami — Mohd. Fuad Md. Sawari
+    arab: المدخل إلى دراسة أصول الفقه
+    berkas: (tidak ada PDF publik)
+    halaman: 
+
+30. Al-Madkhal ila Dirasat al-Fiqh al-Islami — Ali asy-Syarbaji
+    arab: المدخل إلى دراسة الفقه الإسلامي
+    berkas: (tidak ada PDF publik)
+    halaman: 
+
+— akhir katalog —
