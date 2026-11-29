@@ -1,18 +1,11 @@
-KITAB — tema terang + sumber
-============================
-A. Perbarui tampilan
-   unzip -qo zml-kitab.zip && rm -f zml-kitab.zip
-   git add -A && git commit -m "kitab: tema terang, judul tema, sumber di tiap baris" && git push
+CARA TERSINGKAT
+===============
+1) unzip -qo zml-kitab.zip && rm -f zml-kitab.zip
+   git add -A && git commit -m "kitab: tema terang + sumber" && git push
 
-B. Unggah PDF ke R2 (butuh token)
-   export CLOUDFLARE_API_TOKEN="..." CF_ACCOUNT_ID="..." CLOUDFLARE_ACCOUNT_ID="..."
-   ./scripts/13-pdf-ke-r2.sh --hanya 13
-   ./scripts/13-pdf-ke-r2.sh
+2) ./scripts/15-unggah-mudah.sh --hanya 13
+   -> ditanya token sekali, lalu unggah otomatis
+   -> setelah berhasil: ./scripts/15-unggah-mudah.sh   (semua)
 
-C. Binding (sekali, dashboard)
-   Pages -> kitab-situs -> Settings -> Functions -> R2 bindings
-   Variable name: PUSTAKA   Bucket: zml-arsip   ->  Redeploy
-
-D. Setelah unggah, perbarui status
-   python3 scripts/14-perbarui-sumber.py     # panel jadi akurat
-   git add -A && git commit -m "sumber.json: status terkini" && git push
+3) Dashboard (sekali): Pages -> kitab-situs -> Settings -> Functions
+   R2 binding: PUSTAKA = zml-arsip  ->  Deployments -> Redeploy
