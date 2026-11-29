@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zml.ai.id/sitemap.xml

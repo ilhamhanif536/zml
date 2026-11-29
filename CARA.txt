@@ -1,0 +1,7 @@
+1) unzip -o ~/zml-situs.zip
+2) git add -A && git commit -m "situs utama" && git push
+3) Cloudflare -> Pages -> Connect to Git -> repo zml
+   Build output directory: sites/utama
+   Build command: (kosong)
+   Framework: None
+4) Custom domains -> zml.ai.id
