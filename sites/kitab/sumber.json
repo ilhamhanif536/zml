@@ -1,0 +1,889 @@
+{
+ "dibuat": "2026-11-28",
+ "catatan": "Sumber asal tiap berkas (archive.org). Dipakai halaman kitab untuk menautkan sumber & menghitung ketersediaan.",
+ "kitab": {
+  "01_Ihya-Ulumuddin": {
+   "judul": "Ihya' 'Ulumuddin",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "إحياء علوم الدين",
+   "catatan": "Edisi lengkap 4 juz dalam 1 file (1963 hlm).",
+   "sumber_item": "https://archive.org/details/20250322_20250322_2355",
+   "berkas": [
+    {
+     "nama": "Ihya-Ulumuddin_Al-Ghazali.pdf",
+     "sumber": "https://archive.org/download/20250322_20250322_2355/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%20%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "02_Al-Muwafaqat": {
+   "judul": "Al-Muwafaqat fi Ushul asy-Syariah",
+   "penulis": "Imam Asy-Syatibi",
+   "arab": "الموافقات",
+   "catatan": "Tahqiq Ait Sa'id.",
+   "sumber_item": "https://archive.org/details/20260426_20260426_1829",
+   "berkas": [
+    {
+     "nama": "Al-Muwafaqat_Asy-Syatibi.pdf",
+     "sumber": "https://archive.org/download/20260426_20260426_1829/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A7%D8%AA%20%D9%84%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%20%D8%AA%20%D8%A3%D9%8A%D8%AA%20%D8%B3%D8%B9%D9%8A%D8%AF.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "03_Tafsir-Al-Qurthubi": {
+   "judul": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+   "penulis": "Imam Al-Qurthubi",
+   "arab": "الجامع لأحكام القرآن",
+   "catatan": "10 jilid. QS. Al-Baqarah 168 ada di jilid 1-2.",
+   "sumber_item": "https://archive.org/details/way2sona_201705",
+   "berkas": [
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-01.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_01_Tafsir_AlQurtubi_2.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-02.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_02_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-03.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_03_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-04.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_04_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-05.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_05_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-06.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_06_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-07.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_07_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-08.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_08_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-09.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_09_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Qurthubi_jilid-10.pdf",
+     "sumber": "https://archive.org/download/way2sona_201705/es_10_Tafsir_AlQurtubi.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "04_Bidayatul-Hidayah": {
+   "judul": "Bidayatul Hidayah",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "بداية الهداية",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/alfirdwsiy2018_gmail_176_20180905",
+   "berkas": [
+    {
+     "nama": "Bidayatul-Hidayah_Al-Ghazali.pdf",
+     "sumber": "https://archive.org/download/alfirdwsiy2018_gmail_176_20180905/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20176.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "05_Al-Fiqh-al-Manhaji": {
+   "judul": "Al-Fiqh al-Manhaji",
+   "penulis": "Mustafa al-Khin, Mustafa al-Bugha, Ali asy-Syarbaji",
+   "arab": "الفقه المنهجي",
+   "catatan": "3 jilid, mazhab Syafi'i.",
+   "sumber_item": "https://archive.org/details/fmhji",
+   "berkas": [
+    {
+     "nama": "Al-Fiqh-al-Manhaji_jilid-1.pdf",
+     "sumber": "https://archive.org/download/fmhji/fmhji1.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Manhaji_jilid-2.pdf",
+     "sumber": "https://archive.org/download/fmhji/fmhji2.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Manhaji_jilid-3.pdf",
+     "sumber": "https://archive.org/download/fmhji/fmhji3.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "06_Talim-al-Mutaallim": {
+   "judul": "Ta'lim al-Muta'allim Thariq at-Ta'allum",
+   "penulis": "Syaikh Az-Zarnuji",
+   "arab": "تعليم المتعلم",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/0716ZPdf",
+   "berkas": [
+    {
+     "nama": "Talim-al-Mutaallim_Az-Zarnuji.pdf",
+     "sumber": "https://archive.org/download/0716ZPdf/0716%20-%20%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%85%20%D8%B7%D8%B1%D9%82%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85%20%20z%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20%20%20pdf%20%20.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "07_Minhajul-Abidin": {
+   "judul": "Minhajul 'Abidin",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "منهاج العابدين",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/20211016_20211016_0223",
+   "berkas": [
+    {
+     "nama": "Minhajul-Abidin_Al-Ghazali.pdf",
+     "sumber": "https://archive.org/download/20211016_20211016_0223/%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D8%A5%D9%84%D9%89%20%D8%AC%D9%86%D8%A9%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D9%86%20-%20%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85%20%D8%A7%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "08_Al-Halal-wa-al-Haram": {
+   "judul": "Al-Halal wa al-Haram fi al-Islam",
+   "penulis": "Yusuf Al-Qardhawi",
+   "arab": "الحلال والحرام في الإسلام",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/834Pdf",
+   "berkas": [
+    {
+     "nama": "Al-Halal-wa-al-Haram_Al-Qardhawi.pdf",
+     "sumber": "https://archive.org/download/834Pdf/834%D9%83%D8%AA%D8%A7%D8%A8%20%20pdf%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "09_Fathul-Qarib": {
+   "judul": "Fathul Qarib al-Mujib",
+   "penulis": "Ibnu Qasim Al-Ghazzi",
+   "arab": "فتح القريب المجيب",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/figh-08403",
+   "berkas": [
+    {
+     "nama": "Fathul-Qarib_Ibnu-Qasim.pdf",
+     "sumber": "https://archive.org/download/figh-08403/Figh%2008403.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "10_Al-Adab-al-Mufrad": {
+   "judul": "Al-Adab al-Mufrad",
+   "penulis": "Imam Al-Bukhari",
+   "arab": "الأدب المفرد",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/Adb-Mfrd",
+   "berkas": [
+    {
+     "nama": "Al-Adab-al-Mufrad_Imam-Bukhari.pdf",
+     "sumber": "https://archive.org/download/Adb-Mfrd/Adb_Mfrd.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "11_Al-Asybah-wa-an-Nazhair": {
+   "judul": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+   "penulis": "Imam As-Suyuthi",
+   "arab": "الأشباه والنظائر",
+   "catatan": "Cetakan Dar al-Kutub al-'Ilmiyyah.",
+   "sumber_item": "https://archive.org/details/Pdf0724",
+   "berkas": [
+    {
+     "nama": "Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf",
+     "sumber": "https://archive.org/download/Pdf0724/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200724%20-%20%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%A6%D8%B1%20%D9%84%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A%20-%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "12_Riyadhus-Shalihin": {
+   "judul": "Riyadhus Shalihin",
+   "penulis": "Imam An-Nawawi",
+   "arab": "رياض الصالحين",
+   "catatan": "Tahqiq al-Halabi.",
+   "sumber_item": "https://archive.org/details/alfirdwsiy2018_gmail_0821",
+   "berkas": [
+    {
+     "nama": "Riyadhus-Shalihin_An-Nawawi.pdf",
+     "sumber": "https://archive.org/download/alfirdwsiy2018_gmail_0821/0821%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86%20%D9%85%D9%86%20%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86%20-%20%D8%AA%20%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "13_Al-Umm": {
+   "judul": "Al-Umm",
+   "penulis": "Imam Asy-Syafi'i",
+   "arab": "الأم",
+   "catatan": "8 jilid, cetakan Dar al-Fikr.",
+   "sumber_item": "https://archive.org/details/hm5100",
+   "berkas": [
+    {
+     "nama": "Al-Umm_jilid-1.pdf",
+     "sumber": "https://archive.org/download/hm5100/1.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-2.pdf",
+     "sumber": "https://archive.org/download/hm5100/2.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-3.pdf",
+     "sumber": "https://archive.org/download/hm5100/3.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-4.pdf",
+     "sumber": "https://archive.org/download/hm5100/4.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-5.pdf",
+     "sumber": "https://archive.org/download/hm5100/5.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-6.pdf",
+     "sumber": "https://archive.org/download/hm5100/6.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-7.pdf",
+     "sumber": "https://archive.org/download/hm5100/7.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Umm_jilid-8.pdf",
+     "sumber": "https://archive.org/download/hm5100/8.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "14_Al-Ijtihad": {
+   "judul": "Al-Ijtihad fi asy-Syari'ah al-Islamiyyah",
+   "penulis": "Abdul Wahhab Khallaf",
+   "arab": "الاجتهاد في الشريعة الإسلامية",
+   "catatan": "PERHATIAN: file publik yang tersedia adalah edisi Yusuf Al-Qardhawi dengan judul & tema sama, bukan karya Khallaf.",
+   "sumber_item": "https://archive.org/details/Pdf0558",
+   "berkas": [
+    {
+     "nama": "Al-Ijtihad-EDISI-QARDHAWI_bukan-Khallaf.pdf",
+     "sumber": "https://archive.org/download/Pdf0558/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200558%20-%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%87%D8%A7%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20-%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%8A.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "15_Ushul-Fiqh-Abu-Zahrah": {
+   "judul": "Ushul Fiqh",
+   "penulis": "Muhammad Abu Zahrah",
+   "arab": "أصول الفقه",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/Pdf0433",
+   "berkas": [
+    {
+     "nama": "Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf",
+     "sumber": "https://archive.org/download/Pdf0433/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200433%20-%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "16_Ad-Darurah-asy-Syariyyah": {
+   "judul": "Nazariyat ad-Darurah asy-Syar'iyyah",
+   "penulis": "(karya setema)",
+   "arab": "الضرورة الشرعية",
+   "catatan": "PERHATIAN: karya setema 'ad-Darurah asy-Syar'iyyah wa tathbiqatuha al-mu'ashirah'; kitab asli Wahbah az-Zuhaili belum tersedia sebagai PDF publik.",
+   "sumber_item": "https://archive.org/details/20260607_20260607_0216",
+   "berkas": [
+    {
+     "nama": "Ad-Darurah-asy-Syariyyah_karya-setema.pdf",
+     "sumber": "https://archive.org/download/20260607_20260607_0216/%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%88%D8%AA%D8%B7%D8%A8%D9%82%D8%A7%D8%AA%D9%87%D8%A7_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "17_Bidayatul-Mujtahid": {
+   "judul": "Bidayatul Mujtahid wa Nihayatul Muqtashid",
+   "penulis": "Ibnu Rusyd",
+   "arab": "بداية المجتهد",
+   "catatan": "3 bagian, tahqiq Sya'ir, cetakan Al-Khanji.",
+   "sumber_item": "https://archive.org/details/bnr23394-2",
+   "berkas": [
+    {
+     "nama": "Bidayatul-Mujtahid_bagian-1.pdf",
+     "sumber": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-0.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Bidayatul-Mujtahid_bagian-2.pdf",
+     "sumber": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-1.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Bidayatul-Mujtahid_bagian-3.pdf",
+     "sumber": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-2.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "18_Adab-al-Alim-wa-al-Mutaallim": {
+   "judul": "Adab al-'Alim wa al-Muta'allim",
+   "penulis": "KH. Hasyim Asy'ari",
+   "arab": "آداب العالم والمتعلم",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari",
+   "berkas": [
+    {
+     "nama": "Adab-al-Alim-wa-al-Mutaallim_KH-Hasyim-Asyari.pdf",
+     "sumber": "https://archive.org/download/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari/Adab_Alim_Mutaalim_KH_Hasyim_Asyari.pdf%3Bfilename%2A%3D%20UTF-8%27%27Adab%2520Alim%2520Mutaalim%2520KH%2520Hasyim%2520Asyari.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "19_Tarbiyatul-Aulad": {
+   "judul": "Tarbiyatul Aulad fil Islam",
+   "penulis": "Abdullah Nashih Ulwan",
+   "arab": "تربية الأولاد في الإسلام",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/iqraaEBook62",
+   "berkas": [
+    {
+     "nama": "Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf",
+     "sumber": "https://archive.org/download/iqraaEBook62/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "20_Daurul-Qiyam-wal-Akhlaq": {
+   "judul": "Daurul Qiyam wal Akhlaq fil Iqtishadil Islami",
+   "penulis": "Yusuf Al-Qardhawi",
+   "arab": "دور القيم والأخلاق في الاقتصاد الإسلامي",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/4092pdf5071",
+   "berkas": [
+    {
+     "nama": "Daurul-Qiyam-wal-Akhlaq_Al-Qardhawi.pdf",
+     "sumber": "https://archive.org/download/4092pdf5071/4092%20-%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%205071.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "21_Mukashafah-al-Qulub": {
+   "judul": "Mukashafah al-Qulub",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "مكاشفة القلوب",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/20250323_20250323_1430",
+   "berkas": [
+    {
+     "nama": "Mukashafah-al-Qulub_Al-Ghazali.pdf",
+     "sumber": "https://archive.org/download/20250323_20250323_1430/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A%20%20%D9%85%D9%83%D8%A7%D8%B4%D9%81%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A8%20%D8%A5%D9%84%D9%89%20%D8%AD%D8%B6%D8%B1%D8%A9%20%D8%B9%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D8%A8.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "22_Tafsir-Al-Jawahir": {
+   "judul": "Tafsir Al-Jawahir fi Tafsir al-Qur'an al-Karim",
+   "penulis": "Thanthawi Jauhari",
+   "arab": "الجواهر في تفسير القرآن",
+   "catatan": "Lengkap 26 juz (edisi modern). QS. Al-Baqarah 168 ada di juz 1-2.",
+   "sumber_item": "https://archive.org/details/gt-01",
+   "berkas": [
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-01.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT01.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-02.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT02.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-03.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT03.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-04.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT04.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-05.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT05.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-06.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT06.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-07.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT07.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-08.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT08.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-09.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT09.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-10.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT10.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-11.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT11.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-12.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT12.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-13.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT13.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-14.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT14.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-15.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT15.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-16.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT16.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-17.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT17.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-18.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT18.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-19.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT19.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-20.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT20.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-21.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT21.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-22.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT22.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-23.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT23.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-24.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT24.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-25.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT25.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Tafsir-Al-Jawahir_juz-26.pdf",
+     "sumber": "https://archive.org/download/gt-01/GT26.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "23_Al-Fiqh-al-Islami-wa-Adillatuhu": {
+   "judul": "Al-Fiqh al-Islami wa Adillatuhu",
+   "penulis": "Wahbah Az-Zuhaili",
+   "arab": "الفقه الإسلامي وأدلته",
+   "catatan": "8 jilid lengkap.",
+   "sumber_item": "https://archive.org/details/fia2_20200228",
+   "berkas": [
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia1.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia2.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia3.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia4.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia5.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia6.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia7.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf",
+     "sumber": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia8.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "24_Al-Luma": {
+   "judul": "Kitab Al-Luma' fi at-Tasawwuf",
+   "penulis": "Abu Nashr As-Sarraj",
+   "arab": "اللمع في التصوف",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/alloma3",
+   "berkas": [
+    {
+     "nama": "Al-Luma-fi-at-Tasawwuf_As-Sarraj.pdf",
+     "sumber": "https://archive.org/download/alloma3/alloma3.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "25_Taj-al-Arus": {
+   "judul": "Taj al-'Arus min Jawahir al-Qamus",
+   "penulis": "Sayyid Muhammad Murtadha az-Zabidi",
+   "arab": "تاج العروس",
+   "catatan": "40 jilid lengkap (kamus; rujukan tema 'Fikih Nafkah').",
+   "sumber_item": "https://archive.org/details/alhelawy09",
+   "berkas": [
+    {
+     "nama": "Taj-al-Arus_jilid-01.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga01.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-02.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga02.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-03.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga03.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-04.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga04.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-05.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga05.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-06.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga06.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-07.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga07.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-08.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga08.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-09.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga09.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-10.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga10.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-11.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga11.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-12.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga12.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-13.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga13.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-14.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga14.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-15.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga15.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-16.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga16.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-17.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga17.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-18.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga18.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-19.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga19.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-20.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga20.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-21.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga21.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-22.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga22.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-23.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga23.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-24.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga24.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-25.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga25.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-26.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga26.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-27.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga27.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-28.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga28.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-29.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga29.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-30.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga30.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-31.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga31.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-32.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga32.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-33.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga33.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-34.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga34.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-35.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga35.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-36.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga36.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-37.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga37.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-38.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga38.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-39.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga39.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Taj-al-Arus_jilid-40.pdf",
+     "sumber": "https://archive.org/download/alhelawy09/taga40.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "26_Al-Hisbah-fi-al-Islam": {
+   "judul": "Al-Hisbah fi al-Islam",
+   "penulis": "Ibnu Taimiyyah",
+   "arab": "الحسبة في الإسلام",
+   "catatan": "",
+   "sumber_item": "https://archive.org/details/alfirdwsiy2018_gmail_602_201809",
+   "berkas": [
+    {
+     "nama": "Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf",
+     "sumber": "https://archive.org/download/alfirdwsiy2018_gmail_602_201809/%D8%A7%D8%A8%D9%86%20%D8%AA%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A8%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%A3%D9%88%20%D9%88%D8%B8%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20602.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "27_Al-Mustashfa": {
+   "judul": "Al-Mustashfa min 'Ilm al-Ushul",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "المستصفى",
+   "catatan": "4 jilid.",
+   "sumber_item": "https://archive.org/details/1_20200201_20200201_1051",
+   "berkas": [
+    {
+     "nama": "Al-Mustashfa_jilid-1.pdf",
+     "sumber": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_1_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Mustashfa_jilid-2.pdf",
+     "sumber": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_2_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Mustashfa_jilid-3.pdf",
+     "sumber": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_3_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "tersedia": false
+    },
+    {
+     "nama": "Al-Mustashfa_jilid-4.pdf",
+     "sumber": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_4_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "tersedia": false
+    }
+   ]
+  },
+  "28_Al-Madkhal-Zaidan": {
+   "judul": "Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah",
+   "penulis": "Abdul Karim Zaidan",
+   "arab": "المدخل لدراسة الشريعة",
+   "catatan": "Cetakan Ar-Risalah.",
+   "sumber_item": "https://archive.org/details/eidhossam770_gmail_20181104",
+   "berkas": [
+    {
+     "nama": "Al-Madkhal-Zaidan.pdf",
+     "sumber": "https://archive.org/download/eidhossam770_gmail_20181104/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9.pdf",
+     "tersedia": true
+    }
+   ]
+  },
+  "29_BELUM-TERSEDIA_Madkhal-Usul-Fiqh-Sawari": {
+   "judul": "Al-Madkhal ila Dirasat Ushul Fiqh al-Islami",
+   "penulis": "Mohd. Fuad Md. Sawari",
+   "arab": "المدخل إلى دراسة أصول الفقه",
+   "catatan": "Tidak tersedia PDF publik. Penerbit IIUM Press (2015, 246 hlm / 2021 2nd ed., 358 hlm, ISBN 9789674910853). Hanya edisi cetak — perlu pembelian.",
+   "sumber_item": "",
+   "berkas": []
+  },
+  "30_BELUM-TERSEDIA_Madkhal-Fiqh-Syarbaji": {
+   "judul": "Al-Madkhal ila Dirasat al-Fiqh al-Islami",
+   "penulis": "Ali asy-Syarbaji",
+   "arab": "المدخل إلى دراسة الفقه الإسلامي",
+   "catatan": "Tidak ditemukan dalam PDF publik. Alternatif terdekat: 05_Al-Fiqh-al-Manhaji (karya bersama Ali asy-Syarbaji) dan 28_Al-Madkhal-Zaidan.",
+   "sumber_item": "",
+   "berkas": []
+  }
+ },
+ "ringkasan": {
+  "total_berkas": 122,
+  "berkas_lokal": 16,
+  "judul": 30
+ }
+}

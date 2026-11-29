@@ -1,0 +1,791 @@
+{
+ "catatan": "Sumber asal (link) tiap berkas — untuk unduh ulang, audit, dan verifikasi. PDF tidak masuk git.",
+ "kitab": {
+  "ihya": {
+   "slug": "01_Ihya-Ulumuddin",
+   "judul": "Ihya' 'Ulumuddin",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "إحياء علوم الدين",
+   "catatan": "Edisi lengkap 4 juz dalam 1 file (1963 hlm).",
+   "item_url": "https://archive.org/details/20250322_20250322_2355",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/20250322_20250322_2355/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%20%D8%A5%D8%AD%D9%8A%D8%A7%D8%A1%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86.pdf",
+     "simpan": "01_Ihya-Ulumuddin/Ihya-Ulumuddin_Al-Ghazali.pdf"
+    }
+   ]
+  },
+  "muwafaqat": {
+   "slug": "02_Al-Muwafaqat",
+   "judul": "Al-Muwafaqat fi Ushul asy-Syariah",
+   "penulis": "Imam Asy-Syatibi",
+   "arab": "الموافقات",
+   "catatan": "Tahqiq Ait Sa'id.",
+   "item_url": "https://archive.org/details/20260426_20260426_1829",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/20260426_20260426_1829/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A7%D8%AA%20%D9%84%D9%84%D8%B4%D8%A7%D8%B7%D8%A8%D9%8A%20%D8%AA%20%D8%A3%D9%8A%D8%AA%20%D8%B3%D8%B9%D9%8A%D8%AF.pdf",
+     "simpan": "02_Al-Muwafaqat/Al-Muwafaqat_Asy-Syatibi.pdf"
+    }
+   ]
+  },
+  "qurthubi": {
+   "slug": "03_Tafsir-Al-Qurthubi",
+   "judul": "Tafsir Al-Qurthubi (Al-Jami' li Ahkam al-Qur'an)",
+   "penulis": "Imam Al-Qurthubi",
+   "arab": "الجامع لأحكام القرآن",
+   "catatan": "10 jilid. QS. Al-Baqarah 168 ada di jilid 1-2.",
+   "item_url": "https://archive.org/details/way2sona_201705",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_01_Tafsir_AlQurtubi_2.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-01.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_02_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-02.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_03_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-03.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_04_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-04.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_05_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-05.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_06_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-06.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_07_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-07.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_08_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-08.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_09_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-09.pdf"
+    },
+    {
+     "url": "https://archive.org/download/way2sona_201705/es_10_Tafsir_AlQurtubi.pdf",
+     "simpan": "03_Tafsir-Al-Qurthubi/Tafsir-Al-Qurthubi_jilid-10.pdf"
+    }
+   ]
+  },
+  "bidayah": {
+   "slug": "04_Bidayatul-Hidayah",
+   "judul": "Bidayatul Hidayah",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "بداية الهداية",
+   "catatan": "",
+   "item_url": "https://archive.org/details/alfirdwsiy2018_gmail_176_20180905",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/alfirdwsiy2018_gmail_176_20180905/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20176.pdf",
+     "simpan": "04_Bidayatul-Hidayah/Bidayatul-Hidayah_Al-Ghazali.pdf"
+    }
+   ]
+  },
+  "manhaji": {
+   "slug": "05_Al-Fiqh-al-Manhaji",
+   "judul": "Al-Fiqh al-Manhaji",
+   "penulis": "Mustafa al-Khin, Mustafa al-Bugha, Ali asy-Syarbaji",
+   "arab": "الفقه المنهجي",
+   "catatan": "3 jilid, mazhab Syafi'i.",
+   "item_url": "https://archive.org/details/fmhji",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/fmhji/fmhji1.pdf",
+     "simpan": "05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-1.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fmhji/fmhji2.pdf",
+     "simpan": "05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-2.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fmhji/fmhji3.pdf",
+     "simpan": "05_Al-Fiqh-al-Manhaji/Al-Fiqh-al-Manhaji_jilid-3.pdf"
+    }
+   ]
+  },
+  "talim": {
+   "slug": "06_Talim-al-Mutaallim",
+   "judul": "Ta'lim al-Muta'allim Thariq at-Ta'allum",
+   "penulis": "Syaikh Az-Zarnuji",
+   "arab": "تعليم المتعلم",
+   "catatan": "",
+   "item_url": "https://archive.org/details/0716ZPdf",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/0716ZPdf/0716%20-%20%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%85%20%D8%B7%D8%B1%D9%82%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85%20%20z%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20%20%20%20pdf%20%20.pdf",
+     "simpan": "06_Talim-al-Mutaallim/Talim-al-Mutaallim_Az-Zarnuji.pdf"
+    }
+   ]
+  },
+  "minhaj": {
+   "slug": "07_Minhajul-Abidin",
+   "judul": "Minhajul 'Abidin",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "منهاج العابدين",
+   "catatan": "",
+   "item_url": "https://archive.org/details/20211016_20211016_0223",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/20211016_20211016_0223/%D9%85%D9%86%D9%87%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86%20%D8%A5%D9%84%D9%89%20%D8%AC%D9%86%D8%A9%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D9%86%20-%20%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85%20%D8%A7%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A.pdf",
+     "simpan": "07_Minhajul-Abidin/Minhajul-Abidin_Al-Ghazali.pdf"
+    }
+   ]
+  },
+  "halalharam": {
+   "slug": "08_Al-Halal-wa-al-Haram",
+   "judul": "Al-Halal wa al-Haram fi al-Islam",
+   "penulis": "Yusuf Al-Qardhawi",
+   "arab": "الحلال والحرام في الإسلام",
+   "catatan": "",
+   "item_url": "https://archive.org/details/834Pdf",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/834Pdf/834%D9%83%D8%AA%D8%A7%D8%A8%20%20pdf%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84%20%D9%88%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf",
+     "simpan": "08_Al-Halal-wa-al-Haram/Al-Halal-wa-al-Haram_Al-Qardhawi.pdf"
+    }
+   ]
+  },
+  "fathulqarib": {
+   "slug": "09_Fathul-Qarib",
+   "judul": "Fathul Qarib al-Mujib",
+   "penulis": "Ibnu Qasim Al-Ghazzi",
+   "arab": "فتح القريب المجيب",
+   "catatan": "",
+   "item_url": "https://archive.org/details/figh-08403",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/figh-08403/Figh%2008403.pdf",
+     "simpan": "09_Fathul-Qarib/Fathul-Qarib_Ibnu-Qasim.pdf"
+    }
+   ]
+  },
+  "adabmufrad": {
+   "slug": "10_Al-Adab-al-Mufrad",
+   "judul": "Al-Adab al-Mufrad",
+   "penulis": "Imam Al-Bukhari",
+   "arab": "الأدب المفرد",
+   "catatan": "",
+   "item_url": "https://archive.org/details/Adb-Mfrd",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/Adb-Mfrd/Adb_Mfrd.pdf",
+     "simpan": "10_Al-Adab-al-Mufrad/Al-Adab-al-Mufrad_Imam-Bukhari.pdf"
+    }
+   ]
+  },
+  "qawaid": {
+   "slug": "11_Al-Asybah-wa-an-Nazhair",
+   "judul": "Al-Qawa'id al-Fiqhiyyah (Al-Asybah wa an-Nazha'ir)",
+   "penulis": "Imam As-Suyuthi",
+   "arab": "الأشباه والنظائر",
+   "catatan": "Cetakan Dar al-Kutub al-'Ilmiyyah.",
+   "item_url": "https://archive.org/details/Pdf0724",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/Pdf0724/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200724%20-%20%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D8%A6%D8%B1%20%D9%84%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A%20-%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9.pdf",
+     "simpan": "11_Al-Asybah-wa-an-Nazhair/Al-Asybah-wa-an-Nazhair_As-Suyuthi.pdf"
+    }
+   ]
+  },
+  "riyadh": {
+   "slug": "12_Riyadhus-Shalihin",
+   "judul": "Riyadhus Shalihin",
+   "penulis": "Imam An-Nawawi",
+   "arab": "رياض الصالحين",
+   "catatan": "Tahqiq al-Halabi.",
+   "item_url": "https://archive.org/details/alfirdwsiy2018_gmail_0821",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/alfirdwsiy2018_gmail_0821/0821%20%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86%20%D9%85%D9%86%20%D8%AD%D8%AF%D9%8A%D8%AB%20%D8%B3%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D9%8A%D9%86%20-%20%D8%AA%20%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A.pdf",
+     "simpan": "12_Riyadhus-Shalihin/Riyadhus-Shalihin_An-Nawawi.pdf"
+    }
+   ]
+  },
+  "umm": {
+   "slug": "13_Al-Umm",
+   "judul": "Al-Umm",
+   "penulis": "Imam Asy-Syafi'i",
+   "arab": "الأم",
+   "catatan": "8 jilid, cetakan Dar al-Fikr.",
+   "item_url": "https://archive.org/details/hm5100",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/hm5100/1.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-1.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/2.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-2.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/3.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-3.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/4.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-4.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/5.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-5.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/6.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-6.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/7.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-7.pdf"
+    },
+    {
+     "url": "https://archive.org/download/hm5100/8.pdf",
+     "simpan": "13_Al-Umm/Al-Umm_jilid-8.pdf"
+    }
+   ]
+  },
+  "khallaf": {
+   "slug": "14_Al-Ijtihad",
+   "judul": "Al-Ijtihad fi asy-Syari'ah al-Islamiyyah",
+   "penulis": "Abdul Wahhab Khallaf",
+   "arab": "الاجتهاد في الشريعة الإسلامية",
+   "catatan": "PERHATIAN: file publik yang tersedia adalah edisi Yusuf Al-Qardhawi dengan judul & tema sama, bukan karya Khallaf.",
+   "item_url": "https://archive.org/details/Pdf0558",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/Pdf0558/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200558%20-%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%87%D8%A7%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20-%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D9%82%D8%B1%D8%B6%D8%A7%D9%88%D9%8A.pdf",
+     "simpan": "14_Al-Ijtihad/Al-Ijtihad-EDISI-QARDHAWI_bukan-Khallaf.pdf"
+    }
+   ]
+  },
+  "abuzahrah": {
+   "slug": "15_Ushul-Fiqh-Abu-Zahrah",
+   "judul": "Ushul Fiqh",
+   "penulis": "Muhammad Abu Zahrah",
+   "arab": "أصول الفقه",
+   "catatan": "",
+   "item_url": "https://archive.org/details/Pdf0433",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/Pdf0433/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20%20%20pdf%20%200433%20-%20%D8%A3%D8%B5%D9%88%D9%84%20%D8%A7%D9%84%D9%81%D9%82%D9%87%20-%20%D8%A3%D8%A8%D9%88%20%D8%B2%D9%87%D8%B1%D8%A9.pdf",
+     "simpan": "15_Ushul-Fiqh-Abu-Zahrah/Ushul-Fiqh_Muhammad-Abu-Zahrah.pdf"
+    }
+   ]
+  },
+  "darurah": {
+   "slug": "16_Ad-Darurah-asy-Syariyyah",
+   "judul": "Nazariyat ad-Darurah asy-Syar'iyyah",
+   "penulis": "(karya setema)",
+   "arab": "الضرورة الشرعية",
+   "catatan": "PERHATIAN: karya setema 'ad-Darurah asy-Syar'iyyah wa tathbiqatuha al-mu'ashirah'; kitab asli Wahbah az-Zuhaili belum tersedia sebagai PDF publik.",
+   "item_url": "https://archive.org/details/20260607_20260607_0216",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/20260607_20260607_0216/%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9_%D9%88%D8%AA%D8%B7%D8%A8%D9%82%D8%A7%D8%AA%D9%87%D8%A7_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%81%D9%82%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.pdf",
+     "simpan": "16_Ad-Darurah-asy-Syariyyah/Ad-Darurah-asy-Syariyyah_karya-setema.pdf"
+    }
+   ]
+  },
+  "bidayamujtahid": {
+   "slug": "17_Bidayatul-Mujtahid",
+   "judul": "Bidayatul Mujtahid wa Nihayatul Muqtashid",
+   "penulis": "Ibnu Rusyd",
+   "arab": "بداية المجتهد",
+   "catatan": "3 bagian, tahqiq Sya'ir, cetakan Al-Khanji.",
+   "item_url": "https://archive.org/details/bnr23394-2",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-0.pdf",
+     "simpan": "17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-1.pdf"
+    },
+    {
+     "url": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-1.pdf",
+     "simpan": "17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-2.pdf"
+    },
+    {
+     "url": "https://archive.org/download/bnr23394-2/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%87%D8%AF%20%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B5%D8%AF%20%D8%B7%20%D8%A7%D9%84%D8%AE%D8%A7%D9%86%D8%AC%D9%8A%20%D8%AA%20%D8%B4%D8%A7%D9%83%D8%B1/bnr23394-2.pdf",
+     "simpan": "17_Bidayatul-Mujtahid/Bidayatul-Mujtahid_bagian-3.pdf"
+    }
+   ]
+  },
+  "adabalim": {
+   "slug": "18_Adab-al-Alim-wa-al-Mutaallim",
+   "judul": "Adab al-'Alim wa al-Muta'allim",
+   "penulis": "KH. Hasyim Asy'ari",
+   "arab": "آداب العالم والمتعلم",
+   "catatan": "",
+   "item_url": "https://archive.org/details/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/AdabAlimMutaalimKHHasyimAsyari.pdffilenameUTF8Adab20Alim20Mutaalim20KH20Hasyim20Asyari/Adab_Alim_Mutaalim_KH_Hasyim_Asyari.pdf%3Bfilename%2A%3D%20UTF-8%27%27Adab%2520Alim%2520Mutaalim%2520KH%2520Hasyim%2520Asyari.pdf",
+     "simpan": "18_Adab-al-Alim-wa-al-Mutaallim/Adab-al-Alim-wa-al-Mutaallim_KH-Hasyim-Asyari.pdf"
+    }
+   ]
+  },
+  "tarbiyatul": {
+   "slug": "19_Tarbiyatul-Aulad",
+   "judul": "Tarbiyatul Aulad fil Islam",
+   "penulis": "Abdullah Nashih Ulwan",
+   "arab": "تربية الأولاد في الإسلام",
+   "catatan": "",
+   "item_url": "https://archive.org/details/iqraaEBook62",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/iqraaEBook62/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D8%A7%D8%AF_%D9%81%D9%8A_%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85.pdf",
+     "simpan": "19_Tarbiyatul-Aulad/Tarbiyatul-Aulad_Abdullah-Nashih-Ulwan.pdf"
+    }
+   ]
+  },
+  "daurulqiyam": {
+   "slug": "20_Daurul-Qiyam-wal-Akhlaq",
+   "judul": "Daurul Qiyam wal Akhlaq fil Iqtishadil Islami",
+   "penulis": "Yusuf Al-Qardhawi",
+   "arab": "دور القيم والأخلاق في الاقتصاد الإسلامي",
+   "catatan": "",
+   "item_url": "https://archive.org/details/4092pdf5071",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/4092pdf5071/4092%20-%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D9%84%D8%A7%D9%82%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D8%A8%D9%8A%20%D8%AF%D9%8A%20%D8%A7%D9%81%20%D8%A7%D9%82%D8%B1%D8%A7%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20pdf%20%20%20%20%205071.pdf",
+     "simpan": "20_Daurul-Qiyam-wal-Akhlaq/Daurul-Qiyam-wal-Akhlaq_Al-Qardhawi.pdf"
+    }
+   ]
+  },
+  "mukashafah": {
+   "slug": "21_Mukashafah-al-Qulub",
+   "judul": "Mukashafah al-Qulub",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "مكاشفة القلوب",
+   "catatan": "",
+   "item_url": "https://archive.org/details/20250323_20250323_1430",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/20250323_20250323_1430/%D8%A3%D8%A8%D9%88%20%D8%AD%D8%A7%D9%85%D8%AF%20%D8%A7%D9%84%D8%BA%D8%B2%D8%A7%D9%84%D9%8A%20%20%D9%85%D9%83%D8%A7%D8%B4%D9%81%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D9%88%D8%A8%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%D8%A8%20%D8%A5%D9%84%D9%89%20%D8%AD%D8%B6%D8%B1%D8%A9%20%D8%B9%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D8%A8.pdf",
+     "simpan": "21_Mukashafah-al-Qulub/Mukashafah-al-Qulub_Al-Ghazali.pdf"
+    }
+   ]
+  },
+  "jawahir": {
+   "slug": "22_Tafsir-Al-Jawahir",
+   "judul": "Tafsir Al-Jawahir fi Tafsir al-Qur'an al-Karim",
+   "penulis": "Thanthawi Jauhari",
+   "arab": "الجواهر في تفسير القرآن",
+   "catatan": "Lengkap 26 juz (edisi modern). QS. Al-Baqarah 168 ada di juz 1-2.",
+   "item_url": "https://archive.org/details/gt-01",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/gt-01/GT01.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-01.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT02.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-02.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT03.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-03.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT04.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-04.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT05.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-05.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT06.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-06.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT07.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-07.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT08.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-08.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT09.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-09.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT10.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-10.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT11.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-11.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT12.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-12.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT13.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-13.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT14.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-14.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT15.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-15.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT16.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-16.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT17.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-17.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT18.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-18.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT19.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-19.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT20.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-20.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT21.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-21.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT22.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-22.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT23.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-23.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT24.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-24.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT25.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-25.pdf"
+    },
+    {
+     "url": "https://archive.org/download/gt-01/GT26.pdf",
+     "simpan": "22_Tafsir-Al-Jawahir/Tafsir-Al-Jawahir_juz-26.pdf"
+    }
+   ]
+  },
+  "fiqhislami": {
+   "slug": "23_Al-Fiqh-al-Islami-wa-Adillatuhu",
+   "judul": "Al-Fiqh al-Islami wa Adillatuhu",
+   "penulis": "Wahbah Az-Zuhaili",
+   "arab": "الفقه الإسلامي وأدلته",
+   "catatan": "8 jilid lengkap.",
+   "item_url": "https://archive.org/details/fia2_20200228",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia1.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-1.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia2.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-2.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia3.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-3.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia4.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-4.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia5.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-5.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia6.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-6.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia7.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-7.pdf"
+    },
+    {
+     "url": "https://archive.org/download/fia2_20200228/%D8%A7%D9%84%D9%81%D9%82%D9%87%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%D9%88%D8%A3%D8%AF%D9%84%D8%AA%D9%87/fia8.pdf",
+     "simpan": "23_Al-Fiqh-al-Islami-wa-Adillatuhu/Al-Fiqh-al-Islami-wa-Adillatuhu_jilid-8.pdf"
+    }
+   ]
+  },
+  "luma": {
+   "slug": "24_Al-Luma",
+   "judul": "Kitab Al-Luma' fi at-Tasawwuf",
+   "penulis": "Abu Nashr As-Sarraj",
+   "arab": "اللمع في التصوف",
+   "catatan": "",
+   "item_url": "https://archive.org/details/alloma3",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/alloma3/alloma3.pdf",
+     "simpan": "24_Al-Luma/Al-Luma-fi-at-Tasawwuf_As-Sarraj.pdf"
+    }
+   ]
+  },
+  "tajalarus": {
+   "slug": "25_Taj-al-Arus",
+   "judul": "Taj al-'Arus min Jawahir al-Qamus",
+   "penulis": "Sayyid Muhammad Murtadha az-Zabidi",
+   "arab": "تاج العروس",
+   "catatan": "40 jilid lengkap (kamus; rujukan tema 'Fikih Nafkah').",
+   "item_url": "https://archive.org/details/alhelawy09",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/alhelawy09/taga01.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-01.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga02.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-02.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga03.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-03.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga04.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-04.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga05.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-05.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga06.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-06.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga07.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-07.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga08.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-08.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga09.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-09.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga10.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-10.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga11.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-11.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga12.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-12.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga13.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-13.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga14.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-14.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga15.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-15.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga16.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-16.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga17.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-17.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga18.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-18.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga19.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-19.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga20.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-20.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga21.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-21.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga22.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-22.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga23.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-23.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga24.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-24.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga25.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-25.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga26.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-26.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga27.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-27.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga28.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-28.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga29.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-29.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga30.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-30.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga31.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-31.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga32.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-32.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga33.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-33.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga34.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-34.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga35.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-35.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga36.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-36.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga37.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-37.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga38.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-38.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga39.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-39.pdf"
+    },
+    {
+     "url": "https://archive.org/download/alhelawy09/taga40.pdf",
+     "simpan": "25_Taj-al-Arus/Taj-al-Arus_jilid-40.pdf"
+    }
+   ]
+  },
+  "hisbah": {
+   "slug": "26_Al-Hisbah-fi-al-Islam",
+   "judul": "Al-Hisbah fi al-Islam",
+   "penulis": "Ibnu Taimiyyah",
+   "arab": "الحسبة في الإسلام",
+   "catatan": "",
+   "item_url": "https://archive.org/details/alfirdwsiy2018_gmail_602_201809",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/alfirdwsiy2018_gmail_602_201809/%D8%A7%D8%A8%D9%86%20%D8%AA%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A8%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%20%D8%A3%D9%88%20%D9%88%D8%B8%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%D8%A7%D9%82%D8%B1%D8%A7%20%20%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86%20%20602.pdf",
+     "simpan": "26_Al-Hisbah-fi-al-Islam/Al-Hisbah-fi-al-Islam_Ibnu-Taimiyyah.pdf"
+    }
+   ]
+  },
+  "mustashfa": {
+   "slug": "27_Al-Mustashfa",
+   "judul": "Al-Mustashfa min 'Ilm al-Ushul",
+   "penulis": "Imam Al-Ghazali",
+   "arab": "المستصفى",
+   "catatan": "4 jilid.",
+   "item_url": "https://archive.org/details/1_20200201_20200201_1051",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_1_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "simpan": "27_Al-Mustashfa/Al-Mustashfa_jilid-1.pdf"
+    },
+    {
+     "url": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_2_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "simpan": "27_Al-Mustashfa/Al-Mustashfa_jilid-2.pdf"
+    },
+    {
+     "url": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_3_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "simpan": "27_Al-Mustashfa/Al-Mustashfa_jilid-3.pdf"
+    },
+    {
+     "url": "https://archive.org/download/1_20200201_20200201_1051/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B5%D9%81%D9%89_%D9%85%D9%86_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_4_%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85.pdf",
+     "simpan": "27_Al-Mustashfa/Al-Mustashfa_jilid-4.pdf"
+    }
+   ]
+  },
+  "zaidan": {
+   "slug": "28_Al-Madkhal-Zaidan",
+   "judul": "Al-Madkhal li Dirasat asy-Syari'ah al-Islamiyyah",
+   "penulis": "Abdul Karim Zaidan",
+   "arab": "المدخل لدراسة الشريعة",
+   "catatan": "Cetakan Ar-Risalah.",
+   "item_url": "https://archive.org/details/eidhossam770_gmail_20181104",
+   "berkas": [
+    {
+     "url": "https://archive.org/download/eidhossam770_gmail_20181104/%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%20%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85%20%D8%B2%D9%8A%D8%AF%D8%A7%D9%86%20%D8%B7%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D8%A9.pdf",
+     "simpan": "28_Al-Madkhal-Zaidan/Al-Madkhal-Zaidan.pdf"
+    }
+   ]
+  },
+  "sawari": {
+   "slug": "29_BELUM-TERSEDIA_Madkhal-Usul-Fiqh-Sawari",
+   "judul": "Al-Madkhal ila Dirasat Ushul Fiqh al-Islami",
+   "penulis": "Mohd. Fuad Md. Sawari",
+   "arab": "المدخل إلى دراسة أصول الفقه",
+   "catatan": "Tidak tersedia PDF publik. Penerbit IIUM Press (2015, 246 hlm / 2021 2nd ed., 358 hlm, ISBN 9789674910853). Hanya edisi cetak — perlu pembelian.",
+   "item_url": "",
+   "berkas": []
+  },
+  "syarbaji": {
+   "slug": "30_BELUM-TERSEDIA_Madkhal-Fiqh-Syarbaji",
+   "judul": "Al-Madkhal ila Dirasat al-Fiqh al-Islami",
+   "penulis": "Ali asy-Syarbaji",
+   "arab": "المدخل إلى دراسة الفقه الإسلامي",
+   "catatan": "Tidak ditemukan dalam PDF publik. Alternatif terdekat: 05_Al-Fiqh-al-Manhaji (karya bersama Ali asy-Syarbaji) dan 28_Al-Madkhal-Zaidan.",
+   "item_url": "",
+   "berkas": []
+  }
+ }
+}

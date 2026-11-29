@@ -1,14 +1,22 @@
-KITAB — kitab.zml.ai.id
-========================
-1) unzip -qo zml-kitab.zip
-2) git add -A && git commit -m "situs kitab" && git push
-3) Cloudflare: Pages -> Create -> Connect to Git -> repo zml
-   Project name ............. kitab-situs
-   Production branch ........ main
-   Framework preset ......... None
-   Build command ............ (kosongkan)
-   Build output directory ... sites/kitab
-4) Custom domains -> kitab.zml.ai.id -> Activate
+KITAB v2 — kitab.zml.ai.id
+===========================
+A. TAMPILAN (sumber + status PDF)
+   unzip -qo zml-kitab.zip
+   rm -f zml-kitab.zip
+   git add -A && git commit -m "kitab: tautan sumber + panel ketersediaan PDF" && git push
+   -> Cloudflare Pages build otomatis, tunggu 30 detik.
 
-Catatan: PDF belum diunggah. Tautan PDF otomatis berlabel "belum diunggah".
-Situs tetap tampil normal. R2 menyusul.
+B. PDF ke R2 (agar tautan PDF hidup)
+   export CLOUDFLARE_API_TOKEN="..."      # token baru, scope: Workers R2 Storage = Edit
+   export CF_ACCOUNT_ID="..."
+   ./scripts/13-pdf-ke-r2.sh              # unduh dari archive.org lalu unggah
+   ./scripts/13-pdf-ke-r2.sh --hanya 13   # satu kitab saja
+   ./scripts/13-pdf-ke-r2.sh --unggah     # hanya unggah, tanpa unduh
+
+C. SETELAH PDF DI R2 — dua langkah di Dashboard (sekali saja)
+   1. Pages -> kitab-situs -> Settings -> Functions -> R2 bindings
+      Variable name: PUSTAKA     Bucket: zml-arsip
+   2. Deploy ulang (Redeploy) supaya binding aktif.
+
+Ringkasan isi: 30 kitab, 122 berkas, 16 berkas sudah tersimpan lokal,
+28 kitab punya tautan sumber archive.org, 2 kitab tanpa PDF publik.
