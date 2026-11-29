@@ -1,18 +1,18 @@
-SUMBER + PDF
-============
-A. Tampilan & katalog (cepat)
+KITAB — tema terang + sumber
+============================
+A. Perbarui tampilan
    unzip -qo zml-kitab.zip && rm -f zml-kitab.zip
-   git add -A && git commit -m "kitab: sumber di setiap titik akses + katalog CSV/TXT" && git push
+   git add -A && git commit -m "kitab: tema terang, judul tema, sumber di tiap baris" && git push
 
-B. PDF + sumber ke R2 (butuh token)
+B. Unggah PDF ke R2 (butuh token)
    export CLOUDFLARE_API_TOKEN="..." CF_ACCOUNT_ID="..." CLOUDFLARE_ACCOUNT_ID="..."
-   ./scripts/13-pdf-ke-r2.sh --hanya 13      # uji 1 kitab
-   ./scripts/13-pdf-ke-r2.sh                 # semua
-
-   Setiap PDF di R2 mendapat pendamping: <nama>.pdf.sumber.txt
-   berisi URL asli archive.org.
+   ./scripts/13-pdf-ke-r2.sh --hanya 13
+   ./scripts/13-pdf-ke-r2.sh
 
 C. Binding (sekali, dashboard)
    Pages -> kitab-situs -> Settings -> Functions -> R2 bindings
-   Variable name: PUSTAKA   Bucket: zml-arsip
-   lalu Deployments -> Redeploy
+   Variable name: PUSTAKA   Bucket: zml-arsip   ->  Redeploy
+
+D. Setelah unggah, perbarui status
+   python3 scripts/14-perbarui-sumber.py     # panel jadi akurat
+   git add -A && git commit -m "sumber.json: status terkini" && git push

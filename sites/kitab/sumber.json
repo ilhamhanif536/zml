@@ -1,6 +1,6 @@
 {
  "dibuat": "2026-11-28",
- "catatan": "Sumber asal tiap berkas (archive.org). Dipakai halaman kitab untuk menautkan sumber & menghitung ketersediaan.",
+ "catatan": "Sumber asal (link) tiap berkas — untuk unduh ulang, audit, dan verifikasi. PDF tidak masuk git.",
  "kitab": {
   "01_Ihya-Ulumuddin": {
    "judul": "Ihya' 'Ulumuddin",
