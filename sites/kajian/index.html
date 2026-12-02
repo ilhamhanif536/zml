@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kajian Teori — zml.ai.id</title>
+<meta name="description" content="Bahan kajian teori, disusun per sub-bahasan.">
+<style>:root{--kertas:#fbfaf7;--kartu:#fff;--garis:#e4e2db;--tinta:#1f2421;--redup:#6f776f;
+--hijau:#1a7f52;--hijau-muda:#eaf5ef;--hijau-garis:#bfe0cf}
+*{box-sizing:border-box}body{margin:0;padding:40px 18px 70px;background:var(--kertas);color:var(--tinta);
+line-height:1.6;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15px}
+.wrap{max-width:760px;margin:0 auto}a{color:var(--hijau)}
+h1{font-size:clamp(24px,4vw,32px);margin:0 0 8px;letter-spacing:-.02em}
+h1 b{color:var(--hijau)}.sub{color:var(--redup);margin:0 0 26px}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+.kartu h2{font-size:15.5px;margin:0 0 10px}
+.kartu p,.kartu li{font-size:13.5px;color:#4a534e;margin:6px 0}
+code{background:var(--hijau-muda);color:#14603e;padding:2px 6px;border-radius:5px;font-size:12.5px;
+border:1px solid var(--hijau-garis);font-family:ui-monospace,monospace}
+pre{background:#f6f8f6;border:1px solid var(--garis);border-radius:10px;padding:14px;overflow:auto;
+font-size:12.5px;line-height:1.5;margin:10px 0 0}
+.btn{display:inline-block;margin-top:14px;padding:10px 16px;border-radius:10px;background:var(--hijau);
+color:#fff;text-decoration:none;font-size:13.5px;font-weight:500}
+.pil{display:inline-block;font-size:10.5px;padding:3px 9px;border-radius:20px;background:var(--hijau-muda);
+color:#14603e;border:1px solid var(--hijau-garis);margin-bottom:10px;letter-spacing:.04em}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--garis);font-size:11.5px;color:var(--redup)}
+footer a{text-decoration:none}</style></head><body><div class="wrap"><span class="pil">TAHAP AWAL</span>
+<h1>Kajian <b>Teori</b></h1>
+<p class="sub">Ruang untuk bahan kajian teori: konsumsi, produksi, distribusi, dan sub-bahasan lain.
+Halaman ini sudah terpasang dan siap diisi.</p>
+
+<div class="kartu">
+  <h2>Belum ada sub-bahasan</h2>
+  <p>Halaman ini akan otomatis berubah menjadi daftar kartu begitu paket bahan dimasukkan.
+  Setiap sub-bahasan menjadi satu halaman dengan alamat bersih, misalnya
+  <code>kajian.zml.ai.id/konsumsi</code>.</p>
+</div>
+
+<div class="kartu">
+  <h2>Cara menambahkan</h2>
+  <pre>mkdir -p kajian-zip
+# taruh berkas di sini: konsumsi.zip, produksi.zip, ...
+python3 scripts/17-bangun-kajian.py
+git add -A &amp;&amp; git commit -m "kajian: tambah sub-bahasan" &amp;&amp; git push
+./scripts/18-unggah-kajian.sh</pre>
+  <p style="margin-top:12px">Satu ZIP = satu sub-bahasan. Isi ZIP berupa PDF;
+  setiap PDF akan punya tombol <b>Buka</b> dan <b>Unduh</b>, dan ZIP-nya tetap tersedia
+  sebagai tombol <b>Unduh semua</b>.</p>
+</div>
+
+<div class="kartu">
+  <h2>Katalog</h2>
+  <p>Daftar seluruh berkas akan tersedia sebagai CSV, sehingga bisa diolah di Excel atau
+  dibagikan tanpa membuka situs ini.</p>
+  <a class="btn" href="/katalog-kajian.csv" download>Katalog CSV</a>
+</div>
+
+<footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
+<a href="https://kitab.zml.ai.id">Pustaka kitab</a></footer>
+</div></body></html>

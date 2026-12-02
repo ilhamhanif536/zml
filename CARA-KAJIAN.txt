@@ -1,0 +1,15 @@
+KAJIAN — kajian.zml.ai.id
+=========================
+1) Taruh ZIP sub-bahasan di folder kajian-zip/  (mis. kosumsi.zip, produksi.zip)
+2) python3 scripts/17-bangun-kajian.py
+   -> menghasilkan sites/kajian/ (beranda + 1 halaman per sub-bahasan)
+   -> menyiapkan _kajian_unggah/<slug>/ (PDF + _paket.zip)
+3) git add -A && git commit -m "kajian: bangun halaman" && git push
+4) ./scripts/18-unggah-kajian.sh            # unggah PDF + ZIP ke R2
+5) Dashboard (sekali): buat project Pages "kajian-situs"
+   - Connect to Git, repo zml, build output directory: sites/kajian
+   - Custom domain: kajian.zml.ai.id
+   - Settings -> Functions -> R2 binding: PUSTAKA = zml-arsip -> Redeploy
+
+URL tiap sub-bahasan: https://kajian.zml.ai.id/<slug>
+Tombol paket        : https://kajian.zml.ai.id/pustaka/kajian/<slug>/_paket.zip

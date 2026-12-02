@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+"""
+Bangun situs kajian dari kumpulan ZIP per sub-bahasan.
+
+    python3 scripts/17-bangun-kajian.py                 # baca ./kajian-zip
+    python3 scripts/17-bangun-kajian.py ./kajian-zip    # folder lain
+
+Yang terjadi:
+  1. Tiap ZIP diekstrak ke ./_kajian/<slug>/  (slug = nama ZIP, tanpa .zip)
+  2. PDF di dalamnya dicatat (nama, ukuran, jumlah halaman bila bisa dibaca)
+  3. Dihasilkan:
+       sites/kajian/index.html            beranda: kartu semua sub-bahasan
+       sites/kajian/<slug>/index.html     halaman sub-bahasan
+       sites/kajian/data/kajian.json      data mentah untuk pencarian
+       sites/kajian/katalog-kajian.csv    daftar berkas + sumber, bisa diunduh
+  4. Berkas siap unggah disiapkan di ./_kajian_unggah/<slug>/
+       <nama>.pdf ...
+       _paket.zip        salinan ZIP asli, untuk tombol "Unduh ZIP"
+
+Judul & deskripsi tiap sub-bahasan diambil dari data/kajian.json bila ada;
+kalau tidak ada, dibuat otomatis dari nama ZIP.
+"""
+import csv
+import html
+import json
+import os
+import re
+import shutil
+import sys
+import unicodedata
+import zipfile
+
+AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SUMBER_ZIP = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AKAR, "kajian-zip")
+EKSTRAK = os.path.join(AKAR, "_kajian")
+UNGGAH = os.path.join(AKAR, "_kajian_unggah")
+SITUS = os.path.join(AKAR, "sites", "kajian")
+DATA = os.path.join(SITUS, "data")
+META = os.path.join(AKAR, "data", "kajian.json")
+
+BASE_PDF = "/pustaka/kajian"          # disajikan Functions -> R2 (prefix kajian)
+
+
+# ---------------------------------------------------------------- utilitas
+def slugify(teks: str) -> str:
+    teks = unicodedata.normalize("NFKD", teks)
+    teks = re.sub(r"[^\w\s-]", "", teks, flags=re.UNICODE).strip().lower()
+    return re.sub(r"[\s_]+", "-", teks) or "tanpa-nama"
+
+
+def judul_otomatis(slug: str) -> str:
+    kata = slug.replace("-", " ").replace("_", " ").split()
+    kecil = {"dan", "di", "ke", "dari", "untuk", "pada", "yang", "the", "of", "and"}
+    hasil = []
+    for i, k in enumerate(kata):
+        hasil.append(k if (i and k.lower() in kecil) else k.capitalize())
+    return " ".join(hasil)
+
+
+def halaman_pdf(path: str):
+    """Jumlah halaman bila pustaka pembaca tersedia; kalau tidak, None."""
+    try:
+        from pypdf import PdfReader  # type: ignore
+        return len(PdfReader(path).pages)
+    except Exception:
+        pass
+    try:
+        import PyPDF2  # type: ignore
+        return len(PyPDF2.PdfReader(path).pages)
+    except Exception:
+        return None
+
+
+def ukuran_enak(n: int) -> str:
+    for satuan in ("B", "KB", "MB", "GB"):
+        if n < 1024 or satuan == "GB":
+            return f"{n:.1f} {satuan}".replace(".0 ", " ")
+        n /= 1024.0
+    return f"{n} B"
+
+
+# ---------------------------------------------------------------- gaya
+CSS = """
+:root{--kertas:#fbfaf7;--kartu:#fff;--garis:#e4e2db;--garis2:#eeede7;--tinta:#1f2421;
+--tinta2:#4a534e;--redup:#6f776f;--hijau:#1a7f52;--hijau-muda:#eaf5ef;--hijau-garis:#bfe0cf;
+--emas:#8a6a13;--emas-muda:#fdf6e3}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 18px 70px;background:var(--kertas);color:var(--tinta);line-height:1.55;
+font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:14.5px}
+.wrap{max-width:1040px;margin:0 auto}
+a{color:var(--hijau)}
+.remah{font-size:12.5px;color:var(--redup);margin-bottom:14px}
+.remah a{color:var(--redup);text-decoration:none;border-bottom:1px dotted var(--garis)}
+.remah a:hover{color:var(--hijau);border-bottom-color:var(--hijau)}
+h1{font-size:clamp(22px,3.6vw,29px);margin:0 0 6px;letter-spacing:-.015em;font-weight:700}
+h1 .no{color:var(--hijau)}
+.sub{color:var(--redup);font-size:13.5px;margin:0 0 22px;max-width:70ch}
+h2{font-size:16px;margin:30px 0 10px;color:var(--tinta)}
+.baris-atas{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 22px}
+input[type=search]{flex:1;min-width:220px;padding:10px 13px;border:1px solid var(--garis);border-radius:10px;
+background:var(--kartu);font:14px inherit;color:var(--tinta)}
+input[type=search]:focus{outline:2px solid var(--hijau-garis);border-color:var(--hijau)}
+.btn{display:inline-block;padding:10px 15px;border-radius:10px;font-size:13px;font-weight:500;
+text-decoration:none;border:1px solid var(--hijau-garis);background:var(--kartu);color:var(--hijau)}
+.btn:hover{background:var(--hijau-muda)}
+.btn.isi{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.btn.isi:hover{background:#166a45}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:16px 18px;
+text-decoration:none;color:inherit;display:block;transition:.16s}
+.kartu:hover{border-color:var(--hijau-garis);transform:translateY(-2px);box-shadow:0 6px 18px rgba(26,127,82,.07)}
+.kartu .no{font-size:11px;color:var(--hijau);font-weight:600;letter-spacing:.06em}
+.kartu h3{margin:4px 0 6px;font-size:15.5px;line-height:1.35}
+.kartu p{margin:0;font-size:12.5px;color:var(--redup)}
+.kartu .meta{margin-top:10px;font-size:11.5px;color:var(--redup);display:flex;gap:10px;flex-wrap:wrap}
+.pil{display:inline-block;font-size:10.5px;padding:2px 8px;border-radius:20px;background:var(--hijau-muda);
+color:#14603e;border:1px solid var(--hijau-garis)}
+.daftar{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;overflow:hidden}
+.baris{display:flex;gap:14px;align-items:center;padding:13px 16px;border-bottom:1px solid var(--garis2)}
+.baris:last-child{border-bottom:none}
+.baris:hover{background:#fafcfb}
+.baris .ikon{width:34px;height:34px;flex:none;border-radius:8px;background:var(--hijau-muda);
+color:var(--hijau);display:grid;place-items:center;font-size:11px;font-weight:700;border:1px solid var(--hijau-garis)}
+.baris .isi{flex:1;min-width:0}
+.baris .nama{font-weight:500;font-size:13.5px;word-break:break-word}
+.baris .ket{font-size:11.5px;color:var(--redup);margin-top:2px}
+.baris .aksi{flex:none;display:flex;gap:8px;align-items:center}
+.baris .aksi a{font-size:12px;text-decoration:none;padding:7px 12px;border-radius:8px;
+border:1px solid var(--hijau-garis);color:var(--hijau);background:var(--kartu);white-space:nowrap}
+.baris .aksi a:hover{background:var(--hijau-muda)}
+.kotak{background:var(--kartu);border:1px solid var(--garis);border-left:4px solid #d4a72c;
+border-radius:10px;padding:13px 16px;font-size:12.5px;color:var(--tinta2);margin:18px 0}
+.kotak.biru{border-left-color:var(--hijau);background:var(--hijau-muda)}
+.kosong{padding:36px 18px;text-align:center;color:var(--redup);font-size:13px}
+footer{margin:38px 0 0;padding-top:16px;border-top:1px solid var(--garis);font-size:11.5px;color:var(--redup)}
+footer a{color:var(--hijau);text-decoration:none}
+@media(max-width:620px){
+ body{padding:18px 13px 60px}
+ .baris{flex-wrap:wrap}
+ .baris .aksi{width:100%;padding-left:48px}
+ .grid{grid-template-columns:1fr}
+}
+"""
+
+
+def kepala(judul: str, deskripsi: str) -> str:
+    return f"""<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(judul)}</title>
+<meta name="description" content="{html.escape(deskripsi)}">
+<style>{CSS}</style></head><body><div class="wrap">"""
+
+
+def kaki(extra: str = "") -> str:
+    return f"""{extra}<footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
+<a href="https://kitab.zml.ai.id">Pustaka kitab</a></footer>
+</div></body></html>"""
+
+
+# ---------------------------------------------------------------- kumpulkan
+def baca_meta():
+    if os.path.exists(META):
+        try:
+            return json.load(open(META))
+        except Exception:
+            pass
+    return {"sub_bahasan": []}
+
+
+def main():
+    if not os.path.isdir(SUMBER_ZIP):
+        print(f"!! folder ZIP tidak ada: {SUMBER_ZIP}")
+        print("   buat folder itu dan taruh ZIP sub-bahasan di dalamnya, mis.:")
+        print("   kajian-zip/konsumsi.zip  kajian-zip/produksi.zip")
+        sys.exit(1)
+
+    zipnya = sorted(f for f in os.listdir(SUMBER_ZIP) if f.lower().endswith(".zip"))
+    if not zipnya:
+        print(f"!! tidak ada .zip di {SUMBER_ZIP}")
+        sys.exit(1)
+
+    meta = baca_meta()
+    peta_meta = {m["slug"]: m for m in meta.get("sub_bahasan", [])}
+
+    os.makedirs(DATA, exist_ok=True)
+    os.makedirs(UNGGAH, exist_ok=True)
+    os.makedirs(SITUS, exist_ok=True)
+
+    hasil, baris_csv = [], []
+    for urut, nama_zip in enumerate(zipnya, start=1):
+        asal = os.path.join(SUMBER_ZIP, nama_zip)
+        slug = slugify(os.path.splitext(nama_zip)[0])
+        m = peta_meta.get(slug, {})
+        judul = m.get("judul") or judul_otomatis(slug)
+        deskripsi = m.get("deskripsi") or ""
+
+        tujuan = os.path.join(EKSTRAK, slug)
+        if os.path.isdir(tujuan):
+            shutil.rmtree(tujuan)
+        os.makedirs(tujuan, exist_ok=True)
+        with zipfile.ZipFile(asal) as z:
+            for info in z.infolist():
+                if info.filename.startswith("__MACOSX") or info.filename.endswith("/"):
+                    continue
+                z.extract(info, tujuan)
+
+        pdfs = []
+        for akar_, _, berkas in os.walk(tujuan):
+            for b in sorted(berkas):
+                if not b.lower().endswith(".pdf"):
+                    continue
+                p = os.path.join(akar_, b)
+                rel = os.path.relpath(p, tujuan)
+                ukuran = os.path.getsize(p)
+                hal = halaman_pdf(p)
+                pdfs.append({
+                    "nama": b, "rel": rel.replace(os.sep, "/"), "ukuran": ukuran,
+                    "ukuran_enak": ukuran_enak(ukuran), "halaman": hal,
+                })
+                baris_csv.append({
+                    "sub_bahasan": judul, "slug": slug, "berkas": b,
+                    "ukuran": ukuran_enak(ukuran), "halaman": hal or "",
+                    "alamat": f"{BASE_PDF}/{slug}/{b}", "sumber": m.get("sumber", ""),
+                })
+        pdfs.sort(key=lambda x: x["nama"].lower())
+
+        # folder unggah
+        unggah = os.path.join(UNGGAH, slug)
+        if os.path.isdir(unggah):
+            shutil.rmtree(unggah)
+        os.makedirs(unggah, exist_ok=True)
+        for item in pdfs:
+            src = os.path.join(tujuan, item["rel"])
+            shutil.copy2(src, os.path.join(unggah, item["nama"]))
+        shutil.copy2(asal, os.path.join(unggah, "_paket.zip"))
+
+        total_hal = sum(p["halaman"] or 0 for p in pdfs)
+        total_ukuran = sum(p["ukuran"] for p in pdfs)
+        hasil.append({
+            "urut": urut, "slug": slug, "judul": judul, "deskripsi": deskripsi,
+            "berkas": pdfs, "jumlah": len(pdfs),
+            "halaman": total_hal or None, "ukuran": total_ukuran,
+            "ukuran_enak": ukuran_enak(total_ukuran),
+            "zip": "_paket.zip", "zip_ukuran": os.path.getsize(asal),
+            "zip_ukuran_enak": ukuran_enak(os.path.getsize(asal)),
+            "sumber": m.get("sumber", ""),
+        })
+        print(f"  {urut:>2}. {slug:<22} {len(pdfs):>2} PDF  {ukuran_enak(total_ukuran):>9}"
+              f"  {('±' + str(total_hal) + ' hlm') if total_hal else ''}")
+
+    # ---------- data ----------
+    json.dump({"dibuat_otomatis": True, "sub_bahasan": hasil},
+              open(os.path.join(DATA, "kajian.json"), "w"), ensure_ascii=False, indent=1)
+
+    with open(os.path.join(SITUS, "katalog-kajian.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["sub_bahasan", "slug", "berkas", "ukuran", "halaman",
+                                          "alamat", "sumber"])
+        w.writeheader()
+        w.writerows(baris_csv)
+
+    # ---------- halaman sub-bahasan ----------
+    for h in hasil:
+        kartu_berkas = []
+        for i, p in enumerate(h["berkas"], start=1):
+            ket = [p["ukuran_enak"]]
+            if p["halaman"]:
+                ket.append(f'{p["halaman"]} hlm')
+            kartu_berkas.append(f"""<div class="baris">
+  <div class="ikon">PDF</div>
+  <div class="isi"><div class="nama">{html.escape(p['nama'])}</div>
+  <div class="ket">{' · '.join(ket)}</div></div>
+  <div class="aksi">
+    <a href="{BASE_PDF}/{h['slug']}/{html.escape(p['nama'])}" target="_blank" rel="noopener">Buka ↗</a>
+    <a href="{BASE_PDF}/{h['slug']}/{html.escape(p['nama'])}" download>Unduh</a>
+  </div></div>""")
+        isi = "\n".join(kartu_berkas) if kartu_berkas else \
+            '<div class="kosong">Belum ada PDF di dalam paket ini.</div>'
+
+        satu = kepala(f"{h['judul']} — Kajian zml.ai.id", h["deskripsi"] or h["judul"])
+        satu += f"""<div class="remah"><a href="https://zml.ai.id">zml.ai.id</a> /
+<a href="https://kajian.zml.ai.id">kajian</a> / {html.escape(h['judul'])}</div>
+<h1>{html.escape(h['judul'])}</h1>
+<p class="sub">{html.escape(h['deskripsi']) if h['deskripsi'] else f"{h['jumlah']} berkas PDF untuk sub-bahasan ini."}</p>
+<div class="baris-atas">
+  <a class="btn isi" href="{BASE_PDF}/{h['slug']}/_paket.zip" download>Unduh semua (ZIP · {h['zip_ukuran_enak']})</a>
+  <a class="btn" href="https://kajian.zml.ai.id">← Semua sub-bahasan</a>
+  <span class="pil">{h['jumlah']} berkas</span>
+  <span class="pil">{h['ukuran_enak']}</span>
+  {f'<span class="pil">±{h["halaman"]} halaman</span>' if h['halaman'] else ''}
+</div>
+<div class="daftar">{isi}</div>
+<div class="kotak biru"><b>Cara pakai.</b> Klik <b>Buka ↗</b> untuk membaca langsung di peramban
+(tidak perlu mengunduh). Gunakan <b>Unduh</b> bila ingin menyimpan satu berkas, atau
+<b>Unduh semua</b> untuk mengambil seluruh sub-bahasan sebagai satu ZIP.</div>"""
+        if h["sumber"]:
+            satu += f'<div class="kotak"><b>Sumber.</b> <a href="{html.escape(h["sumber"])}" target="_blank" rel="noopener">{html.escape(h["sumber"])}</a></div>'
+        satu += kaki()
+        os.makedirs(os.path.join(SITUS, h["slug"]), exist_ok=True)
+        open(os.path.join(SITUS, h["slug"], "index.html"), "w").write(satu)
+
+    # ---------- beranda ----------
+    kartu = []
+    for h in hasil:
+        ket = f"{h['jumlah']} berkas · {h['ukuran_enak']}"
+        if h["halaman"]:
+            ket += f" · ±{h['halaman']} hlm"
+        kartu.append(f"""<a class="kartu" href="/{h['slug']}">
+  <div class="no">{h['urut']:02d}</div>
+  <h3>{html.escape(h['judul'])}</h3>
+  <p>{html.escape(h['deskripsi']) if h['deskripsi'] else 'Buka untuk melihat daftar berkas.'}</p>
+  <div class="meta"><span>{ket}</span></div>
+</a>""")
+    grid = "\n".join(kartu)
+    total_berkas = sum(h["jumlah"] for h in hasil)
+    total_ukuran = ukuran_enak(sum(h["ukuran"] for h in hasil))
+
+    beranda = kepala("Kajian Teori — zml.ai.id",
+                     "Kumpulan bahan kajian teori, dirapikan per sub-bahasan.")
+    beranda += f"""<h1>Kajian <span class="no">Teori</span></h1>
+<p class="sub">Bahan bacaan untuk kajian teori, disusun per sub-bahasan.
+{len(hasil)} sub-bahasan · {total_berkas} berkas PDF · {total_ukuran}.
+Setiap berkas bisa dibaca langsung, dan tiap sub-bahasan bisa diunduh sebagai satu paket.</p>
+<div class="baris-atas">
+  <input type="search" id="q" placeholder="Cari sub-bahasan… (mis. konsumsi, produksi)">
+  <a class="btn" href="/katalog-kajian.csv" download>Katalog CSV</a>
+</div>
+<div class="grid" id="grid">
+{grid}
+</div>
+<div class="kotak"><b>Belum menemukan yang dicari?</b> Semua berkas juga terdaftar di
+<a href="/katalog-kajian.csv">katalog-kajian.csv</a> — satu baris per berkas, lengkap dengan
+alamat dan sumbernya, sehingga bisa diolah dengan Excel atau dibagikan tanpa membuka situs ini.</div>
+{('<div class="kotak biru"><b>Isi masih bisa bertambah.</b> Sub-bahasan baru otomatis muncul di halaman ini setelah paketnya ditambahkan.</div>' if len(hasil) < 3 else '')}
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {{
+  const t = q.value.toLowerCase().trim();
+  document.querySelectorAll('#grid .kartu').forEach(k => {{
+    k.style.display = k.textContent.toLowerCase().includes(t) ? '' : 'none';
+  }});
+}});
+</script>"""
+    beranda += kaki()
+    open(os.path.join(SITUS, "index.html"), "w").write(beranda)
+
+    # ---------- pelengkap ----------
+    open(os.path.join(SITUS, "robots.txt"), "w").write(
+        "User-agent: *\nAllow: /\nSitemap: https://kajian.zml.ai.id/sitemap.xml\n")
+    urls = "".join(f"<url><loc>https://kajian.zml.ai.id/{h['slug']}</loc></url>" for h in hasil)
+    open(os.path.join(SITUS, "sitemap.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        f"<url><loc>https://kajian.zml.ai.id/</loc></url>{urls}</urlset>\n")
+    open(os.path.join(SITUS, "_headers"), "w").write(
+        "/*\n  X-Frame-Options: DENY\n  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n"
+        "  Strict-Transport-Security: max-age=31536000; includeSubDomains\n")
+    open(os.path.join(SITUS, "404.html"), "w").write(
+        kepala("Tidak ditemukan — Kajian", "Halaman tidak ada.")
+        + '<h1>404</h1><p class="sub">Sub-bahasan ini belum ada atau namanya berubah.</p>'
+          '<a class="btn isi" href="/">Semua sub-bahasan</a>' + kaki())
+
+    print(f"\nselesai: {len(hasil)} sub-bahasan, {total_berkas} berkas, {total_ukuran}")
+    print(f"  halaman : sites/kajian/  (beranda + {len(hasil)} halaman sub-bahasan)")
+    print(f"  unggah  : _kajian_unggah/{'<slug>'}/  (PDF + _paket.zip)")
+    print(f"  katalog : sites/kajian/katalog-kajian.csv")
+    print("\nlanjut:")
+    print("  git add -A && git commit -m 'kajian: bangun halaman' && git push")
+    print("  ./scripts/18-unggah-kajian.sh          # PDF + ZIP ke R2")
+
+
+if __name__ == "__main__":
+    main()

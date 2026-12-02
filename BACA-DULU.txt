@@ -1,0 +1,37 @@
+KAJIAN — kajian.zml.ai.id
+=========================
+ZIP ini SUDAH berisi halaman kajian yang bisa langsung terbit (sites/kajian/).
+
+LANGKAH 1 — unggah ZIP ini ke codespace (drag ke panel Explorer), lalu:
+
+   unzip -qo zml-kajian.zip
+   rm -f zml-kajian.zip
+   git add -A && git commit -m "kajian: halaman awal + skrip" && git push
+
+LANGKAH 2 — buat project Pages (sekali, di Dashboard):
+   Workers & Pages -> Create -> Pages -> Connect to Git -> repo zml
+   Project name ............ kajian-situs
+   Framework preset ........ None
+   Build command ........... (kosongkan)
+   Build output directory .. sites/kajian
+   -> Save and Deploy
+   -> Custom domains -> kajian.zml.ai.id -> Activate
+
+   Setelah ini https://kajian.zml.ai.id menampilkan halaman "belum ada sub-bahasan".
+
+LANGKAH 3 — masukkan bahan Anda:
+   mkdir -p kajian-zip
+   (taruh konsumsi.zip, produksi.zip, dst di situ)
+   python3 scripts/17-bangun-kajian.py
+   git add -A && git commit -m "kajian: tambah sub-bahasan" && git push
+
+LANGKAH 4 — berkas PDF ke R2:
+   ./scripts/15-unggah-mudah.sh          # sekali: simpan token
+   ./scripts/18-unggah-kajian.sh
+   lalu Dashboard -> kajian-situs -> Settings -> Functions
+        R2 binding: PUSTAKA = zml-arsip -> Redeploy
+
+Alamat hasil:
+   https://kajian.zml.ai.id/             beranda (kartu sub-bahasan)
+   https://kajian.zml.ai.id/konsumsi     satu sub-bahasan
+   .../pustaka/kajian/konsumsi/_paket.zip   unduh paket ZIP

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kajian.zml.ai.id/sitemap.xml
