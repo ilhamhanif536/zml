@@ -1,21 +1,8 @@
-PERBAIKAN KAJIAN — beranda tertimpa placeholder
-===============================================
-Penyebab: zml-logo-kredit.zip ikut membawa beranda placeholder.
-Isi sub-bahasan Anda TIDAK hilang.
+LOGO + KREDIT  (opsional, kalau zip lain sudah dijalankan)
+=========================================================
+unzip -qo zml-logo-kredit.zip
+rm -f zml-logo-kredit.zip
+git add -A && git commit -m "logo byzamil + kredit penulis" && git push
 
-1) unzip -qo zml-perbaikan-kajian.zip
-   rm -f zml-perbaikan-kajian.zip
-
-2) python3 scripts/19-perbaiki-beranda.py
-   -> membaca folder sub-bahasan yang sudah ada
-   -> menulis ulang beranda + sitemap
-   -> TIDAK menghapus apa pun
-
-3) git add -A && git commit -m "kajian: pulihkan beranda" && git push
-
-Kalau ingin isi terbaru sekalian dari ZIP Anda:
-   python3 scripts/17-bangun-kajian.py --statis
-   git add -A && git commit -m "kajian: isi" && git push
-
-Skrip 17 kini hanya menghapus folder yang dibuatnya sendiri
-(bertanda .dibuat-skrip-17), jadi halaman buatan tangan aman.
+Berisi: sites/utama, sites/kitab, sites/kajian, assets/favicon.svg,
+dan scripts/17 (template footer untuk halaman kajian berikutnya).

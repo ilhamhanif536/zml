@@ -196,16 +196,9 @@ def main():
             shutil.rmtree(lama)
     # halaman sub-bahasan lama (folder berisi index.html) dihapus,
     # berkas inti situs (index.html, 404.html, dll.) dipertahankan
-    # hanya folder yang PUNYA PENANDA hasil skrip ini yang dihapus,
-    # supaya halaman buatan tangan tidak ikut terhapus
     for nama in os.listdir(SITUS):
         sub = os.path.join(SITUS, nama)
-        if not os.path.isdir(sub):
-            continue
-        penanda = os.path.join(sub, ".dibuat-skrip-17")
-        punya_berkas = os.path.isdir(os.path.join(sub, "berkas"))
-        punya_paket = os.path.exists(os.path.join(sub, "_paket.zip"))
-        if penanda in os.listdir(sub) or punya_berkas or punya_paket:
+        if os.path.isdir(sub) and os.path.exists(os.path.join(sub, "index.html")):
             shutil.rmtree(sub)
 
     os.makedirs(DATA, exist_ok=True)
@@ -346,7 +339,6 @@ def main():
         satu += kaki()
         os.makedirs(os.path.join(SITUS, h["slug"]), exist_ok=True)
         open(os.path.join(SITUS, h["slug"], "index.html"), "w").write(satu)
-        open(os.path.join(SITUS, h["slug"], ".dibuat-skrip-17"), "w").write("dibuat otomatis\n")
 
     # ---------- beranda ----------
     kartu = []
