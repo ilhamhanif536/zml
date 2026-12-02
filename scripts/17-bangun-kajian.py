@@ -31,14 +31,19 @@ import unicodedata
 import zipfile
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SUMBER_ZIP = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AKAR, "kajian-zip")
+ARG = [a for a in sys.argv[1:] if not a.startswith("--")]
+MODE_STATIS = "--statis" in sys.argv          # PDF dititipkan ke dalam situs (tanpa R2)
+BATAS_MB = 25                                  # batas berkas Cloudflare Pages
+SUMBER_ZIP = ARG[0] if ARG else os.path.join(AKAR, "kajian-zip")
 EKSTRAK = os.path.join(AKAR, "_kajian")
 UNGGAH = os.path.join(AKAR, "_kajian_unggah")
 SITUS = os.path.join(AKAR, "sites", "kajian")
 DATA = os.path.join(SITUS, "data")
 META = os.path.join(AKAR, "data", "kajian.json")
 
-BASE_PDF = "/pustaka/kajian"          # disajikan Functions -> R2 (prefix kajian)
+BASE_PDF = "/pustaka/kajian"          # mode R2 (default)
+if MODE_STATIS:
+    BASE_PDF = ""                     # mode statis: alamat relatif per sub-bahasan
 
 
 # ---------------------------------------------------------------- utilitas
@@ -182,10 +187,22 @@ def main():
     meta = baca_meta()
     peta_meta = {m["slug"]: m for m in meta.get("sub_bahasan", [])}
 
+    # ---- bersihkan hasil lama agar tidak menumpuk ----
+    for lama in (EKSTRAK, UNGGAH):
+        if os.path.isdir(lama):
+            shutil.rmtree(lama)
+    # halaman sub-bahasan lama (folder berisi index.html) dihapus,
+    # berkas inti situs (index.html, 404.html, dll.) dipertahankan
+    for nama in os.listdir(SITUS):
+        sub = os.path.join(SITUS, nama)
+        if os.path.isdir(sub) and os.path.exists(os.path.join(sub, "index.html")):
+            shutil.rmtree(sub)
+
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(UNGGAH, exist_ok=True)
     os.makedirs(SITUS, exist_ok=True)
 
+    print("==> membersihkan hasil sebelumnya (agar tidak menumpuk)")
     hasil, baris_csv = [], []
     for urut, nama_zip in enumerate(zipnya, start=1):
         asal = os.path.join(SUMBER_ZIP, nama_zip)
@@ -224,15 +241,35 @@ def main():
                 })
         pdfs.sort(key=lambda x: x["nama"].lower())
 
-        # folder unggah
+        # ---- mode statis: titipkan berkas ke dalam situs ----
+        alamat_pdf = BASE_PDF
+        if MODE_STATIS:
+            tujuan_statis = os.path.join(SITUS, slug, "berkas")
+            if os.path.isdir(tujuan_statis):
+                shutil.rmtree(tujuan_statis)
+            os.makedirs(tujuan_statis, exist_ok=True)
+            for item in pdfs:
+                src = os.path.join(tujuan, item["rel"])
+                shutil.copy2(src, os.path.join(tujuan_statis, item["nama"]))
+                if item["ukuran"] > BATAS_MB * 1024 * 1024:
+                    print(f"     !! {item['nama']} > {BATAS_MB} MB — akan ditolak Cloudflare Pages")
+            # ZIP ikut dititipkan bila muat
+            if os.path.getsize(asal) <= BATAS_MB * 1024 * 1024:
+                shutil.copy2(asal, os.path.join(SITUS, slug, "_paket.zip"))
+            else:
+                print(f"     !! {nama_zip} > {BATAS_MB} MB — ZIP tidak dititipkan")
+            alamat_pdf = "berkas"
+
+        # folder unggah (dipakai mode R2)
         unggah = os.path.join(UNGGAH, slug)
         if os.path.isdir(unggah):
             shutil.rmtree(unggah)
         os.makedirs(unggah, exist_ok=True)
-        for item in pdfs:
-            src = os.path.join(tujuan, item["rel"])
-            shutil.copy2(src, os.path.join(unggah, item["nama"]))
-        shutil.copy2(asal, os.path.join(unggah, "_paket.zip"))
+        if not MODE_STATIS:
+            for item in pdfs:
+                src = os.path.join(tujuan, item["rel"])
+                shutil.copy2(src, os.path.join(unggah, item["nama"]))
+            shutil.copy2(asal, os.path.join(unggah, "_paket.zip"))
 
         total_hal = sum(p["halaman"] or 0 for p in pdfs)
         total_ukuran = sum(p["ukuran"] for p in pdfs)
@@ -242,6 +279,8 @@ def main():
             "halaman": total_hal or None, "ukuran": total_ukuran,
             "ukuran_enak": ukuran_enak(total_ukuran),
             "zip": "_paket.zip", "zip_ukuran": os.path.getsize(asal),
+            "alamat_pdf": ("berkas" if MODE_STATIS else f"{BASE_PDF}/{slug}"),
+            "alamat_zip": ("_paket.zip" if MODE_STATIS else f"{BASE_PDF}/{slug}/_paket.zip"),
             "zip_ukuran_enak": ukuran_enak(os.path.getsize(asal)),
             "sumber": m.get("sumber", ""),
         })
@@ -270,8 +309,8 @@ def main():
   <div class="isi"><div class="nama">{html.escape(p['nama'])}</div>
   <div class="ket">{' · '.join(ket)}</div></div>
   <div class="aksi">
-    <a href="{BASE_PDF}/{h['slug']}/{html.escape(p['nama'])}" target="_blank" rel="noopener">Buka ↗</a>
-    <a href="{BASE_PDF}/{h['slug']}/{html.escape(p['nama'])}" download>Unduh</a>
+    <a href="{h.get('alamat_pdf','')}/{html.escape(p['nama'])}" target="_blank" rel="noopener">Buka ↗</a>
+    <a href="{h.get('alamat_pdf','')}/{html.escape(p['nama'])}" download>Unduh</a>
   </div></div>""")
         isi = "\n".join(kartu_berkas) if kartu_berkas else \
             '<div class="kosong">Belum ada PDF di dalam paket ini.</div>'
@@ -282,7 +321,7 @@ def main():
 <h1>{html.escape(h['judul'])}</h1>
 <p class="sub">{html.escape(h['deskripsi']) if h['deskripsi'] else f"{h['jumlah']} berkas PDF untuk sub-bahasan ini."}</p>
 <div class="baris-atas">
-  <a class="btn isi" href="{BASE_PDF}/{h['slug']}/_paket.zip" download>Unduh semua (ZIP · {h['zip_ukuran_enak']})</a>
+  <a class="btn isi" href="{h.get('alamat_zip','')}" download>Unduh semua (ZIP · {h['zip_ukuran_enak']})</a>
   <a class="btn" href="https://kajian.zml.ai.id">← Semua sub-bahasan</a>
   <span class="pil">{h['jumlah']} berkas</span>
   <span class="pil">{h['ukuran_enak']}</span>
@@ -366,7 +405,11 @@ q.addEventListener('input', () => {{
     print(f"  katalog : sites/kajian/katalog-kajian.csv")
     print("\nlanjut:")
     print("  git add -A && git commit -m 'kajian: bangun halaman' && git push")
-    print("  ./scripts/18-unggah-kajian.sh          # PDF + ZIP ke R2")
+    if MODE_STATIS:
+        print("  (mode statis) PDF & ZIP sudah dititipkan di sites/kajian/<slug>/")
+        print("  cukup: git add -A && git commit -m 'kajian: isi' && git push")
+    else:
+        print("  ./scripts/18-unggah-kajian.sh          # PDF + ZIP ke R2")
 
 
 if __name__ == "__main__":

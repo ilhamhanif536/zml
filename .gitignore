@@ -1,4 +1,27 @@
+# JANGAN simpan PDF / data besar di git
+dist/
 *.pdf
-_pustaka/
-Koleksi_Kitab_Halal_Lifestyle/
-*.zip
+!docs/**/*.pdf
+node_modules/
+.wrangler/
+.DS_Store
+*.log
+
+# pratinjau lokal (dibuat oleh scripts/09-pratinjau-lokal.sh)
+_pratinjau/
+
+# kredensial rclone & token — JANGAN pernah di-commit
+rclone.conf
+.env
+.env.*
+!.env.example
+__pycache__/
+
+# ---- bahan kajian ----
+# PDF yang dititipkan ke situs (mode --statis) HARUS ikut git:
+!sites/kajian/**/*.pdf
+# hasil antara (dibuat ulang tiap kali skrip 17 dijalankan)
+_kajian/
+_kajian_unggah/
+# ZIP sumber boleh disimpan, tapi tidak wajib
+# kajian-zip/

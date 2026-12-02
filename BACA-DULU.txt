@@ -1,37 +1,16 @@
-KAJIAN — kajian.zml.ai.id
-=========================
-ZIP ini SUDAH berisi halaman kajian yang bisa langsung terbit (sites/kajian/).
-
-LANGKAH 1 — unggah ZIP ini ke codespace (drag ke panel Explorer), lalu:
-
-   unzip -qo zml-kajian.zip
+KAJIAN — tanpa R2 (mode statis)
+===============================
+1) unzip -qo zml-kajian.zip
    rm -f zml-kajian.zip
-   git add -A && git commit -m "kajian: halaman awal + skrip" && git push
+   git add -A && git commit -m "kajian: skrip + gitignore" && git push
 
-LANGKAH 2 — buat project Pages (sekali, di Dashboard):
-   Workers & Pages -> Create -> Pages -> Connect to Git -> repo zml
-   Project name ............ kajian-situs
-   Framework preset ........ None
-   Build command ........... (kosongkan)
-   Build output directory .. sites/kajian
-   -> Save and Deploy
-   -> Custom domains -> kajian.zml.ai.id -> Activate
+2) python3 scripts/17-bangun-kajian.py --statis
+   git add -A && git commit -m "kajian: isi sub-bahasan" && git push
 
-   Setelah ini https://kajian.zml.ai.id menampilkan halaman "belum ada sub-bahasan".
+SELESAI. Tidak ada token, tidak ada R2, tidak ada unggah.
 
-LANGKAH 3 — masukkan bahan Anda:
-   mkdir -p kajian-zip
-   (taruh konsumsi.zip, produksi.zip, dst di situ)
-   python3 scripts/17-bangun-kajian.py
-   git add -A && git commit -m "kajian: tambah sub-bahasan" && git push
-
-LANGKAH 4 — berkas PDF ke R2:
-   ./scripts/15-unggah-mudah.sh          # sekali: simpan token
-   ./scripts/18-unggah-kajian.sh
-   lalu Dashboard -> kajian-situs -> Settings -> Functions
-        R2 binding: PUSTAKA = zml-arsip -> Redeploy
-
-Alamat hasil:
-   https://kajian.zml.ai.id/             beranda (kartu sub-bahasan)
-   https://kajian.zml.ai.id/konsumsi     satu sub-bahasan
-   .../pustaka/kajian/konsumsi/_paket.zip   unduh paket ZIP
+Catatan:
+- _kajian/ dan _kajian_unggah/ adalah hasil antara -> diabaikan git
+- aman dijalankan berkali-kali: hasil lama dibersihkan dulu, tidak menumpuk
+- PDF yang dititipkan otomatis ikut ter-commit (aturan !sites/kajian/**/*.pdf)
+- batas 25 MB per berkas (batas Cloudflare Pages)
