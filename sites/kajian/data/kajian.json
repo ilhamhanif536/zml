@@ -1,3 +1,308 @@
 {
- "sub_bahasan": []
+ "dibuat_otomatis": true,
+ "sub_bahasan": [
+  {
+   "urut": 1,
+   "slug": "fikih-konsumsi-al-ghazali",
+   "judul": "Fikih Konsumsi Al Ghazali",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "D02_al-Ghazali_Ihya_Book37_Niyyah_Ikhlas_Sidq_Arabic.pdf",
+     "rel": "D02_al-Ghazali_Ihya_Book37_Niyyah_Ikhlas_Sidq_Arabic.pdf",
+     "ukuran": 6344057,
+     "ukuran_enak": "6.1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D03_al-Ghazali_Mizan_al-Amal_Arabic_ed_Dunya.pdf",
+     "rel": "D03_al-Ghazali_Mizan_al-Amal_Arabic_ed_Dunya.pdf",
+     "ukuran": 15471319,
+     "ukuran_enak": "14.8 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D04_al-Ghazali_On_Breaking_the_Two_Desires_EN.pdf",
+     "rel": "D04_al-Ghazali_On_Breaking_the_Two_Desires_EN.pdf",
+     "ukuran": 6336906,
+     "ukuran_enak": "6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D05_al-Ghazali_Etiquette_of_Living_EN.pdf",
+     "rel": "D05_al-Ghazali_Etiquette_of_Living_EN.pdf",
+     "ukuran": 3408217,
+     "ukuran_enak": "3.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D06_al-Ghazali_Alchemy_of_Happiness_Field_1910.pdf",
+     "rel": "D06_al-Ghazali_Alchemy_of_Happiness_Field_1910.pdf",
+     "ukuran": 6403259,
+     "ukuran_enak": "6.1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D07_al-Ghazali_Ihya_Jilid_2_Arab_Pengantar_Tabana.pdf",
+     "rel": "D07_al-Ghazali_Ihya_Jilid_2_Arab_Pengantar_Tabana.pdf",
+     "ukuran": 9311097,
+     "ukuran_enak": "8.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D08_Ghazanfar_Islahi_2011_Economic_Thought_of_al-Ghazali.pdf",
+     "rel": "D08_Ghazanfar_Islahi_2011_Economic_Thought_of_al-Ghazali.pdf",
+     "ukuran": 1692728,
+     "ukuran_enak": "1.6 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 7,
+   "halaman": null,
+   "ukuran": 48967583,
+   "ukuran_enak": "46.7 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 47309170,
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "45.1 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 2,
+   "slug": "hukum-keluarga-islam",
+   "judul": "Hukum Keluarga Islam",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "F01_Welchman_2007_Women_and_Muslim_Family_Laws_in_Arab_States.pdf",
+     "rel": "F01_Welchman_2007_Women_and_Muslim_Family_Laws_in_Arab_States.pdf",
+     "ukuran": 1270839,
+     "ukuran_enak": "1.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F02_al-Ghazali_On_the_Etiquette_of_Marriage_EN.pdf",
+     "rel": "F02_al-Ghazali_On_the_Etiquette_of_Marriage_EN.pdf",
+     "ukuran": 9616096,
+     "ukuran_enak": "9.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F03_Sanjaya_Faqih_2017_Buku_Ajar_Hukum_Perkawinan_Islam.pdf",
+     "rel": "F03_Sanjaya_Faqih_2017_Buku_Ajar_Hukum_Perkawinan_Islam.pdf",
+     "ukuran": 8064209,
+     "ukuran_enak": "7.7 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F04_Desminar_2021_Buku_Ajar_Pengantar_Hukum_Keluarga.pdf",
+     "rel": "F04_Desminar_2021_Buku_Ajar_Pengantar_Hukum_Keluarga.pdf",
+     "ukuran": 1734263,
+     "ukuran_enak": "1.7 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F05_Atmoko_Baihaki_2022_Hukum_Perkawinan_dan_Keluarga.pdf",
+     "rel": "F05_Atmoko_Baihaki_2022_Hukum_Perkawinan_dan_Keluarga.pdf",
+     "ukuran": 2332501,
+     "ukuran_enak": "2.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F06_Rofiq_Hak_Anak_dalam_Hukum_Keluarga_Islam_Indonesia.pdf",
+     "rel": "F06_Rofiq_Hak_Anak_dalam_Hukum_Keluarga_Islam_Indonesia.pdf",
+     "ukuran": 1070831,
+     "ukuran_enak": "1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F07_Kemenag_2017_Fondasi_Keluarga_Sakinah.pdf",
+     "rel": "F07_Kemenag_2017_Fondasi_Keluarga_Sakinah.pdf",
+     "ukuran": 3385420,
+     "ukuran_enak": "3.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F08_Barzegar_2019_Living_Fiqh_Muslim_Humanitarianism.pdf",
+     "rel": "F08_Barzegar_2019_Living_Fiqh_Muslim_Humanitarianism.pdf",
+     "ukuran": 166240,
+     "ukuran_enak": "162.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F09_Mashuri_2025_Living_Fiqh_as_Social_Dynamics.pdf",
+     "rel": "F09_Mashuri_2025_Living_Fiqh_as_Social_Dynamics.pdf",
+     "ukuran": 1144913,
+     "ukuran_enak": "1.1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F10_Kemendikdasmen_Buku_Seri_Orang_Tua_Ketahanan_Keluarga.pdf",
+     "rel": "F10_Kemendikdasmen_Buku_Seri_Orang_Tua_Ketahanan_Keluarga.pdf",
+     "ukuran": 1354513,
+     "ukuran_enak": "1.3 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 10,
+   "halaman": null,
+   "ukuran": 30139825,
+   "ukuran_enak": "28.7 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 27050060,
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "25.8 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 3,
+   "slug": "konsumsi-halal",
+   "judul": "Konsumsi Halal",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "B01_Chapra_2008_Islamic_Vision_of_Development_Maqasid.pdf",
+     "rel": "B01_Chapra_2008_Islamic_Vision_of_Development_Maqasid.pdf",
+     "ukuran": 1135261,
+     "ukuran_enak": "1.1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B02_Yahaya_Ruzulan_2020_Quranic_Concept_of_Halalan_Tayyiban.pdf",
+     "rel": "B02_Yahaya_Ruzulan_2020_Quranic_Concept_of_Halalan_Tayyiban.pdf",
+     "ukuran": 555064,
+     "ukuran_enak": "542.1 KB",
+     "halaman": null
+    },
+    {
+     "nama": "B03_Anuar_et_al_2024_Halalan_Tayyiban_Adolescents.pdf",
+     "rel": "B03_Anuar_et_al_2024_Halalan_Tayyiban_Adolescents.pdf",
+     "ukuran": 423802,
+     "ukuran_enak": "413.9 KB",
+     "halaman": null
+    },
+    {
+     "nama": "B04_Syaparuddin_2021_Edukasi_Ekonomi_Islam_Perilaku_Konsumen_Muslim.pdf",
+     "rel": "B04_Syaparuddin_2021_Edukasi_Ekonomi_Islam_Perilaku_Konsumen_Muslim.pdf",
+     "ukuran": 12472474,
+     "ukuran_enak": "11.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B05_Pantas_2021_Dasar_Dasar_Mikroekonomi_Islam.pdf",
+     "rel": "B05_Pantas_2021_Dasar_Dasar_Mikroekonomi_Islam.pdf",
+     "ukuran": 1750101,
+     "ukuran_enak": "1.7 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 5,
+   "halaman": null,
+   "ukuran": 16336702,
+   "ukuran_enak": "15.6 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 14430548,
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "13.8 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 4,
+   "slug": "maqasid-syariah",
+   "judul": "Maqasid Syariah",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "E01_al-Raysuni_2005_Imam_al-Shatibi_Theory_of_Maqasid.pdf",
+     "rel": "E01_al-Raysuni_2005_Imam_al-Shatibi_Theory_of_Maqasid.pdf",
+     "ukuran": 3332472,
+     "ukuran_enak": "3.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E02_Attia_2007_Towards_Realization_of_Higher_Intents.pdf",
+     "rel": "E02_Attia_2007_Towards_Realization_of_Higher_Intents.pdf",
+     "ukuran": 1460850,
+     "ukuran_enak": "1.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E03_Ibn_Ashur_2013_Treatise_on_Maqasid_al-Shariah.pdf",
+     "rel": "E03_Ibn_Ashur_2013_Treatise_on_Maqasid_al-Shariah.pdf",
+     "ukuran": 935263,
+     "ukuran_enak": "913.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "E04_Auda_2008_Maqasid_al_Shariah_A_Beginners_Guide.pdf",
+     "rel": "E04_Auda_2008_Maqasid_al_Shariah_A_Beginners_Guide.pdf",
+     "ukuran": 2533163,
+     "ukuran_enak": "2.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E05_Kamali_2008_Maqasid_al_Shariah_Made_Simple.pdf",
+     "rel": "E05_Kamali_2008_Maqasid_al_Shariah_Made_Simple.pdf",
+     "ukuran": 871207,
+     "ukuran_enak": "850.8 KB",
+     "halaman": null
+    },
+    {
+     "nama": "E06_Auda_2008_Maqasid_al_Shariah_as_Philosophy_of_Islamic_Law.pdf",
+     "rel": "E06_Auda_2008_Maqasid_al_Shariah_as_Philosophy_of_Islamic_Law.pdf",
+     "ukuran": 1748384,
+     "ukuran_enak": "1.7 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E07_Jamil_dkk_2017_Fikih_Kontemporer_Sebuah_Dialektika.pdf",
+     "rel": "E07_Jamil_dkk_2017_Fikih_Kontemporer_Sebuah_Dialektika.pdf",
+     "ukuran": 4305437,
+     "ukuran_enak": "4.1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E08_al-Qaradawi_al-Halal_wa_al-Haram_fi_al-Islam_AR.pdf",
+     "rel": "E08_al-Qaradawi_al-Halal_wa_al-Haram_fi_al-Islam_AR.pdf",
+     "ukuran": 4621011,
+     "ukuran_enak": "4.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E09_al-Qaradawi_Fiqh_al-Zakah_Jilid_1_AR.pdf",
+     "rel": "E09_al-Qaradawi_Fiqh_al-Zakah_Jilid_1_AR.pdf",
+     "ukuran": 6472989,
+     "ukuran_enak": "6.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E10_al-Qaradawi_Fiqh_al-Wasatiyyah_wa_al-Tajdid_AR.pdf",
+     "rel": "E10_al-Qaradawi_Fiqh_al-Wasatiyyah_wa_al-Tajdid_AR.pdf",
+     "ukuran": 2384959,
+     "ukuran_enak": "2.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E11_al-Shatibi_al-Muwafaqat_1920_Jilid_2_Maqasid_AR_Urutan_Baca.pdf",
+     "rel": "E11_al-Shatibi_al-Muwafaqat_1920_Jilid_2_Maqasid_AR_Urutan_Baca.pdf",
+     "ukuran": 10174984,
+     "ukuran_enak": "9.7 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 11,
+   "halaman": null,
+   "ukuran": 38840719,
+   "ukuran_enak": "37 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 34883384,
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "33.3 MB",
+   "sumber": ""
+  }
+ ]
 }
