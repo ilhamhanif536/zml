@@ -1,16 +1,8 @@
-KAJIAN — tanpa R2 (mode statis)
-===============================
-1) unzip -qo zml-kajian.zip
-   rm -f zml-kajian.zip
-   git add -A && git commit -m "kajian: skrip + gitignore" && git push
+LOGO + KREDIT  (opsional, kalau zip lain sudah dijalankan)
+=========================================================
+unzip -qo zml-logo-kredit.zip
+rm -f zml-logo-kredit.zip
+git add -A && git commit -m "logo byzamil + kredit penulis" && git push
 
-2) python3 scripts/17-bangun-kajian.py --statis
-   git add -A && git commit -m "kajian: isi sub-bahasan" && git push
-
-SELESAI. Tidak ada token, tidak ada R2, tidak ada unggah.
-
-Catatan:
-- _kajian/ dan _kajian_unggah/ adalah hasil antara -> diabaikan git
-- aman dijalankan berkali-kali: hasil lama dibersihkan dulu, tidak menumpuk
-- PDF yang dititipkan otomatis ikut ter-commit (aturan !sites/kajian/**/*.pdf)
-- batas 25 MB per berkas (batas Cloudflare Pages)
+Berisi: sites/utama, sites/kitab, sites/kajian, assets/favicon.svg,
+dan scripts/17 (template footer untuk halaman kajian berikutnya).

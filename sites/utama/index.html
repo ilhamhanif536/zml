@@ -53,10 +53,7 @@
     .nav.scrolled { border-color: var(--line); }
     .nav-inner { height: 72px; display: flex; align-items: center; gap: 28px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 720; letter-spacing: -.03em; }
-    .brand-mark {
-      width: 31px; height: 31px; border-radius: 9px; display: grid; place-items: center;
-      color: white; background: var(--ink); font-size: 14px; font-weight: 760;
-    }
+    .brand-mark{width:30px;height:30px;border-radius:8px;display:block;flex:none}
     .nav-links { margin-left: auto; display: flex; align-items: center; gap: 24px; }
     .nav-links a { color: var(--muted); font-size: 13px; text-decoration: none; }
     .nav-links a:hover { color: var(--ink); }
@@ -192,7 +189,11 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
       [data-reveal] { opacity: 1; transform: none; }
     }
+    .footer-inner a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+    .footer-inner a:hover { color: #4b3ff0; }
+    .footer-inner i { font-style: italic; opacity: .85; }
   </style>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <a class="skip" href="#main">Lewati ke konten</a>
@@ -200,7 +201,7 @@
   <nav class="nav" id="nav" aria-label="Navigasi utama">
     <div class="shell nav-inner">
       <a class="brand" href="/" aria-label="zml.ai.id — beranda">
-        <span class="brand-mark">z</span>
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="30" height="30" aria-hidden="true">
         <span>zml.ai.id</span>
       </a>
       <div class="nav-links">
@@ -312,7 +313,7 @@
   <footer>
     <div class="shell footer-inner">
       <span>© <span id="year">2026</span> zml.ai.id</span>
-      <span>Dibangun sederhana. Dirawat perlahan.</span>
+      <span>Dibuat dan dirawat oleh <a href="https://byzamil.web.id" target="_blank" rel="noopener">Ainul Muzammil</a> — <i>ruang penyimpanan digital</i></span>
       <span class="footer-status"><i aria-hidden="true"></i> Ruang 01 aktif</span>
     </div>
   </footer>

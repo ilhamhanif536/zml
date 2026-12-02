@@ -138,7 +138,7 @@ border-radius:10px;padding:13px 16px;font-size:12.5px;color:var(--tinta2);margin
 .kotak.biru{border-left-color:var(--hijau);background:var(--hijau-muda)}
 .kosong{padding:36px 18px;text-align:center;color:var(--redup);font-size:13px}
 footer{margin:38px 0 0;padding-top:16px;border-top:1px solid var(--garis);font-size:11.5px;color:var(--redup)}
-footer a{color:var(--hijau);text-decoration:none}
+footer a{color:var(--hijau);text-decoration:none}footer i{opacity:.8}
 @media(max-width:620px){
  body{padding:18px 13px 60px}
  .baris{flex-wrap:wrap}
@@ -153,12 +153,15 @@ def kepala(judul: str, deskripsi: str) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(judul)}</title>
 <meta name="description" content="{html.escape(deskripsi)}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <style>{CSS}</style></head><body><div class="wrap">"""
 
 
 def kaki(extra: str = "") -> str:
     return f"""{extra}<footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
-<a href="https://kitab.zml.ai.id">Pustaka kitab</a></footer>
+<a href="https://kitab.zml.ai.id">Pustaka kitab</a><br>
+Dibuat dan dirawat oleh <a href="https://byzamil.web.id" target="_blank" rel="noopener">Ainul Muzammil</a>
+— <i>ruang penyimpanan digital</i>.</footer>
 </div></body></html>"""
 
 
