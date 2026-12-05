@@ -35,8 +35,32 @@ LANGKAH 1 — MASUKKAN ZIP
 LANGKAH 2 — TARUH DOCX
 ----------------------
   mkdir -p tulisan/konsumsi
-  # salin berkas Anda ke situ, contoh dari folder Downloads:
-  cp /workspaces/zml/Downloads/konsumsi-revisi.docx tulisan/konsumsi/konsumsi-v1.docx
+  # kalau berkas sudah ada di dalam codespace:
+  cp jalur/ke/berkas.docx tulisan/konsumsi/konsumsi-v1.docx
+  # kalau belum: seret berkas dari komputer ke folder tulisan/konsumsi
+  # di panel Explorer VS Code (atau klik kanan > Upload...)
+
+  PENTING — NAMA FOLDER HARUS SAMA DENGAN ALAMAT YANG SUDAH TAYANG.
+  Skrip mencari folder di sites/kajian/ yang sudah ada dan mengarahkan
+  tulisan ke situ. Jadi:
+
+    tulisan/fikih-konsumsi-al-ghazali/  ->  /fikih-konsumsi-al-ghazali/
+    tulisan/hukum-keluarga-islam/       ->  /hukum-keluarga-islam/
+    tulisan/konsumsi-halal/             ->  /konsumsi-halal/
+    tulisan/maqasid-syariah/            ->  /maqasid-syariah/
+
+  Kalau nama folder Anda beda (mis. "maqasid-syar'ah"), skrip tetap
+  mengarahkannya ke folder yang tayang dan memberi catatan di layar:
+
+    catatan: folder tulisan/maqasid-syarah/ diarahkan ke /maqasid-syariah/
+             (folder yang sudah tayang)
+
+  Tanda kutip (') dan spasi sebaiknya dihindari di nama folder. Untuk
+  merapikan, ganti nama foldernya saja:
+
+    mv "tulisan/maqasid-syar'ah" tulisan/maqasid-syariah
+    mv "tulisan/maqasid-syariah/maqasid-syar'ah-v1.docx" \
+       "tulisan/maqasid-syariah/maqasid-syariah-v1.docx"
 
   Aturan nama:  <sub>-v<N>.docx
     tulisan/konsumsi/konsumsi-v1.docx  ->  /konsumsi/tulis/v1/
@@ -171,6 +195,16 @@ KALAU BERANDA KAJIAN MASIH PLACEHOLDER
 
 MASALAH UMUM
 ------------
+  "!! pandoc belum terpasang"
+      Ini yang paling sering muncul dan bukan kesalahan Anda — setiap
+      codespace baru belum punya pandoc. Pasang dulu, lalu ulangi:
+        sudo apt-get update && sudo apt-get install -y pandoc libreoffice-writer
+        python3 scripts/20-tulis.py
+
+  "cp: cannot stat ... No such file or directory"
+      Berkasnya memang belum ada di codespace. Tidak perlu cp kalau berkas
+      sudah Anda seret ke folder tulisan/<sub>/ di Explorer. Cek dulu:
+        ls -l tulisan/*/
   "pandoc: command not found"
       sudo apt-get install -y pandoc libreoffice-writer
 

@@ -31,9 +31,44 @@ SITUS = os.path.join(AKAR, "sites", "kajian")
 
 # ----------------------------------------------------------------- utilitas
 def slugify(t: str) -> str:
+    """Nama folder aman: tanpa spasi, tanda kutip, atau aksen.
+
+    "Maqasid Syar'ah" -> "maqasid-syarah"
+    Nama harus stabil: dipakai untuk mencocokkan folder tulisan/ dengan
+    folder sites/kajian/ yang sudah tayang.
+    """
     t = unicodedata.normalize("NFKD", t)
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = t.replace("'", "").replace("\u2019", "").replace("\u2018", "")
     t = re.sub(r"[^\w\s-]", "", t, flags=re.UNICODE).strip().lower()
-    return re.sub(r"[\s_]+", "-", t) or "bab"
+    return re.sub(r"[\s_-]+", "-", t).strip("-") or "bab"
+
+
+def sub_kanonik(sub: str) -> str:
+    """Samakan nama sub-bahasan dengan folder yang sudah ada di sites/kajian/.
+
+    Folder tujuan dipilih dari isi sites/kajian/, bukan dari nama berkas.
+    Jadi sub bernama "maqasid-syarah" atau "maqasid-syar'ah" sama-sama
+    diarahkan ke folder yang sudah tayang, dan tidak membuat folder kembar.
+    """
+    if not os.path.isdir(SITUS):
+        return sub
+    ada = {x for x in os.listdir(SITUS)
+           if os.path.isdir(os.path.join(SITUS, x))
+           and x not in ("data", "assets")}
+    if sub in ada:
+        return sub
+
+    def kunci(x: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", x.lower())
+
+    sama = [x for x in ada if kunci(x) == kunci(sub)]
+    if len(sama) == 1:
+        return sama[0]
+    # cadangan: kemiripan nama
+    import difflib
+    dekat = difflib.get_close_matches(sub, list(ada), n=1, cutoff=0.82)
+    return dekat[0] if dekat else sub
 
 
 def enak(n: int) -> str:
@@ -637,7 +672,7 @@ def main():
             rel = os.path.relpath(akar_, SUMBER)
             # sub-bahasan = folder pertama di bawah tulisan/ (atau nama berkas)
             sub = rel.split(os.sep)[0] if rel != "." else os.path.splitext(b)[0].split("-v")[0]
-            sub = slugify(sub)
+            sub = sub_kanonik(slugify(sub))
             kelompok.setdefault(sub, []).append(os.path.join(akar_, b))
 
     if filter_sub:
@@ -650,6 +685,11 @@ def main():
     print(f"==> {len(kelompok)} sub-bahasan")
     for sub, berkas in sorted(kelompok.items()):
         print(f"  {sub}: {len(berkas)} versi")
+        if berkas:
+            nama_sumber = slugify(os.path.basename(os.path.dirname(berkas[0])))
+            if nama_sumber and nama_sumber != sub:
+                print(f"     catatan: folder tulisan/{nama_sumber}/ diarahkan ke "
+                      f"/{sub}/ (folder yang sudah tayang)")
         versi = []
         for docx in berkas:
             print(f"   - {os.path.basename(docx)}")

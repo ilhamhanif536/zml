@@ -1,0 +1,104 @@
+{
+ "sub_bahasan": [
+  {
+   "slug": "fikih-konsumsi-al-ghazali",
+   "judul": "Fikih Konsumsi Al Ghazali",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Fikih Konsumsi Al Ghazali",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "fikih-konsumsi-al-ghazali-v1.docx",
+     "berkas_pdf": "fikih-konsumsi-al-ghazali-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-d-fikih-konsumsi-imam-al-ghazali-sebagai-grand-t",
+       "judul": "D. Fikih Konsumsi Imam al-Ghazālī sebagai Grand Theory",
+       "menit": 15,
+       "kata": 3060
+      }
+     ],
+     "total_menit": 15,
+     "jumlah_bab": 1
+    }
+   ]
+  },
+  {
+   "slug": "hukum-keluarga-islam",
+   "judul": "Hukum Keluarga Islam",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Hukum Keluarga Islam",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "hukum-keluarga-islam-v1.docx",
+     "berkas_pdf": "hukum-keluarga-islam-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-f-hukum-keluarga-islam",
+       "judul": "F. Hukum Keluarga Islam",
+       "menit": 24,
+       "kata": 4777
+      }
+     ],
+     "total_menit": 24,
+     "jumlah_bab": 1
+    }
+   ]
+  },
+  {
+   "slug": "konsumsi-halal",
+   "judul": "Konsumsi Halal",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Konsumsi Halal",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "konsumsi-halal-v1.docx",
+     "berkas_pdf": "konsumsi-halal-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-b-teori-konsumsi",
+       "judul": "B. Teori Konsumsi",
+       "menit": 15,
+       "kata": 3020
+      }
+     ],
+     "total_menit": 15,
+     "jumlah_bab": 1
+    }
+   ]
+  },
+  {
+   "slug": "maqasid-syariah",
+   "judul": "Maqasid Syariah",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Maqasid Syariah",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "maqasid-syariah-v1.docx",
+     "berkas_pdf": "maqasid-syariah-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-e-maqasid-al-syariʿah",
+       "judul": "E. Maqāṣid al-Syarīʿah",
+       "menit": 19,
+       "kata": 3771
+      }
+     ],
+     "total_menit": 19,
+     "jumlah_bab": 1
+    }
+   ]
+  }
+ ]
+}
