@@ -1,3 +1,434 @@
 {
- "sub_bahasan": []
+ "dibuat_otomatis": true,
+ "sub_bahasan": [
+  {
+   "urut": 1,
+   "slug": "fikih-konsumsi-al-ghazali",
+   "judul": "Fikih Konsumsi Al Ghazali",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "D-01_Ihya_Toha_Putra_jilid2.pdf",
+     "rel": "Sumber/D-01_Ihya_Toha_Putra_jilid2.pdf",
+     "ukuran": 9311097,
+     "ukuran_enak": "8.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D-02_Ihya_Beirut_jil3_EKSTRAK_hlm53_241.pdf",
+     "rel": "Sumber/D-02_Ihya_Beirut_jil3_EKSTRAK_hlm53_241.pdf",
+     "ukuran": 139281,
+     "ukuran_enak": "136 KB",
+     "halaman": null
+    },
+    {
+     "nama": "D-02_Ihya_Beirut_jil4_EKSTRAK_hlm373.pdf",
+     "rel": "Sumber/D-02_Ihya_Beirut_jil4_EKSTRAK_hlm373.pdf",
+     "ukuran": 83905,
+     "ukuran_enak": "81.9 KB",
+     "halaman": null
+    },
+    {
+     "nama": "D-03_Al_Ghazali_Mizan_al_Amal_1964.pdf",
+     "rel": "Sumber/D-03_Al_Ghazali_Mizan_al_Amal_1964.pdf",
+     "ukuran": 15471319,
+     "ukuran_enak": "14.8 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D-05_Ghazanfar_Islahi_Economic_Thought_of_al_Ghazali_2011.pdf",
+     "rel": "Sumber/D-05_Ghazanfar_Islahi_Economic_Thought_of_al_Ghazali_2011.pdf",
+     "ukuran": 1692728,
+     "ukuran_enak": "1.6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "D-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "rel": "Sumber/D-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "ukuran": 3811649,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 6,
+   "halaman": null,
+   "ukuran": 30509979,
+   "ukuran_enak": "29.1 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 34514169,
+   "alamat_pdf": "/pustaka/kajian/fikih-konsumsi-al-ghazali",
+   "alamat_zip": "/pustaka/kajian/fikih-konsumsi-al-ghazali/_paket.zip",
+   "zip_ukuran_enak": "32.9 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 2,
+   "slug": "hukum-keluarga-islam",
+   "judul": "Hukum Keluarga Islam",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "F-01_Ihya_Toha_Putra_jilid2.pdf",
+     "rel": "Sumber/F-01_Ihya_Toha_Putra_jilid2.pdf",
+     "ukuran": 9311097,
+     "ukuran_enak": "8.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-03_Al_Muwafaqat_jil2_EKSTRAK_hlm18-19.pdf",
+     "rel": "Sumber/F-03_Al_Muwafaqat_jil2_EKSTRAK_hlm18-19.pdf",
+     "ukuran": 76047,
+     "ukuran_enak": "74.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-03_Al_Muwafaqat_jil4_EKSTRAK_hlm347-348.pdf",
+     "rel": "Sumber/F-03_Al_Muwafaqat_jil4_EKSTRAK_hlm347-348.pdf",
+     "ukuran": 74062,
+     "ukuran_enak": "72.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-04_Attia_Towards_Realization_Higher_Intents.pdf",
+     "rel": "Sumber/F-04_Attia_Towards_Realization_Higher_Intents.pdf",
+     "ukuran": 1460850,
+     "ukuran_enak": "1.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-06_Barzegar_2020_BAB_LENGKAP_hlm28-46.pdf",
+     "rel": "Sumber/F-06_Barzegar_2020_BAB_LENGKAP_hlm28-46.pdf",
+     "ukuran": 150968,
+     "ukuran_enak": "147.4 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-08_Fatmawati_Sosio_Antropologi_Pernikahan_Dini.pdf",
+     "rel": "Sumber/F-08_Fatmawati_Sosio_Antropologi_Pernikahan_Dini.pdf",
+     "ukuran": 958676,
+     "ukuran_enak": "936.2 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-09_Kemenag_Fondasi_Keluarga_Sakinah_2017.pdf",
+     "rel": "Sumber/F-09_Kemenag_Fondasi_Keluarga_Sakinah_2017.pdf",
+     "ukuran": 3385420,
+     "ukuran_enak": "3.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-10_Kemenag_Kompilasi_Hukum_Islam_2018.pdf",
+     "rel": "Sumber/F-10_Kemenag_Kompilasi_Hukum_Islam_2018.pdf",
+     "ukuran": 10833180,
+     "ukuran_enak": "10.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-11_Putusan_MK_69_PUU_XIII_2015.pdf",
+     "rel": "Sumber/F-11_Putusan_MK_69_PUU_XIII_2015.pdf",
+     "ukuran": 824592,
+     "ukuran_enak": "805.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-12_Mujahidin_Amini_Penguatan_Ketahanan_Keluarga_t_t.pdf",
+     "rel": "Sumber/F-12_Mujahidin_Amini_Penguatan_Ketahanan_Keluarga_t_t.pdf",
+     "ukuran": 1354513,
+     "ukuran_enak": "1.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-13_Inpres_1_1991_EKSTRAK_PDF_KHI_Kemenag.pdf",
+     "rel": "Sumber/F-13_Inpres_1_1991_EKSTRAK_PDF_KHI_Kemenag.pdf",
+     "ukuran": 86734,
+     "ukuran_enak": "84.7 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-14_UU_16_2019_DAN_PENJELASAN_SALINAN.pdf",
+     "rel": "Sumber/F-14_UU_16_2019_DAN_PENJELASAN_SALINAN.pdf",
+     "ukuran": 447174,
+     "ukuran_enak": "436.7 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-14_UU_1_1974_DAN_PENJELASAN_EKSTRAK_PDF_KHI_Kemenag.pdf",
+     "rel": "Sumber/F-14_UU_1_1974_DAN_PENJELASAN_EKSTRAK_PDF_KHI_Kemenag.pdf",
+     "ukuran": 1806893,
+     "ukuran_enak": "1.7 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-15_UU_1_2026_DAN_LAMPIRAN_SALINAN.pdf",
+     "rel": "Sumber/F-15_UU_1_2026_DAN_LAMPIRAN_SALINAN.pdf",
+     "ukuran": 15635422,
+     "ukuran_enak": "14.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-16_Perpu_1_2016_DAN_PENJELASAN.pdf",
+     "rel": "Sumber/F-16_Perpu_1_2016_DAN_PENJELASAN.pdf",
+     "ukuran": 224923,
+     "ukuran_enak": "219.7 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-16_UU_17_2016_DAN_PENJELASAN.pdf",
+     "rel": "Sumber/F-16_UU_17_2016_DAN_PENJELASAN.pdf",
+     "ukuran": 195994,
+     "ukuran_enak": "191.4 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-16_UU_23_2002_DAN_PENJELASAN.pdf",
+     "rel": "Sumber/F-16_UU_23_2002_DAN_PENJELASAN.pdf",
+     "ukuran": 87715,
+     "ukuran_enak": "85.7 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-16_UU_35_2014_DAN_PENJELASAN.pdf",
+     "rel": "Sumber/F-16_UU_35_2014_DAN_PENJELASAN.pdf",
+     "ukuran": 638971,
+     "ukuran_enak": "624 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-17_UU_23_2004_BATANG_TUBUH_KEMENPPPA.pdf",
+     "rel": "Sumber/F-17_UU_23_2004_BATANG_TUBUH_KEMENPPPA.pdf",
+     "ukuran": 51779,
+     "ukuran_enak": "50.6 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-17_UU_23_2004_DENGAN_PENJELASAN_NONRESMI_PERLU_CEK.pdf",
+     "rel": "Sumber/F-17_UU_23_2004_DENGAN_PENJELASAN_NONRESMI_PERLU_CEK.pdf",
+     "ukuran": 175458,
+     "ukuran_enak": "171.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-18_UU_52_2009_DAN_PENJELASAN.pdf",
+     "rel": "Sumber/F-18_UU_52_2009_DAN_PENJELASAN.pdf",
+     "ukuran": 125500,
+     "ukuran_enak": "122.6 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-19_Rofiq_Hak_Anak_2021.pdf",
+     "rel": "Sumber/F-19_Rofiq_Hak_Anak_2021.pdf",
+     "ukuran": 1070831,
+     "ukuran_enak": "1 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-20_Sanjaya_Faqih_Hukum_Perkawinan_Islam_2017.pdf",
+     "rel": "Sumber/F-20_Sanjaya_Faqih_Hukum_Perkawinan_Islam_2017.pdf",
+     "ukuran": 8064209,
+     "ukuran_enak": "7.7 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-22_Walsh_Strengthening_Family_Resilience_CUPLIKAN_PENERBIT.pdf",
+     "rel": "Sumber/F-22_Walsh_Strengthening_Family_Resilience_CUPLIKAN_PENERBIT.pdf",
+     "ukuran": 634133,
+     "ukuran_enak": "619.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "F-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "rel": "Sumber/F-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "ukuran": 3811649,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "F-Q_Quran_Terjemahan_Kemenag_2019_Juz20-30.pdf",
+     "rel": "Sumber/F-Q_Quran_Terjemahan_Kemenag_2019_Juz20-30.pdf",
+     "ukuran": 3735738,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 26,
+   "halaman": null,
+   "ukuran": 65222528,
+   "ukuran_enak": "62.2 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 64684565,
+   "alamat_pdf": "/pustaka/kajian/hukum-keluarga-islam",
+   "alamat_zip": "/pustaka/kajian/hukum-keluarga-islam/_paket.zip",
+   "zip_ukuran_enak": "61.7 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 3,
+   "slug": "konsumsi",
+   "judul": "Konsumsi",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "B-02_Djunaedi_Lidiawan_2022.pdf",
+     "rel": "Sumber/B-02_Djunaedi_Lidiawan_2022.pdf",
+     "ukuran": 3811712,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-03_Ihya_Toha_Putra_jilid2.pdf",
+     "rel": "Sumber/B-03_Ihya_Toha_Putra_jilid2.pdf",
+     "ukuran": 9311097,
+     "ukuran_enak": "8.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-04_Ihya_Beirut_jil4_EKSTRAK_hlm373.pdf",
+     "rel": "Sumber/B-04_Ihya_Beirut_jil4_EKSTRAK_hlm373.pdf",
+     "ukuran": 83905,
+     "ukuran_enak": "81.9 KB",
+     "halaman": null
+    },
+    {
+     "nama": "B-07_Michael_The_Philosophy_and_Psychology_of_Commitment.pdf",
+     "rel": "Sumber/B-07_Michael_The_Philosophy_and_Psychology_of_Commitment.pdf",
+     "ukuran": 21311660,
+     "ukuran_enak": "20.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-08_Niosi_Introduction_to_Consumer_Behaviour_PDF_GAMBAR_DIKOMPRESI.pdf",
+     "rel": "Sumber/B-08_Niosi_Introduction_to_Consumer_Behaviour_PDF_GAMBAR_DIKOMPRESI.pdf",
+     "ukuran": 7605619,
+     "ukuran_enak": "7.3 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-09_Syaparuddin_2021_KELENGKAPAN_BELUM_PASTI.pdf",
+     "rel": "Sumber/B-09_Syaparuddin_2021_KELENGKAPAN_BELUM_PASTI.pdf",
+     "ukuran": 12472474,
+     "ukuran_enak": "11.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-10_Al_Muwafaqat_jil2_EKSTRAK_hlm17-19.pdf",
+     "rel": "Sumber/B-10_Al_Muwafaqat_jil2_EKSTRAK_hlm17-19.pdf",
+     "ukuran": 85280,
+     "ukuran_enak": "83.3 KB",
+     "halaman": null
+    },
+    {
+     "nama": "B-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "rel": "Sumber/B-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "ukuran": 3811649,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "B-Q_Quran_Terjemahan_Kemenag_2019_Juz11-20.pdf",
+     "rel": "Sumber/B-Q_Quran_Terjemahan_Kemenag_2019_Juz11-20.pdf",
+     "ukuran": 2654014,
+     "ukuran_enak": "2.5 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 9,
+   "halaman": null,
+   "ukuran": 61147410,
+   "ukuran_enak": "58.3 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 59165801,
+   "alamat_pdf": "/pustaka/kajian/konsumsi",
+   "alamat_zip": "/pustaka/kajian/konsumsi/_paket.zip",
+   "zip_ukuran_enak": "56.4 MB",
+   "sumber": ""
+  },
+  {
+   "urut": 4,
+   "slug": "maqasid-syariah",
+   "judul": "Maqasid Syariah",
+   "deskripsi": "",
+   "berkas": [
+    {
+     "nama": "E-01_Attia_Towards_Realization_Higher_Intents.pdf",
+     "rel": "Sumber/E-01_Attia_Towards_Realization_Higher_Intents.pdf",
+     "ukuran": 1460850,
+     "ukuran_enak": "1.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-02_Ihya_Toha_Putra_jilid2.pdf",
+     "rel": "Sumber/E-02_Ihya_Toha_Putra_jilid2.pdf",
+     "ukuran": 9311097,
+     "ukuran_enak": "8.9 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-04_Qaradawi_Dirasah_2008_SCAN_TIDAK_LENGKAP.pdf",
+     "rel": "Sumber/E-04_Qaradawi_Dirasah_2008_SCAN_TIDAK_LENGKAP.pdf",
+     "ukuran": 18001572,
+     "ukuran_enak": "17.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-05_Qaradawi_Al_Halal_wa_al_Haram_2012.pdf",
+     "rel": "Sumber/E-05_Qaradawi_Al_Halal_wa_al_Haram_2012.pdf",
+     "ukuran": 4621011,
+     "ukuran_enak": "4.4 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-06_Al_Raysuni_Imam_Al_Shatibis_Theory.pdf",
+     "rel": "Sumber/E-06_Al_Raysuni_Imam_Al_Shatibis_Theory.pdf",
+     "ukuran": 3332472,
+     "ukuran_enak": "3.2 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-07_Al_Muwafaqat_jil2_EKSTRAK_hlm12-13_17-23_26.pdf",
+     "rel": "Sumber/E-07_Al_Muwafaqat_jil2_EKSTRAK_hlm12-13_17-23_26.pdf",
+     "ukuran": 185296,
+     "ukuran_enak": "181 KB",
+     "halaman": null
+    },
+    {
+     "nama": "E-07_Al_Muwafaqat_jil3_EKSTRAK_hlm8-9_23-24.pdf",
+     "rel": "Sumber/E-07_Al_Muwafaqat_jil3_EKSTRAK_hlm8-9_23-24.pdf",
+     "ukuran": 108959,
+     "ukuran_enak": "106.4 KB",
+     "halaman": null
+    },
+    {
+     "nama": "E-07_Al_Muwafaqat_jil4_EKSTRAK_hlm347-349.pdf",
+     "rel": "Sumber/E-07_Al_Muwafaqat_jil4_EKSTRAK_hlm347-349.pdf",
+     "ukuran": 88682,
+     "ukuran_enak": "86.6 KB",
+     "halaman": null
+    },
+    {
+     "nama": "E-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "rel": "Sumber/E-Q_Quran_Terjemahan_Kemenag_2019_Juz1-10.pdf",
+     "ukuran": 3811649,
+     "ukuran_enak": "3.6 MB",
+     "halaman": null
+    },
+    {
+     "nama": "E-Q_Quran_Terjemahan_Kemenag_2019_Juz11-20.pdf",
+     "rel": "Sumber/E-Q_Quran_Terjemahan_Kemenag_2019_Juz11-20.pdf",
+     "ukuran": 2654014,
+     "ukuran_enak": "2.5 MB",
+     "halaman": null
+    }
+   ],
+   "jumlah": 10,
+   "halaman": null,
+   "ukuran": 43575602,
+   "ukuran_enak": "41.6 MB",
+   "zip": "_paket.zip",
+   "zip_ukuran": 45173312,
+   "alamat_pdf": "/pustaka/kajian/maqasid-syariah",
+   "alamat_zip": "/pustaka/kajian/maqasid-syariah/_paket.zip",
+   "zip_ukuran_enak": "43.1 MB",
+   "sumber": ""
+  }
+ ]
 }
