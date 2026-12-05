@@ -1,0 +1,207 @@
+PASANG DI WEBSITE — dari ZIP sampai tayang
+==========================================
+Panduan ini menganggap repo Anda: /workspaces/zml
+Situs kajian: kajian.zml.ai.id (project Cloudflare Pages: kajian-situs,
+output dir: sites/kajian)
+
+Ringkas: taruh DOCX -> jalankan satu skrip -> push -> Cloudflare Pages
+membangun ulang sendiri. Tidak ada tombol deploy, tidak ada token.
+
+
+LANGKAH 0 — SIAPKAN (sekali per codespace, ~1 menit)
+----------------------------------------------------
+  cd /workspaces/zml
+  sudo apt-get update && sudo apt-get install -y pandoc libreoffice-writer
+
+  Cek cepat:  pandoc --version | head -1 ; soffice --version
+  (libreoffice-writer hanya untuk PDF; tanpa itu DOCX/halaman baca tetap jalan)
+
+
+LANGKAH 1 — MASUKKAN ZIP
+------------------------
+  Upload zml-tulisan.zip ke folder /workspaces/zml (root repo), lalu:
+
+  cd /workspaces/zml
+  unzip -qo zml-tulisan.zip
+  rm -f zml-tulisan.zip
+
+  git status --short      # lihat apa yang berubah
+  git add -A && git commit -m "kajian: generator tulisan" && git push
+
+  Catatan aman: ZIP ini TIDAK memuat sites/kajian/index.html, jadi beranda
+  live Anda tidak akan tertimpa placeholder.
+
+
+LANGKAH 2 — TARUH DOCX
+----------------------
+  mkdir -p tulisan/konsumsi
+  # salin berkas Anda ke situ, contoh dari folder Downloads:
+  cp /workspaces/zml/Downloads/konsumsi-revisi.docx tulisan/konsumsi/konsumsi-v1.docx
+
+  Aturan nama:  <sub>-v<N>.docx
+    tulisan/konsumsi/konsumsi-v1.docx  ->  /konsumsi/tulis/v1/
+    tulisan/konsumsi/konsumsi-v2.docx  ->  /konsumsi/tulis/v2/   (revisi)
+    tulisan/riba/riba-v1.docx          ->  /riba/tulis/v1/
+
+  Kalau lupa pola ini, skrip tetap jalan tapi versinya jadi v1 semua /
+  bisa saling menimpa. Jadi pakai pola di atas.
+
+  Pedoman DOCX supaya hasilnya rapi:
+    - judul bab pakai style "Heading 1"  (satu Heading 1 = satu halaman bab)
+    - sub-bab pakai Heading 2/3
+    - footnote Turabian 8 seperti biasa (Insert > Footnote). Nomor diulang
+      1..n di setiap halaman bab, itu memang disengaja.
+
+
+LANGKAH 3 — JALANKAN
+--------------------
+  cd /workspaces/zml
+  python3 scripts/20-tulis.py
+
+  Keluaran yang benar kira-kira:
+    ==> 1 sub-bahasan
+      konsumsi: 2 versi
+       - konsumsi-v1.docx
+         catatan kaki: 3
+       - konsumsi-v2.docx
+         catatan kaki: 3
+       beranda diperbarui
+    selesai:
+      /konsumsi/tulis/            2 versi
+          v1  2 bab  ±2 menit  PDF ada
+          v2  3 bab  ±3 menit  PDF ada
+
+  (ingin satu sub-bahasan saja:  python3 scripts/20-tulis.py konsumsi )
+
+  Kalau ada yang gagal, skrip menulis "GAGAL: ..." untuk berkas itu saja dan
+  versi lain tetap dibuat. Tidak ada yang dihapus.
+
+
+LANGKAH 4 — COMMIT & PUSH
+-------------------------
+  git add -A
+  git commit -m "kajian: hasil susunan"
+  git push
+
+  Yang ikut ter-commit: HTML hasil, PDF di sites/kajian/**/*.pdf (sudah
+  di-whitelist di .gitignore), DOCX di sites/kajian/<sub>/tulis/<v>/berkas/,
+  dan sites/kajian/data/tulisan.json.
+  Yang TIDAK ikut: folder tulisan/ berisi DOCX asli Anda (bisa Anda tambahkan
+  sendiri kalau mau jadi arsip; lihat catatan di bawah).
+
+
+LANGKAH 5 — TUNGGU CLOUDFLARE PAGES
+-----------------------------------
+  Cloudflare Pages (project kajian-situs) otomatis build dari push.
+  Pengaturan harus: Framework preset = None, Build command = kosong,
+  Build output directory = sites/kajian.
+
+  Setelah status "Success" (biasanya < 1 menit), buka:
+
+    https://kajian.zml.ai.id/              beranda, ada penanda
+                                           "Hasil susunan · 2 versi"
+    https://kajian.zml.ai.id/konsumsi/     halaman SUMBER
+    https://kajian.zml.ai.id/konsumsi/tulis/     daftar versi
+    https://kajian.zml.ai.id/konsumsi/tulis/v2/  daftar isi v2
+    https://kajian.zml.ai.id/konsumsi/tulis/v2/01-.../
+    https://kajian.zml.ai.id/konsumsi/tulis/v2/lengkap.html
+    https://kajian.zml.ai.id/konsumsi/tulis/v2/berkas/konsumsi-v2.pdf
+    https://kajian.zml.ai.id/konsumsi/tulis/v2/berkas/konsumsi-v2.docx
+
+
+LANGKAH 6 — PRATINJAU LOKAL (opsional, sebelum push)
+----------------------------------------------------
+  cd sites/kajian
+  python3 -m http.server 8080 --bind 127.0.0.1
+  # buka http://127.0.0.1:8080/konsumsi/tulis/
+
+  Di Codespaces, port 8080 akan otomatis jadi URL pratinjau.
+
+
+MENAMBAH VERSI BARU NANTI
+-------------------------
+  cp hasil-revisi.docx tulisan/konsumsi/konsumsi-v3.docx
+  python3 scripts/20-tulis.py konsumsi
+  git add -A && git commit -m "kajian: konsumsi v3" && git push
+
+  v1 dan v2 tidak tersentuh. Selalu begitu: satu DOCX = satu folder versi.
+
+MENGHAPUS SEBUAH VERSI
+----------------------
+  rm tulisan/konsumsi/konsumsi-v2.docx
+  python3 scripts/20-tulis.py konsumsi    # folder v2 dibersihkan + dilaporkan
+  git add -A && git commit -m "kajian: tarik versi 2" && git push
+
+MENGUBAH ISI VERSI YANG SUDAH ADA
+---------------------------------
+  Timpa berkasnya (nama sama), jalankan ulang skrip, commit, push.
+  Hanya folder versi itu yang ditulis ulang.
+
+
+JUDUL / CATATAN / TANGGAL PER VERSI (opsional, tapi bagus)
+----------------------------------------------------------
+  Buat atau sunting data/tulisan.json:
+
+  { "sub_bahasan": {
+      "konsumsi": {
+        "judul": "Konsumsi",
+        "versi": {
+          "v1": { "judul": "Konsumsi — draf awal",
+                  "catatan": "Draf pertama, 2 bab.",
+                  "tanggal": "12 Nov 2026" },
+          "v2": { "judul": "Konsumsi — revisi",
+                  "catatan": "Tambah bab metode.",
+                  "tanggal": "28 Nov 2026" }
+        } } } }
+
+  lalu jalankan ulang skrip 20. Daftar versi akan menampilkan judul, catatan,
+  dan tanggal itu. Tanpa berkas ini, judul diambil dari nama berkas.
+
+
+KALAU BERANDA KAJIAN MASIH PLACEHOLDER
+--------------------------------------
+  Halaman sub-bahasan Anda selamat, hanya berandanya tertimpa. Pulihkan:
+
+  python3 scripts/19-perbaiki-beranda.py
+  git add -A && git commit -m "kajian: pulihkan beranda" && git push
+
+  Skrip ini menyusun ulang beranda + sitemap dari folder sites/kajian/*/
+  yang ada. Tidak menghapus apa pun.
+
+
+MASALAH UMUM
+------------
+  "pandoc: command not found"
+      sudo apt-get install -y pandoc libreoffice-writer
+
+  "PDF ada: -" (tanda minus) di ringkasan
+      libreoffice belum ada; halaman baca + DOCX tetap jadi.
+      sudo apt-get install -y libreoffice-writer lalu jalankan ulang.
+
+  Muncul folder /tulis/v1/ padahal DOCX bernama lain
+      Nama berkas tidak berakhiran -v<N>. Ganti nama ke pola
+      <sub>-v1.docx lalu jalankan ulang.
+
+  Halaman tidak muncul di situs setelah push
+      Cek 3 hal: (1) build di Cloudflare "Success"; (2) output directory
+      = sites/kajian; (3) berkas benar-benar ikut git:
+      git ls-files sites/kajian/konsumsi/tulis | head
+
+  PDF tidak ikut ter-commit
+      git check-ignore -v sites/kajian/konsumsi/tulis/v1/berkas/x.pdf
+      harus kosong. Kalau ter-ignore, .gitignore Anda belum punya baris
+      !sites/kajian/**/*.pdf
+
+  Tampilan tidak berubah setelah push
+      Cache. Buka dengan Ctrl+Shift+R, atau tunggu deployment baru selesai
+      (bukan yang "cached").
+
+
+BOLEH DIJALANKAN BERAPA KALI PUN
+--------------------------------
+  Skrip 20 idempoten: hasilnya sama, tidak menggandakan berkas, tidak
+  menghapus versi yang masih punya DOCX. Aman diulang kapan saja.
+
+  Kalau ingin DOCX asli ikut tersimpan di repo (arsip), hapus tanda komentar
+  pada baris "# tulisan/" di .gitignore. Ukurannya kecil (belasan KB per
+  berkas), aman untuk git.

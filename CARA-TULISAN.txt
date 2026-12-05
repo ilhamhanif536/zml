@@ -1,0 +1,90 @@
+TULISAN TERSUSUN — kajian.zml.ai.id
+====================================
+Mengubah DOCX (footnote Turabian 8) menjadi halaman baca per bab
++ PDF + DOCX untuk diunduh — dan bisa banyak VERSI per sub-bahasan.
+
+PERSIAPAN (sekali per codespace, ~1 menit)
+------------------------------------------
+  sudo apt-get update && sudo apt-get install -y pandoc libreoffice-writer
+  (libreoffice-writer hanya untuk membuat PDF; tanpa itu DOCX tetap jalan)
+
+LANGKAH
+-------
+1) unzip -qo zml-tulisan.zip
+   rm -f zml-tulisan.zip
+   git add -A && git commit -m "kajian: generator tulisan" && git push
+
+2) taruh DOCX ke folder sub-bahasan, satu file satu versi:
+
+     tulisan/konsumsi/konsumsi-v1.docx
+     tulisan/konsumsi/konsumsi-v2.docx
+     tulisan/riba/riba-v1.docx
+
+   Pola nama  = <sub>-v<N>.docx
+   <sub>      = alamat halaman (/konsumsi, /riba, ...)
+   v<N>       = nomor versi; v1 = paling awal, v2 = revisi, dst.
+
+3) python3 scripts/20-tulis.py
+   git add -A && git commit -m "kajian: hasil susunan" && git push
+
+   (jalankan hanya untuk satu sub-bahasan: python3 scripts/20-tulis.py konsumsi)
+
+HASIL — SUMBER DAN HASIL DIPISAH
+--------------------------------
+  /konsumsi/                       SUMBER: PDF/berkas asli (halaman sub-bahasan)
+  /konsumsi/tulis/                 HASIL: daftar semua versi
+  /konsumsi/tulis/v1/              daftar isi versi 1
+  /konsumsi/tulis/v1/01-.../       satu halaman per bab (ada navigasi ← →)
+  /konsumsi/tulis/v1/lengkap.html  semua bab dalam satu halaman
+  /konsumsi/tulis/v1/berkas/konsumsi-v1.pdf    PDF
+  /konsumsi/tulis/v1/berkas/konsumsi-v1.docx   DOCX asli
+  /konsumsi/tulis/v2/...           idem untuk versi 2 (tidak menimpa v1)
+
+Jadi: sumber tetap di /<sub>/, hasil susunan selalu di /<sub>/tulis/<versi>/.
+Versi lama tidak pernah tertimpa dan tidak pernah dihapus.
+
+AMAN (tidak menimpa apa pun)
+-----------------------------
+- Menambah v3 hanya menambah folder /tulis/v3/ — v1 dan v2 tetap utuh.
+- Mengganti isi konsumsi-v2.docx lalu menjalankan ulang hanya menulis ulang v2.
+- Kalau konsumsi-v2.docx DIHAPUS dari folder tulisan/, jalankan ulang skrip:
+  folder /tulis/v2/ dibersihkan (dan dilaporkan di layar).
+- Beranda kajian hanya diberi penanda "Hasil susunan · N versi";
+  halaman sumber /<sub>/ hanya disisipi satu tombol "Hasil susunan →".
+  Keduanya tidak pernah ditimpa.
+
+JUDUL DAN CATATAN PER VERSI (opsional)
+--------------------------------------
+Buat data/tulisan.json:
+
+  { "sub_bahasan": {
+      "konsumsi": {
+        "judul": "Konsumsi",
+        "versi": {
+          "v1": { "judul": "Konsumsi — draf awal",
+                  "catatan": "Draf pertama, 2 bab.",
+                  "tanggal": "12 Nov 2026" },
+          "v2": { "judul": "Konsumsi — revisi",
+                  "catatan": "Tambah bab metode.",
+                  "tanggal": "28 Nov 2026" }
+        } } } }
+
+lalu jalankan ulang skrip 20. Tanpa berkas ini, judul diambil dari nama berkas.
+
+MEMBACA
+-------
+- Satu bab satu halaman; tidak perlu menggulir panjang.
+- Tanda "✓ selesai" otomatis saat mencapai ujung bab (±85%) atau lewat tombol
+  "✓ tandai selesai"; bab pendek ditandai setelah 5 detik.
+- Tombol besar berubah: "Mulai baca →" → "Lanjutkan bacaan →" →
+  "Baca ulang dari awal →".
+- Progres disimpan di peramban (localStorage), terpisah per sub-bahasan
+  DAN per versi — jadi progres v1 tidak tercampur dengan v2.
+- Tersedia tombol PDF, DOCX, dan "Satu halaman".
+
+CATATAN TEKNIS
+--------------
+- Pedoman: judul bab di DOCX memakai style Heading 1.
+- Catatan kaki Turabian dipertahankan; nomor diulang per bab (1..n).
+- Batas 25 MB per berkas untuk Cloudflare Pages.
+- Skrip ini idempoten: dijalankan berapa kali pun, hasilnya sama.

@@ -25,3 +25,6 @@ _kajian/
 _kajian_unggah/
 # ZIP sumber boleh disimpan, tapi tidak wajib
 # kajian-zip/
+# DOCX asli di tulisan/ tidak wajib di-commit; hapus tanda # di baris
+# berikut kalau ingin menjadikannya arsip di repo.
+# tulisan/

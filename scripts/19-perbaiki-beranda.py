@@ -43,6 +43,7 @@ text-decoration:none;color:inherit;display:block;transition:.16s}
 border-radius:10px;padding:13px 16px;font-size:12.5px;color:#4a534e;margin:18px 0}
 footer{margin:38px 0 0;padding-top:16px;border-top:1px solid var(--garis);font-size:11.5px;color:var(--redup)}
 footer a{color:var(--hijau);text-decoration:none}footer i{opacity:.8}
+.kartu .tanda{display:inline-block;margin-top:9px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;color:var(--hijau);background:#eaf5ef;border:1px solid #cfe8dc}
 @media(max-width:620px){body{padding:18px 13px 60px}.grid{grid-template-columns:1fr}}</style>"""
 
 
@@ -65,6 +66,16 @@ def main():
         except Exception:
             pass
 
+    # manifest hasil susunan (skrip 20), kalau ada
+    tulisan = {}
+    f_tulisan = os.path.join(SITUS, "data", "tulisan.json")
+    if os.path.exists(f_tulisan):
+        try:
+            for x in json.load(open(f_tulisan)).get("sub_bahasan", []):
+                tulisan[x["slug"]] = x
+        except Exception:
+            pass
+
     subs = []
     for nama in sorted(os.listdir(SITUS)):
         d = os.path.join(SITUS, nama)
@@ -82,12 +93,20 @@ def main():
                     ukuran += os.path.getsize(os.path.join(akar_, b))
                 elif b.lower().endswith(".zip"):
                     zip_ += 1
+        # apakah sub ini sudah punya hasil susunan (manifest skrip 20)?
+        versi_tulis = 0
+        if os.path.isdir(os.path.join(d, "tulis")):
+            for v in (tulisan.get(nama) or {}).get("versi", []):
+                versi_tulis += 1
+            versi_tulis = versi_tulis or 1
+
         info = lama.get(nama, {})
         subs.append({
             "slug": nama,
             "judul": info.get("judul") or judul_dari_slug(nama),
             "deskripsi": info.get("deskripsi", ""),
             "jumlah": pdf, "zip": zip_, "ukuran": ukuran,
+            "tulis": versi_tulis,
         })
 
     if not subs:
@@ -104,11 +123,15 @@ def main():
         ket = f"{h['jumlah']} berkas"
         if h["ukuran"]:
             ket += f" · {enak(h['ukuran'])}"
+        tanda = ""
+        if h["tulis"]:
+            n_versi = h["tulis"]
+            tanda = (f'<div class="tanda">Hasil susunan · {n_versi} versi</div>')
         kartu.append(f"""<a class="kartu" href="/{h['slug']}">
   <div class="no">{i:02d}</div>
   <h3>{html.escape(h['judul'])}</h3>
   <p>{html.escape(h['deskripsi']) if h['deskripsi'] else 'Buka untuk melihat daftar berkas.'}</p>
-  <div class="meta">{ket}</div>
+  <div class="meta">{ket}</div>{tanda}
 </a>""")
 
     total_berkas = sum(h["jumlah"] for h in subs)

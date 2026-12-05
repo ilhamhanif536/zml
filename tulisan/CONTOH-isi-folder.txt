@@ -1,0 +1,8 @@
+Folder ini tempat Anda menaruh DOCX hasil susunan.
+
+  tulisan/konsumsi/konsumsi-v1.docx
+  tulisan/konsumsi/konsumsi-v2.docx
+  tulisan/riba/riba-v1.docx
+
+Setelah itu: python3 scripts/20-tulis.py
+Berkas ini hanya penanda; boleh dihapus.
