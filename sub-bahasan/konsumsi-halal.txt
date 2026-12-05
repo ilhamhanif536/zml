@@ -1,0 +1,5 @@
+Judul:      Konsumsi Halal
+ZIP:        Konsumsi.zip
+Alamat:     /konsumsi-halal
+Keterangan: nama ZIP dan alamat halaman sengaja dibedakan, sesuai alamat
+            yang sudah tayang dan sudah ditautkan di beranda.

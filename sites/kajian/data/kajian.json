@@ -4,7 +4,7 @@
   {
    "urut": 1,
    "slug": "fikih-konsumsi-al-ghazali",
-   "judul": "Fikih Konsumsi Al Ghazali",
+   "judul": "Fikih Konsumsi Imam al-Ghazali",
    "deskripsi": "",
    "berkas": [
     {
@@ -58,7 +58,7 @@
    "zip_ukuran": 34514169,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "32.9 MB",
+   "zip_ukuran_enak": "27.7 MB",
    "sumber": ""
   },
   {
@@ -258,13 +258,13 @@
    "zip_ukuran": 64684565,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "61.7 MB",
+   "zip_ukuran_enak": "55 MB",
    "sumber": ""
   },
   {
    "urut": 3,
-   "slug": "konsumsi",
-   "judul": "Konsumsi",
+   "slug": "konsumsi-halal",
+   "judul": "Konsumsi Halal",
    "deskripsi": "",
    "berkas": [
     {
@@ -339,7 +339,7 @@
    "zip_ukuran": 59165801,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "56.4 MB",
+   "zip_ukuran_enak": "46 MB",
    "sumber": ""
   },
   {
@@ -427,7 +427,7 @@
    "zip_ukuran": 45173312,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "43.1 MB",
+   "zip_ukuran_enak": "36.9 MB",
    "sumber": ""
   }
  ]

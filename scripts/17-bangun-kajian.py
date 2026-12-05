@@ -42,8 +42,55 @@ DATA = os.path.join(SITUS, "data")
 META = os.path.join(AKAR, "data", "kajian.json")
 
 BASE_PDF = "/pustaka/kajian"          # mode R2 (default)
+
+# ZIP yang lebih besar dari ini TIDAK dititipkan utuh ke situs.
+# Cloudflare Pages punya batas ~25 MB per berkas dan setiap build mengunduh
+# seluruh repo; menitipkan ZIP 56-62 MB membuat build lambat/tertahan.
+# Sebagai gantinya dibuat <sub>-berkas.zip berisi PDF saja (tanpa gambar
+# besar), cukup untuk dibuka di mana saja.
+BATAS_TITIP_ZIP_MB = 20
 if MODE_STATIS:
     BASE_PDF = ""                     # mode statis: alamat relatif per sub-bahasan
+
+
+def baca_peta_sub():
+    """Baca sub-bahasan/*.txt  ->  {alamat: {"zip": nama.zip, "judul": ...}}
+
+    Isinya dua baris kunci-nilai, misalnya:
+
+        Judul:   Konsumsi Halal
+        Alamat:  /konsumsi-halal
+        ZIP:     Konsumsi.zip
+
+    Berguna bila nama ZIP berbeda dari alamat yang sudah tayang.
+    Kalau folder sub-bahasan/ tidak ada, tidak ada yang berubah.
+    """
+    peta = {}
+    folder = os.path.join(AKAR, "sub-bahasan")
+    if not os.path.isdir(folder):
+        return peta
+    for nama in sorted(os.listdir(folder)):
+        if not nama.lower().endswith(".txt"):
+            continue
+        data = {}
+        for baris in open(os.path.join(folder, nama), encoding="utf-8"):
+            if ":" not in baris:
+                continue
+            kunci, nilai = baris.split(":", 1)
+            data[kunci.strip().lower()] = nilai.strip()
+        alamat = data.get("alamat", "").strip("/")
+        zipnya = data.get("zip", "").strip()
+        if alamat:
+            peta[alamat] = {"zip": zipnya, "judul": data.get("judul", "")}
+    return peta
+
+
+def slug_zip(zipnya, peta):
+    """Slug halaman untuk sebuah berkas ZIP."""
+    for alamat, info in peta.items():
+        if info["zip"] and info["zip"].lower() == zipnya.lower():
+            return alamat
+    return slugify(os.path.splitext(zipnya)[0])
 
 
 # ---------------------------------------------------------------- utilitas
@@ -201,6 +248,7 @@ def main():
 
     meta = baca_meta()
     peta_meta = {m["slug"]: m for m in meta.get("sub_bahasan", [])}
+    peta_sub = baca_peta_sub()
 
     # ---- bersihkan hasil lama agar tidak menumpuk ----
     for lama in (EKSTRAK, UNGGAH):
@@ -213,6 +261,9 @@ def main():
     # skrip 17 dijalankan ulang, semua halaman baca + PDF + DOCX hasil
     # susunan hilang. Sekarang folder <sub>/tulis/ diselamatkan lebih dulu,
     # lalu dikembalikan setelah halaman sumber dibuat ulang.
+    # alamat yang akan dibangun ulang pada jalan kali ini
+    akan_dibangun = {slug_zip(z, peta_sub) for z in zipnya}
+
     selamat = {}
     for nama in os.listdir(SITUS):
         sub = os.path.join(SITUS, nama)
@@ -222,6 +273,11 @@ def main():
         punya_berkas = os.path.isdir(os.path.join(sub, "berkas"))
         punya_paket = os.path.exists(os.path.join(sub, "_paket.zip"))
         if not (penanda in os.listdir(sub) or punya_berkas or punya_paket):
+            continue
+        # tidak ada ZIP-nya: jangan diapa-apakan (mungkin ZIP sedang dipindah)
+        if nama not in akan_dibangun:
+            print(f"    {nama}: tidak ada ZIP sumbernya di "
+                  f"{os.path.basename(SUMBER_ZIP)}/ — dibiarkan apa adanya")
             continue
         tulis = os.path.join(sub, "tulis")
         if os.path.isdir(tulis):
@@ -233,6 +289,14 @@ def main():
             selamat[nama] = cadangan
             jumlah = sum(len(f) for _, _, f in os.walk(cadangan))
             print(f"    hasil susunan {nama}: {jumlah} berkas diselamatkan")
+        if os.path.isdir(os.path.join(sub, "tulis")) and nama not in selamat:
+            print(f"    !! {nama}/tulis/ TIDAK DISENTUH (tidak bisa dicadangkan)")
+            for isi in os.listdir(sub):
+                if isi == "tulis":
+                    continue
+                jalur = os.path.join(sub, isi)
+                shutil.rmtree(jalur) if os.path.isdir(jalur) else os.remove(jalur)
+            continue
         shutil.rmtree(sub)
 
     os.makedirs(DATA, exist_ok=True)
@@ -243,9 +307,10 @@ def main():
     hasil, baris_csv = [], []
     for urut, nama_zip in enumerate(zipnya, start=1):
         asal = os.path.join(SUMBER_ZIP, nama_zip)
-        slug = slugify(os.path.splitext(nama_zip)[0])
+        slug = slug_zip(nama_zip, peta_sub)
         m = peta_meta.get(slug, {})
-        judul = m.get("judul") or judul_otomatis(slug)
+        judul = ((peta_sub.get(slug) or {}).get("judul")
+                 or m.get("judul") or judul_otomatis(slug))
         deskripsi = m.get("deskripsi") or ""
 
         tujuan = os.path.join(EKSTRAK, slug)
@@ -290,11 +355,18 @@ def main():
                 shutil.copy2(src, os.path.join(tujuan_statis, item["nama"]))
                 if item["ukuran"] > BATAS_MB * 1024 * 1024:
                     print(f"     !! {item['nama']} > {BATAS_MB} MB — akan ditolak Cloudflare Pages")
-            # ZIP ikut dititipkan bila muat
-            if os.path.getsize(asal) <= BATAS_MB * 1024 * 1024:
-                shutil.copy2(asal, os.path.join(SITUS, slug, "_paket.zip"))
+            # ZIP ikut dititipkan bila muat; kalau tidak, ringkas jadi ZIP PDF
+            tujuan_paket = os.path.join(SITUS, slug, "_paket.zip")
+            if os.path.getsize(asal) <= BATAS_TITIP_ZIP_MB * 1024 * 1024:
+                shutil.copy2(asal, tujuan_paket)
             else:
-                print(f"     !! {nama_zip} > {BATAS_MB} MB — ZIP tidak dititipkan")
+                shutil.make_archive(
+                    os.path.join(SITUS, slug, "_paket"),
+                    "zip", root_dir=os.path.join(SITUS, slug, "berkas"))
+                mb = os.path.getsize(tujuan_paket) / 1048576
+                catatan = "" if mb <= BATAS_MB else "  !! masih > 25 MB"
+                print(f"     {nama_zip} besar -> _paket.zip diringkas jadi PDF saja "
+                      f"({mb:.1f} MB){catatan}")
             alamat_pdf = "berkas"
 
         # folder unggah (dipakai mode R2)
@@ -318,7 +390,8 @@ def main():
             "zip": "_paket.zip", "zip_ukuran": os.path.getsize(asal),
             "alamat_pdf": ("berkas" if MODE_STATIS else f"{BASE_PDF}/{slug}"),
             "alamat_zip": ("_paket.zip" if MODE_STATIS else f"{BASE_PDF}/{slug}/_paket.zip"),
-            "zip_ukuran_enak": ukuran_enak(os.path.getsize(asal)),
+            "zip_ukuran_enak": ukuran_enak(
+                os.path.getsize(tujuan_paket) if MODE_STATIS else os.path.getsize(asal)),
             "sumber": m.get("sumber", ""),
         })
         print(f"  {urut:>2}. {slug:<22} {len(pdfs):>2} PDF  {ukuran_enak(total_ukuran):>9}"
@@ -393,6 +466,31 @@ def main():
             shutil.copytree(cadangan, tujuan_tulis)
             jumlah = sum(len(f) for _, _, f in os.walk(tujuan_tulis))
             print(f"    hasil susunan {h['slug']}: dipulihkan ({jumlah} berkas)")
+
+    # ---------- nama kembar: buang berkas yang isinya duplikat ----------
+    # (mis. B02_al-Ghazali_X.pdf dan B-02_al-Ghazali_X.pdf)
+    def kunci_rapi(nama: str) -> str:
+        n = unicodedata.normalize("NFKD", nama)
+        n = "".join(c for c in n if not unicodedata.combining(c))
+        n = n.lower().replace("\u2019", "").replace("\u2018", "").replace("'", "")
+        n = re.sub(r"[^a-z0-9]+", "", n)
+        return n
+
+    for h in hasil:
+        folder = os.path.join(SITUS, h["slug"], "berkas")
+        if not os.path.isdir(folder):
+            continue
+        lihat = {}
+        for berkas in sorted(os.listdir(folder)):
+            k = kunci_rapi(berkas)
+            if k in lihat:
+                lama = lihat[k]
+                if os.path.getsize(os.path.join(folder, berkas)) <= os.path.getsize(os.path.join(folder, lama)):
+                    os.remove(os.path.join(folder, berkas))
+                    h["berkas"] = [x for x in h["berkas"] if x["nama"] != berkas]
+                    print(f"    kembar: {berkas} = {lama} -> dibuang")
+                    continue
+            lihat[k] = berkas
 
     # ---------- beranda ----------
     kartu = []

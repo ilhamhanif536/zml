@@ -23,8 +23,11 @@ __pycache__/
 # hasil antara (dibuat ulang tiap kali skrip 17 dijalankan)
 _kajian/
 _kajian_unggah/
-# ZIP sumber boleh disimpan, tapi tidak wajib
-# kajian-zip/
+# ZIP bahan mentah (56-62 MB) JANGAN di-commit: bikin repo 194 MB,
+# build Cloudflare Pages jadi lambat/tertahan di antrean.
+# Isinya sudah diekstrak ke sites/kajian/<sub>/berkas/.
+# Berkas ZIP-nya tetap ada di komputer; hanya berhenti dilacak git.
+kajian-zip/
 # DOCX asli di tulisan/ tidak wajib di-commit; hapus tanda # di baris
 # berikut kalau ingin menjadikannya arsip di repo.
 # tulisan/

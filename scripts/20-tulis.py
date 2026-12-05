@@ -44,6 +44,65 @@ def slugify(t: str) -> str:
     return re.sub(r"[\s_-]+", "-", t).strip("-") or "bab"
 
 
+def baca_peta_sub():
+    """Baca sub-bahasan/*.txt  ->  {alamat: {"zip": ..., "judul": ...}}"""
+    peta = {}
+    folder = os.path.join(AKAR, "sub-bahasan")
+    if not os.path.isdir(folder):
+        return peta
+    for nama in sorted(os.listdir(folder)):
+        if not nama.lower().endswith(".txt"):
+            continue
+        data = {}
+        for baris in open(os.path.join(folder, nama), encoding="utf-8"):
+            if ":" not in baris:
+                continue
+            kunci, nilai = baris.split(":", 1)
+            data[kunci.strip().lower()] = nilai.strip()
+        alamat = data.get("alamat", "").strip("/")
+        if alamat:
+            peta[alamat] = {"zip": data.get("zip", ""), "judul": data.get("judul", "")}
+    return peta
+
+
+def rapikan_tulisan(sub):
+    """Pindahkan DOCX yang terlanjur ada di folder lain ke folder <sub>/ yang benar.
+
+    Contoh: isi tulisan/konsumsi/ dipindah ke tulisan/konsumsi-halal/ bila
+    slug kanoniknya konsumsi-halal. Mengembalikan daftar catatan.
+    """
+    catatan = []
+    folder = SUMBER
+    if not os.path.isdir(folder):
+        return catatan
+    tujuan = os.path.join(folder, sub)
+    for lain in sorted(os.listdir(folder)):
+        if lain == sub:
+            continue
+        asal = os.path.join(folder, lain)
+        if not os.path.isdir(asal):
+            continue
+        if sub_kanonik(slugify(lain)) != sub:
+            continue
+        docx = [f for f in os.listdir(asal) if f.lower().endswith(".docx")]
+        if not docx:
+            continue
+        os.makedirs(tujuan, exist_ok=True)
+        for f in docx:
+            sasaran = os.path.join(tujuan, f)
+            if os.path.exists(sasaran):
+                catatan.append(f"docx {f} sudah ada di tulisan/{sub}/ — yang di "
+                               f"tulisan/{lain}/ dilewati")
+                continue
+            os.replace(os.path.join(asal, f), sasaran)
+            catatan.append(f"docx {f} dipindah dari tulisan/{lain}/ ke tulisan/{sub}/")
+        sisa = [x for x in os.listdir(asal) if x.lower().endswith(".docx")]
+        if not sisa and not [x for x in os.listdir(asal) if not x.startswith(".")]:
+            os.rmdir(asal)
+            catatan.append(f"folder tulisan/{lain}/ kosong — dihapus")
+    return catatan
+
+
 def sub_kanonik(sub: str) -> str:
     """Samakan nama sub-bahasan dengan folder yang sudah ada di sites/kajian/.
 
@@ -56,6 +115,14 @@ def sub_kanonik(sub: str) -> str:
     ada = {x for x in os.listdir(SITUS)
            if os.path.isdir(os.path.join(SITUS, x))
            and x not in ("data", "assets")}
+    # peta manual (sub-bahasan/*.txt) menang atas tebakan: di situlah
+    # ditulis bahwa ZIP Konsumsi.zip tayang di alamat /konsumsi-halal
+    peta = baca_peta_sub()
+    for alamat, info in peta.items():
+        if sub in (alamat, slugify(os.path.splitext(info.get("zip", ""))[0])):
+            if alamat in ada:
+                return alamat
+
     if sub in ada:
         return sub
 
@@ -660,8 +727,17 @@ def main():
                  f"     tulisan/konsumsi/konsumsi-v1.docx\n"
                  f"     tulisan/konsumsi/konsumsi-v2.docx")
 
-    filter_sub = sys.argv[1] if len(sys.argv) > 1 else None
+    arg = [x for x in sys.argv[1:] if not x.startswith("--")]
+    filter_sub = arg[0] if arg else None
     meta = baca_meta()
+
+    # DOCX yang terlanjur ada di folder bernama lain dipindah ke folder yang benar
+    for nama in sorted(os.listdir(SUMBER)) if os.path.isdir(SUMBER) else []:
+        jalur = os.path.join(SUMBER, nama)
+        if not os.path.isdir(jalur):
+            continue
+        for catatan in rapikan_tulisan(sub_kanonik(slugify(nama))):
+            print(f"  {catatan}")
 
     # kumpulkan: sub-bahasan -> daftar docx
     kelompok = {}
@@ -674,6 +750,18 @@ def main():
             sub = rel.split(os.sep)[0] if rel != "." else os.path.splitext(b)[0].split("-v")[0]
             sub = sub_kanonik(slugify(sub))
             kelompok.setdefault(sub, []).append(os.path.join(akar_, b))
+
+    # ---- opsi --rapikan: buang folder yang slug-nya sudah dipetakan ke alamat lain
+    # Misal /konsumsi yang sudah dipindah ke /konsumsi-halal.
+    # Folder yang slug-nya tetap (mis. fikih-konsumsi-al-ghazali) TIDAK disentuh.
+    if "--rapikan" in sys.argv and os.path.isdir(SITUS):
+        for nama in sorted(os.listdir(SITUS)):
+            jalur = os.path.join(SITUS, nama)
+            if not os.path.isdir(jalur) or nama in ("data", "assets"):
+                continue
+            if sub_kanonik(slugify(nama)) != nama:
+                shutil.rmtree(jalur)
+                print(f"  dibuang: sites/kajian/{nama}/ (alamatnya sudah pindah)")
 
     if filter_sub:
         kunci = slugify(filter_sub)

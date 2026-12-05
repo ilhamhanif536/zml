@@ -284,3 +284,41 @@ MENGUBAH NAMA FILE ZIP (Sumber)
     tulisan/konsumsi-halal/konsumsi-halal-v1.docx
 
   Lalu: python3 scripts/17-bangun-kajian.py --statis && python3 scripts/20-tulis.py
+
+
+MERAPIKAN NAMA: /konsumsi  ->  /konsumsi-halal
+---------------------------------------------
+  Ada dua tempat yang bisa berbeda nama:
+
+    kajian-zip/Konsumsi.zip            nama ZIP  -> jadi alamat halaman
+    sites/kajian/konsumsi-halal/       alamat yang sudah tayang
+
+  Solusinya folder sub-bahasan/. Satu berkas .txt untuk tiap sub:
+
+    sub-bahasan/konsumsi-halal.txt
+
+      Judul:      Konsumsi Halal
+      ZIP:        Konsumsi.zip
+      Alamat:     /konsumsi-halal
+      Keterangan: (boleh dikosongkan)
+
+  Artinya: "Konsumsi.zip tayang di /konsumsi-halal, bukan di /konsumsi".
+  Skrip 17 dan 20 membaca ini. Jadi nama ZIP boleh tetap seperti sekarang
+  tanpa mengubah alamat yang sudah ditautkan di beranda.
+
+  Kalau nama tidak dipetakan, nama ZIP-lah yang dipakai sebagai alamat.
+
+UKURAN ZIP DAN BUILD CLOUDFLARE
+-------------------------------
+  Cloudflare Pages membatasi ~25 MB per berkas dan setiap build mengunduh
+  seluruh repo. Karena itu:
+
+    - ZIP > 20 MB tidak lagi dititipkan utuh ke situs.
+    - Sebagai gantinya dibuat <sub>/_paket.zip berisi PDF saja (tanpa
+      gambar besar), supaya tombol "Unduh semua" tetap berfungsi.
+    - Pesan di layar: "<nama>.zip besar -> _paket.zip diringkas jadi PDF saja
+      (12.3 MB)".
+
+  Bahan mentah di kajian-zip/ juga sebaiknya tidak disimpan di git
+  (isinya sudah ada di sites/kajian/<sub>/berkas/). Berkasnya tetap ada di
+  komputer; yang berhenti hanyalah pelacakan git-nya.
