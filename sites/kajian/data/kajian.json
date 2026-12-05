@@ -58,7 +58,11 @@
    "zip_ukuran": 34514169,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "27.7 MB",
+   "zip_ukuran_enak": "29.1 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip"
+   ],
    "sumber": ""
   },
   {
@@ -258,7 +262,13 @@
    "zip_ukuran": 64684565,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "55 MB",
+   "zip_ukuran_enak": "62.2 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip",
+    "_paket-4.zip"
+   ],
    "sumber": ""
   },
   {
@@ -339,7 +349,13 @@
    "zip_ukuran": 59165801,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "46 MB",
+   "zip_ukuran_enak": "58.3 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip",
+    "_paket-4.zip"
+   ],
    "sumber": ""
   },
   {
@@ -427,7 +443,12 @@
    "zip_ukuran": 45173312,
    "alamat_pdf": "berkas",
    "alamat_zip": "_paket.zip",
-   "zip_ukuran_enak": "36.9 MB",
+   "zip_ukuran_enak": "41.6 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip"
+   ],
    "sumber": ""
   }
  ]

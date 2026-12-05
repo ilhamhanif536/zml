@@ -310,15 +310,24 @@ MERAPIKAN NAMA: /konsumsi  ->  /konsumsi-halal
 
 UKURAN ZIP DAN BUILD CLOUDFLARE
 -------------------------------
-  Cloudflare Pages membatasi ~25 MB per berkas dan setiap build mengunduh
-  seluruh repo. Karena itu:
+  Cloudflare Pages menolak SELURUH deployment bila ada satu berkas > 25 MiB.
+  Pesannya: "Pages only supports files up to 25 MiB in size".
 
-    - ZIP > 20 MB tidak lagi dititipkan utuh ke situs.
-    - Sebagai gantinya dibuat <sub>/_paket.zip berisi PDF saja (tanpa
-      gambar besar), supaya tombol "Unduh semua" tetap berfungsi.
-    - Pesan di layar: "<nama>.zip besar -> _paket.zip diringkas jadi PDF saja
-      (12.3 MB)".
+  Karena itu skrip 17 sekarang menjaga sendiri:
 
-  Bahan mentah di kajian-zip/ juga sebaiknya tidak disimpan di git
-  (isinya sudah ada di sites/kajian/<sub>/berkas/). Berkasnya tetap ada di
-  komputer; yang berhenti hanyalah pelacakan git-nya.
+    - PDF tunggal > 25 MB  -> dikecilkan otomatis dengan ghostscript
+                              (butuh: sudo apt-get install -y ghostscript)
+    - ZIP > 20 MB          -> diganti ZIP berisi PDF saja, dipecah menjadi
+                              bagian < 23 MB:  _paket-1.zip, _paket-2.zip, ...
+    - Sebelum selesai, skrip memindai sites/kajian/ dan mencetak:
+
+          batas ukuran : aman (tidak ada berkas > 25 MiB)
+
+      atau daftar berkas yang akan menggagalkan build.
+
+  Tombol "Unduh semua" otomatis menyesuaikan: satu tombol bila satu bagian,
+  beberapa tombol ("ZIP 1 · 18 MB", "ZIP 2 · 14 MB") bila dipecah.
+
+  Bahan mentah di kajian-zip/ TIDAK disimpan di git (lihat .gitignore).
+  Isinya sudah ada di sites/kajian/<sub>/berkas/. Berkas ZIP aslinya tetap
+  ada di komputer; yang berhenti hanyalah pelacakan git-nya.

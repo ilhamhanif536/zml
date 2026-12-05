@@ -26,6 +26,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 import zipfile
@@ -49,8 +50,107 @@ BASE_PDF = "/pustaka/kajian"          # mode R2 (default)
 # Sebagai gantinya dibuat <sub>-berkas.zip berisi PDF saja (tanpa gambar
 # besar), cukup untuk dibuka di mana saja.
 BATAS_TITIP_ZIP_MB = 20
+# batas per bagian ZIP (MiB). Cloudflare Pages menolak berkas > 25 MiB,
+# jadi diberi jarak aman.
+BATAS_PECAH_MB = 23
 if MODE_STATIS:
     BASE_PDF = ""                     # mode statis: alamat relatif per sub-bahasan
+
+
+def kecilkan_pdf(jalur, batas_bytes):
+    """Kecilkan PDF yang sendirian melebihi batas, pakai ghostscript.
+
+    Mengembalikan (berhasil, ukuran_akhir, metode).
+    Dicoba bertahap: /ebook lalu /screen. Bila ghostscript tidak ada,
+    berkas dibiarkan dan pengguna diberi tahu.
+    """
+    ukuran = os.path.getsize(jalur)
+    if ukuran <= batas_bytes:
+        return True, ukuran, ""
+    import shutil as _sh
+    if not _sh.which("gs"):
+        print(f"     !! {os.path.basename(jalur)} {ukuran/1048576:.1f} MB dan "
+              f"ghostscript tidak terpasang.")
+        print("        pasang dulu:  sudo apt-get install -y ghostscript")
+        return False, ukuran, ""
+    for kualitas in ("ebook", "screen"):
+        sementara = jalur + ".kecil.pdf"
+        hasil = subprocess.run(
+            ["gs", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.5",
+             f"-dPDFSETTINGS=/{kualitas}", "-dNOPAUSE", "-dQUIET", "-dBATCH",
+             f"-sOutputFile={sementara}", jalur],
+            capture_output=True)
+        if hasil.returncode == 0 and os.path.exists(sementara):
+            baru = os.path.getsize(sementara)
+            if baru < ukuran:
+                os.replace(sementara, jalur)
+                ukuran = baru
+                print(f"     {os.path.basename(jalur)} dikecilkan "
+                      f"({kualitas}): {ukuran/1048576:.1f} MB")
+                if ukuran <= batas_bytes:
+                    return True, ukuran, kualitas
+                continue
+        if os.path.exists(sementara):
+            os.remove(sementara)
+    return ukuran <= batas_bytes, ukuran, ""
+
+
+def pecah_zip(folder_berkas, tujuan_tanpa_ext, batas_bytes):
+    """Buat ZIP dari folder_berkas, dipecah bila melebihi batas_bytes.
+
+    Kalau semua masuk:   <tujuan>.zip
+    Kalau harus dipecah: <tujuan>-1.zip, <tujuan>-2.zip, ...
+
+    Tidak ada satu berkas pun yang melewati batas, karena batas Cloudflare
+    Pages (25 MiB per berkas) bersifat KERAS: satu berkas kelebihan membuat
+    seluruh deployment gagal.
+
+    Mengembalikan daftar berkas hasil (urut), atau [] bila tidak ada PDF.
+    """
+    if not os.path.isdir(folder_berkas):
+        return []
+    berkas = sorted(f for f in os.listdir(folder_berkas)
+                    if os.path.isfile(os.path.join(folder_berkas, f)))
+    # buang sisa pecahan lama
+    for lama in os.listdir(os.path.dirname(tujuan_tanpa_ext) or "."):
+        if lama.startswith(os.path.basename(tujuan_tanpa_ext)) and lama.endswith(".zip"):
+            os.remove(os.path.join(os.path.dirname(tujuan_tanpa_ext) or ".", lama))
+    if not berkas:
+        return []
+
+    total = sum(os.path.getsize(os.path.join(folder_berkas, f)) for f in berkas)
+    if total <= batas_bytes:
+        dengan_zipfile(os.path.join(tujuan_tanpa_ext + ".zip"), folder_berkas, berkas)
+        return [os.path.basename(tujuan_tanpa_ext) + ".zip"]
+
+    hasil, bagian, sekarang, ukuran = [], 1, [], 0
+    for f in berkas:
+        n = os.path.getsize(os.path.join(folder_berkas, f))
+        if n > batas_bytes:
+            print(f"     !! {f} sendiri {n/1048576:.1f} MB, melebihi batas "
+                  f"{batas_bytes/1048576:.0f} MB — berkas dilewati")
+            continue
+        if sekarang and ukuran + n > batas_bytes:
+            nama = f"{os.path.basename(tujuan_tanpa_ext)}-{bagian}.zip"
+            dengan_zipfile(os.path.join(os.path.dirname(tujuan_tanpa_ext), nama),
+                           folder_berkas, sekarang)
+            hasil.append(nama)
+            bagian, sekarang, ukuran = bagian + 1, [], 0
+        sekarang.append(f)
+        ukuran += n
+    if sekarang:
+        nama = f"{os.path.basename(tujuan_tanpa_ext)}-{bagian}.zip"
+        dengan_zipfile(os.path.join(os.path.dirname(tujuan_tanpa_ext), nama),
+                       folder_berkas, sekarang)
+        hasil.append(nama)
+    return hasil
+
+
+def dengan_zipfile(tujuan, folder, daftar):
+    import zipfile
+    with zipfile.ZipFile(tujuan, "w", zipfile.ZIP_STORED) as z:
+        for f in daftar:
+            z.write(os.path.join(folder, f), arcname=f)
 
 
 def baca_peta_sub():
@@ -216,6 +316,47 @@ def kepala(judul: str, deskripsi: str) -> str:
 <style>{CSS}</style></head><body><div class="wrap">"""
 
 
+def periksa_batas():
+    """Pastikan tidak ada berkas > 25 MiB di sites/kajian/.
+
+    Cloudflare Pages menolak SELURUH deployment bila satu berkas saja
+    kelebihan ("Pages only supports files up to 25 MiB"). Pemeriksaan ini
+    membuat masalahnya kelihatan sekarang, bukan setelah build gagal.
+    """
+    batas = 25 * 1024 * 1024
+    besar = []
+    for akar_, _, berkas in os.walk(SITUS):
+        for b in berkas:
+            jalur = os.path.join(akar_, b)
+            ukuran = os.path.getsize(jalur)
+            if ukuran > batas:
+                besar.append((ukuran, os.path.relpath(jalur, SITUS)))
+    if not besar:
+        print("  batas ukuran : aman (tidak ada berkas > 25 MiB)")
+        return
+    print("\n  !! BERKAS INI AKAN MENGGAGALKAN BUILD CLOUDFLARE PAGES:")
+    for ukuran, nama in sorted(besar, reverse=True):
+        print(f"       {ukuran/1048576:.1f} MB  sites/kajian/{nama}")
+    print("     Hapus berkas di atas, atau perkecil dulu (mis. kompres PDF),")
+    print("     lalu jalankan skrip ini lagi.")
+
+
+def tombol_zip(h):
+    """Tombol unduh ZIP: satu tombol, atau beberapa bila ZIP dipecah."""
+    bagian = h.get("zip_bagian") or []
+    if len(bagian) <= 1:
+        nama = bagian[0] if bagian else "_paket.zip"
+        return (f'<a class="btn isi" href="{nama}" download>'
+                f'Unduh semua PDF (ZIP · {h["zip_ukuran_enak"]})</a>')
+    tombol = []
+    for p in bagian:
+        uk = ukuran_enak(os.path.getsize(os.path.join(SITUS, h["slug"], p)))
+        nomor = p.rsplit("-", 1)[-1].replace(".zip", "")
+        tombol.append(f'<a class="btn isi" href="{p}" download>ZIP {nomor} · {uk}</a>')
+    return ("\n  ".join(tombol) +
+            f'\n  <span class="pil">{len(bagian)} bagian (total {h["zip_ukuran_enak"]})</span>')
+
+
 def kaki(extra: str = "") -> str:
     return f"""{extra}<footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
 <a href="https://kitab.zml.ai.id">Pustaka kitab</a><br>
@@ -352,21 +493,30 @@ def main():
             os.makedirs(tujuan_statis, exist_ok=True)
             for item in pdfs:
                 src = os.path.join(tujuan, item["rel"])
-                shutil.copy2(src, os.path.join(tujuan_statis, item["nama"]))
-                if item["ukuran"] > BATAS_MB * 1024 * 1024:
-                    print(f"     !! {item['nama']} > {BATAS_MB} MB — akan ditolak Cloudflare Pages")
-            # ZIP ikut dititipkan bila muat; kalau tidak, ringkas jadi ZIP PDF
+                sasaran = os.path.join(tujuan_statis, item["nama"])
+                shutil.copy2(src, sasaran)
+                if os.path.getsize(sasaran) > BATAS_MB * 1024 * 1024:
+                    ok, baru, _ = kecilkan_pdf(sasaran, BATAS_MB * 1024 * 1024)
+                    item["ukuran"] = os.path.getsize(sasaran) if os.path.exists(sasaran) else 0
+                    item["ukuran_enak"] = ukuran_enak(item["ukuran"])
+                    if not ok:
+                        print(f"     !! {item['nama']} tetap "
+                              f"{item['ukuran']/1048576:.1f} MB — build akan gagal")
+            # ZIP dititipkan bila muat. Kalau tidak (atau kalau hasilnya akan
+            # melewati batas keras 25 MiB), dibuat ZIP PDF yang dipecah.
             tujuan_paket = os.path.join(SITUS, slug, "_paket.zip")
+            if os.path.exists(tujuan_paket):
+                os.remove(tujuan_paket)
             if os.path.getsize(asal) <= BATAS_TITIP_ZIP_MB * 1024 * 1024:
                 shutil.copy2(asal, tujuan_paket)
+                paket = ["_paket.zip"]
             else:
-                shutil.make_archive(
-                    os.path.join(SITUS, slug, "_paket"),
-                    "zip", root_dir=os.path.join(SITUS, slug, "berkas"))
-                mb = os.path.getsize(tujuan_paket) / 1048576
-                catatan = "" if mb <= BATAS_MB else "  !! masih > 25 MB"
-                print(f"     {nama_zip} besar -> _paket.zip diringkas jadi PDF saja "
-                      f"({mb:.1f} MB){catatan}")
+                paket = pecah_zip(os.path.join(SITUS, slug, "berkas"),
+                                  os.path.join(SITUS, slug, "_paket"),
+                                  BATAS_PECAH_MB * 1024 * 1024)
+                ukuran = sum(os.path.getsize(os.path.join(SITUS, slug, p)) for p in paket)
+                print(f"     {nama_zip} besar -> {len(paket)} bagian ZIP PDF "
+                      f"(total {ukuran/1048576:.1f} MB, tiap bagian < {BATAS_PECAH_MB} MB)")
             alamat_pdf = "berkas"
 
         # folder unggah (dipakai mode R2)
@@ -391,7 +541,10 @@ def main():
             "alamat_pdf": ("berkas" if MODE_STATIS else f"{BASE_PDF}/{slug}"),
             "alamat_zip": ("_paket.zip" if MODE_STATIS else f"{BASE_PDF}/{slug}/_paket.zip"),
             "zip_ukuran_enak": ukuran_enak(
-                os.path.getsize(tujuan_paket) if MODE_STATIS else os.path.getsize(asal)),
+                os.path.getsize(asal) if not MODE_STATIS else
+                (os.path.getsize(tujuan_paket) if os.path.exists(tujuan_paket) else
+                 sum(os.path.getsize(os.path.join(SITUS, slug, p)) for p in paket))),
+            "zip_bagian": (paket if MODE_STATIS else []),
             "sumber": m.get("sumber", ""),
         })
         print(f"  {urut:>2}. {slug:<22} {len(pdfs):>2} PDF  {ukuran_enak(total_ukuran):>9}"
@@ -431,7 +584,7 @@ def main():
 <h1>{html.escape(h['judul'])}</h1>
 <p class="sub">{html.escape(h['deskripsi']) if h['deskripsi'] else f"{h['jumlah']} berkas PDF untuk sub-bahasan ini."}</p>
 <div class="baris-atas">
-  <a class="btn isi" href="{h.get('alamat_zip','')}" download>Unduh semua (ZIP · {h['zip_ukuran_enak']})</a>
+  {tombol_zip(h)}
   <a class="btn" href="https://kajian.zml.ai.id">← Semua sub-bahasan</a>
   <span class="pil">{h['jumlah']} berkas</span>
   <span class="pil">{h['ukuran_enak']}</span>
@@ -558,6 +711,7 @@ q.addEventListener('input', () => {{
     print(f"  halaman : sites/kajian/  (beranda + {len(hasil)} halaman sub-bahasan)")
     print(f"  unggah  : _kajian_unggah/{'<slug>'}/  (PDF + _paket.zip)")
     print(f"  katalog : sites/kajian/katalog-kajian.csv")
+    periksa_batas()
     print("\nlanjut:")
     print("  git add -A && git commit -m 'kajian: bangun halaman' && git push")
     if MODE_STATIS:

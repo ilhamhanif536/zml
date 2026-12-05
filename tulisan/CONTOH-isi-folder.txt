@@ -2,7 +2,6 @@ Folder ini tempat Anda menaruh DOCX hasil susunan.
 
   tulisan/konsumsi-halal/konsumsi-halal-v1.docx
   tulisan/konsumsi-halal/konsumsi-halal-v2.docx
-  tulisan/riba/riba-v1.docx
 
 Nama folder = alamat halaman (lihat sub-bahasan/*.txt bila berbeda).
 Setelah itu: python3 scripts/20-tulis.py
