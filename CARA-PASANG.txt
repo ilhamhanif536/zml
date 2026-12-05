@@ -239,3 +239,48 @@ BOLEH DIJALANKAN BERAPA KALI PUN
   Kalau ingin DOCX asli ikut tersimpan di repo (arsip), hapus tanda komentar
   pada baris "# tulisan/" di .gitignore. Ukurannya kecil (belasan KB per
   berkas), aman untuk git.
+
+
+URUTAN AMAN: SUMBER DULU, BARU HASIL SUSUNAN
+--------------------------------------------
+  Skrip 17 dan skrip 20 mengurus dua hal berbeda:
+
+    scripts/17-bangun-kajian.py   -> halaman SUMBER (PDF/ZIP dari kajian-zip/)
+    scripts/20-tulis.py           -> halaman HASIL SUSUNAN (DOCX dari tulisan/)
+
+  Versi skrip 17 sekarang MENYELAMATKAN folder <sub>/tulis/ sebelum membangun
+  ulang, lalu mengembalikannya. Jadi urutan apa pun aman:
+
+    python3 scripts/17-bangun-kajian.py --statis
+    python3 scripts/20-tulis.py
+
+  Di layar akan terlihat:
+
+    hasil susunan konsumsi: 6 berkas diselamatkan
+    ...
+    hasil susunan konsumsi: dipulihkan (6 berkas)
+
+  Kalau ingin mengubah bahan sumber, urutan ini yang paling rapi:
+    1) ganti ZIP di kajian-zip/
+    2) python3 scripts/17-bangun-kajian.py --statis
+    3) python3 scripts/20-tulis.py
+    4) git add -A && git commit -m "kajian: perbarui sumber" && git push
+
+MENGUBAH NAMA FILE ZIP (Sumber)
+--------------------------------
+  Nama ZIP = alamat halaman. Mengganti nama ZIP mengganti alamat halamannya.
+
+    kajian-zip/Konsumsi.zip        ->  /konsumsi
+    Kajian-zip/Konsumsi-Halal.zip  ->  /konsumsi-halal
+
+  Kalau nama ZIP diubah, halaman lama akan terhapus (memang begitu mestinya),
+  sehingga tautan lama ikut mati. Untuk itu skrip 20 mencari folder yang
+  sama di sites/kajian/ dan mengarahkan tulisan ke nama baru secara otomatis,
+  serta memberi catatan di layar.
+
+  Supaya nama folder DOCX dan nama ZIP selalu kembar, samakan sejak awal:
+
+    kajian-zip/Konsumsi-Halal.zip
+    tulisan/konsumsi-halal/konsumsi-halal-v1.docx
+
+  Lalu: python3 scripts/17-bangun-kajian.py --statis && python3 scripts/20-tulis.py

@@ -63,7 +63,10 @@ def judul_otomatis(slug: str) -> str:
 
 
 def halaman_pdf(path: str):
-    """Jumlah halaman bila pustaka pembaca tersedia; kalau tidak, None."""
+    """Jumlah halaman bila ada pembaca PDF; kalau tidak, None.
+
+    Dicoba berurutan: pypdf -> PyPDF2 -> pdfinfo (poppler-utils).
+    """
     try:
         from pypdf import PdfReader  # type: ignore
         return len(PdfReader(path).pages)
@@ -73,7 +76,16 @@ def halaman_pdf(path: str):
         import PyPDF2  # type: ignore
         return len(PyPDF2.PdfReader(path).pages)
     except Exception:
+        pass
+    try:
+        import subprocess
+        r = subprocess.run(["pdfinfo", path], capture_output=True, text=True, timeout=30)
+        for baris in r.stdout.splitlines():
+            if baris.lower().startswith("pages:"):
+                return int(baris.split(":", 1)[1].strip())
+    except Exception:
         return None
+    return None
 
 
 def ukuran_enak(n: int) -> str:
@@ -194,10 +206,14 @@ def main():
     for lama in (EKSTRAK, UNGGAH):
         if os.path.isdir(lama):
             shutil.rmtree(lama)
-    # halaman sub-bahasan lama (folder berisi index.html) dihapus,
-    # berkas inti situs (index.html, 404.html, dll.) dipertahankan
-    # hanya folder yang PUNYA PENANDA hasil skrip ini yang dihapus,
-    # supaya halaman buatan tangan tidak ikut terhapus
+    # Bersihkan halaman sub-bahasan lama hasil skrip ini saja.
+    #
+    # PENTING: hasil susunan (skrip 20) ada di <sub>/tulis/ dan TIDAK BOLEH
+    # ikut terhapus. Dulu seluruh folder sub dihapus, sehingga setiap kali
+    # skrip 17 dijalankan ulang, semua halaman baca + PDF + DOCX hasil
+    # susunan hilang. Sekarang folder <sub>/tulis/ diselamatkan lebih dulu,
+    # lalu dikembalikan setelah halaman sumber dibuat ulang.
+    selamat = {}
     for nama in os.listdir(SITUS):
         sub = os.path.join(SITUS, nama)
         if not os.path.isdir(sub):
@@ -205,8 +221,19 @@ def main():
         penanda = os.path.join(sub, ".dibuat-skrip-17")
         punya_berkas = os.path.isdir(os.path.join(sub, "berkas"))
         punya_paket = os.path.exists(os.path.join(sub, "_paket.zip"))
-        if penanda in os.listdir(sub) or punya_berkas or punya_paket:
-            shutil.rmtree(sub)
+        if not (penanda in os.listdir(sub) or punya_berkas or punya_paket):
+            continue
+        tulis = os.path.join(sub, "tulis")
+        if os.path.isdir(tulis):
+            cadangan = os.path.join(EKSTRAK, "_tulis", nama)
+            os.makedirs(os.path.dirname(cadangan), exist_ok=True)
+            if os.path.isdir(cadangan):
+                shutil.rmtree(cadangan)
+            shutil.copytree(tulis, cadangan)
+            selamat[nama] = cadangan
+            jumlah = sum(len(f) for _, _, f in os.walk(cadangan))
+            print(f"    hasil susunan {nama}: {jumlah} berkas diselamatkan")
+        shutil.rmtree(sub)
 
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(UNGGAH, exist_ok=True)
@@ -343,10 +370,29 @@ def main():
 <b>Unduh semua</b> untuk mengambil seluruh sub-bahasan sebagai satu ZIP.</div>"""
         if h["sumber"]:
             satu += f'<div class="kotak"><b>Sumber.</b> <a href="{html.escape(h["sumber"])}" target="_blank" rel="noopener">{html.escape(h["sumber"])}</a></div>'
+        # kalau sub ini punya hasil susunan (skrip 20), beri jalan ke sana
+        if os.path.isdir(os.path.join(SITUS, h["slug"], "tulis")) or \
+                selamat.get(h["slug"]):
+            tautan = ('<div class="baris-btn" style="margin:22px 0">'
+                      '<a class="btn" href="tulis/">Hasil susunan →</a></div>')
+            if "</main>" in satu:
+                satu = satu.replace("</main>", tautan + "\n</main>", 1)
+            else:
+                satu += "\n" + tautan
         satu += kaki()
         os.makedirs(os.path.join(SITUS, h["slug"]), exist_ok=True)
         open(os.path.join(SITUS, h["slug"], "index.html"), "w").write(satu)
         open(os.path.join(SITUS, h["slug"], ".dibuat-skrip-17"), "w").write("dibuat otomatis\n")
+
+        # kembalikan hasil susunan yang diselamatkan di awal
+        cadangan = selamat.get(h["slug"])
+        if cadangan and os.path.isdir(cadangan):
+            tujuan_tulis = os.path.join(SITUS, h["slug"], "tulis")
+            if os.path.isdir(tujuan_tulis):
+                shutil.rmtree(tujuan_tulis)
+            shutil.copytree(cadangan, tujuan_tulis)
+            jumlah = sum(len(f) for _, _, f in os.walk(tujuan_tulis))
+            print(f"    hasil susunan {h['slug']}: dipulihkan ({jumlah} berkas)")
 
     # ---------- beranda ----------
     kartu = []
