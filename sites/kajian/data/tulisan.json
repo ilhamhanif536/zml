@@ -1,6 +1,31 @@
 {
  "sub_bahasan": [
   {
+   "slug": "fenomenologi-sosial-schutz",
+   "judul": "Fenomenologi Sosial Schutz",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Fenomenologi Sosial Schutz",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "fenomenologi-sosial-schutz-v1.docx",
+     "berkas_pdf": "fenomenologi-sosial-schutz-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-c-fenomenologi-sosial-alfred-schutz",
+       "judul": "C. Fenomenologi Sosial Alfred Schutz",
+       "menit": 18,
+       "kata": 3589
+      }
+     ],
+     "total_menit": 18,
+     "jumlah_bab": 1
+    }
+   ]
+  },
+  {
    "slug": "fikih-konsumsi-al-ghazali",
    "judul": "Fikih Konsumsi Al Ghazali",
    "versi": [
