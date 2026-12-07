@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A. Teori Komitmen — Komitmen</title>
+<meta name="description" content="Bab 1 dari 1: A. Teori Komitmen">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--kertas:#fcfbf8;--kartu:#fff;--garis:#e6e3db;--tinta:#22262a;--tinta2:#4a5157;
+--redup:#6f7671;--hijau:#1a7f52;--hijau-muda:#eaf5ef;--hijau-garis:#bfe0cf;--sorot:#fdf6e3}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0;background:var(--kertas);color:var(--tinta);
+font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:17.5px;line-height:1.75}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px 90px}
+a{color:#14603e}
+.top{position:sticky;top:0;z-index:20;background:rgba(252,251,248,.96);backdrop-filter:blur(6px);
+border-bottom:1px solid var(--garis)}
+.top .in{max-width:720px;margin:0 auto;padding:11px 22px;display:flex;gap:14px;align-items:center;
+font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px}
+.top a{color:var(--redup);text-decoration:none}
+.top a:hover{color:var(--hijau)}
+.top .kanan{margin-left:auto;display:flex;gap:14px;align-items:center}
+.jejak{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--redup);margin:26px 0 6px}
+.jejak a{color:var(--redup);text-decoration:none;border-bottom:1px dotted var(--garis)}
+.jejak a:hover{color:var(--hijau)}
+h1{font-size:clamp(26px,4.4vw,34px);line-height:1.22;margin:6px 0 10px;letter-spacing:-.015em}
+.meta-bab{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--redup);margin-bottom:26px;
+display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pil{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;background:var(--hijau-muda);
+color:#14603e;border:1px solid var(--hijau-garis);font-family:system-ui,sans-serif}
+article p{margin:0 0 1.15em;text-align:justify;hyphens:auto}
+article h2{font-size:22px;line-height:1.3;margin:2em 0 .6em;letter-spacing:-.01em}
+article h3{font-size:18.5px;margin:1.7em 0 .5em}
+article blockquote{margin:1.4em 0;padding:2px 0 2px 18px;border-left:3px solid var(--hijau-garis);
+color:var(--tinta2);font-style:italic}
+article ul,article ol{margin:0 0 1.1em;padding-left:1.4em}
+article li{margin:.35em 0}
+article table{width:100%;border-collapse:collapse;font-size:15px;margin:1.3em 0;
+font-family:system-ui,sans-serif}
+article th,article td{border:1px solid var(--garis);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:#f6f8f6}
+article img{max-width:100%;height:auto;border-radius:8px;margin:1em 0}
+article figure{margin:1.4em 0}
+article figcaption{font-size:13px;color:var(--redup);font-family:system-ui,sans-serif;margin-top:6px}
+hr{border:none;border-top:1px solid var(--garis);margin:2.4em 0}
+code{font-family:ui-monospace,monospace;font-size:.9em;background:#f2f4f2;padding:1px 5px;border-radius:4px}
+
+/* catatan kaki */
+.footnotes{margin-top:3em;padding-top:1.2em;border-top:1px solid var(--garis);
+font-size:14.5px;line-height:1.6;color:var(--tinta2);font-family:system-ui,sans-serif}
+.footnotes hr{display:none}
+.footnotes ol{padding-left:1.3em}
+.footnotes li{margin:.5em 0}
+.footnotes li p{display:inline;text-align:left}
+.footnotes a{text-decoration:none}
+sup.footnote-ref{font-size:.72em;line-height:0}
+.footnote-ref a{font-family:system-ui,sans-serif;text-decoration:none;padding:0 2px;color:#14603e}
+.footnote-back{font-size:12px;text-decoration:none;color:var(--redup)!important}
+
+/* navigasi bawah */
+.nav-bab{margin:46px 0 0;padding-top:22px;border-top:1px solid var(--garis);
+display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;font-family:system-ui,sans-serif}
+.nav-bab a{flex:1;min-width:200px;padding:14px 16px;border:1px solid var(--garis);border-radius:12px;
+background:var(--kartu);text-decoration:none;color:var(--tinta);transition:.15s}
+.nav-bab a:hover{border-color:var(--hijau-garis);background:var(--hijau-muda)}
+.nav-bab .ket{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--redup);
+margin-bottom:3px}
+.nav-bab .judul{font-size:14px;font-weight:600;color:var(--hijau)}
+.nav-bab a.mati{opacity:.35;pointer-events:none}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;font-size:13.5px;font-weight:500;
+text-decoration:none;border:1px solid var(--hijau-garis);background:var(--kartu);color:var(--hijau);
+font-family:system-ui,sans-serif}
+.btn:hover{background:var(--hijau-muda)}
+.btn.isi{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.btn.isi:hover{background:#166a45}
+.baris-btn{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+.progres{height:3px;background:var(--garis);position:relative;overflow:hidden}
+.progres i{position:absolute;left:0;top:0;height:100%;width:0;background:var(--hijau);transition:width .1s}
+footer{margin:56px 0 0;padding-top:18px;border-top:1px solid var(--garis);font-size:12px;
+color:var(--redup);font-family:system-ui,sans-serif;line-height:1.7}
+footer a{color:var(--hijau);text-decoration:none}
+footer i{opacity:.85}
+
+/* daftar isi */
+.daftar{list-style:none;padding:0;margin:26px 0 0;font-family:system-ui,sans-serif}
+.daftar li{border-bottom:1px solid var(--garis)}
+.daftar li:last-child{border-bottom:none}
+.daftar a{display:flex;gap:14px;align-items:baseline;padding:14px 4px;text-decoration:none;color:var(--tinta)}
+.daftar a:hover{background:var(--hijau-muda)}
+.daftar .no{flex:none;width:34px;font-size:12.5px;color:var(--redup);font-variant-numeric:tabular-nums}
+.daftar .j{flex:1;font-size:15.5px;line-height:1.4}
+.daftar .ok{flex:none;font-size:12px;color:var(--hijau)}
+.daftar li.selesai .j{color:var(--redup)}
+.kotak{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:16px 18px;
+margin:24px 0;font-family:system-ui,sans-serif;font-size:13.5px;color:var(--tinta2)}
+.kotak h2{font-size:15px;margin:0 0 8px;color:var(--tinta)}
+@media(max-width:640px){
+ body{font-size:17px}
+ .wrap{padding:0 16px 70px}
+ article p{text-align:left}
+ .nav-bab a{min-width:100%}
+}
+@media print{
+ .top,.nav-bab,.baris-btn,.jejak,footer,.progres{display:none}
+ body{font-size:11pt;background:#fff}
+ .wrap{max-width:none;padding:0}
+ article p{text-align:justify}
+ a{color:#000;text-decoration:none}
+}
+</style></head><body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div class="top"><div class="in">
+  <a href="https://zml.ai.id">zml.ai.id</a>
+  <span aria-hidden="true">/</span><a href="https://kajian.zml.ai.id">kajian</a> / <a href="../../">Komitmen</a> / <a href="../">hasil susunan</a>
+  <span class="kanan"><a href="#" onclick="window.print();return false">Cetak</a></span>
+</div></div>
+<div class="wrap"><div class="jejak"><a href="https://kajian.zml.ai.id">kajian</a> /
+<a href="../../">komitmen</a> / <a href="../">hasil susunan</a> / bab 1</div>
+<h1>A. Teori Komitmen</h1>
+<div class="meta-bab">
+  <span class="pil">Bab 1 dari 1</span>
+  <span>V3</span>
+  <span>± 19 menit baca</span>
+  <a href="#" id="tandai" style="color:#14603e;text-decoration:none">✓ tandai selesai</a>
+</div>
+<article><h2 id="pengertian-dan-objek-komitmen">1. Pengertian dan Objek Komitmen</h2>
+<p>Komitmen menunjuk pada keterikatan atau orientasi yang memberi bobot kepada suatu hubungan, tujuan, nilai, atau rangkaian tindakan. Pengertiannya tidak tunggal. Dalam kajian organisasi, Meyer dan Allen menegaskan perlunya membedakan bentuk komitmen dari sasaran atau objek yang menjadi arah keterikatan tersebut. Kejelasan tentang keduanya diperlukan agar suatu tindakan tidak langsung diberi makna yang belum tentu dimaksudkan pelakunya.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>Dalam buku mereka, objek yang terutama dibahas ialah hubungan pekerja dengan organisasi. Seseorang juga dapat mempunyai keterikatan pada sasaran yang lebih khusus, seperti kelompok kerja, pekerjaan, atau pihak tertentu. Oleh karena itu, penelitian perlu menjelaskan kepada apa komitmen diarahkan, bukan sekadar menyatakan bahwa seseorang ‘berkomitmen’ tanpa menyebut objeknya.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Perbedaan lain terdapat pada titik perhatian analisis. Pendekatan sikap menelaah cara seseorang memandang hubungannya dengan organisasi, sedangkan pendekatan perilaku menaruh perhatian pada keterikatan pada suatu rangkaian tindakan. Meyer dan Allen memilih membahas komitmen sebagai keadaan psikologis, tetapi mengakui bahwa keadaan itu dapat terbentuk sebelum tindakan maupun melalui penafsiran kembali atas tindakan yang sudah berlangsung. Karena itu, hubungan antara orientasi dan tindakan tidak selalu mempunyai satu arah yang dapat diasumsikan sebelumnya.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p>Marcel S. Lieberman membahas komitmen terhadap rencana, prinsip, dan cita-cita. Ia menyoroti kestabilan sepanjang waktu yang tetap memungkinkan peninjauan kembali, daya mengarahkan tindakan, serta hubungan komitmen dengan pemahaman diri. Penjelasan ini membantu melihat bahwa keberlanjutan tidak berarti seseorang tidak pernah mengubah cara atau merevisi pertimbangannya.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p>Pandangan Lieberman disusun dalam perdebatan filsafat tentang realisme moral. Penggunaannya di sini terbatas pada penjelasan ciri komitmen; penelitian tidak perlu menganggap bahwa posisi filsafatnya telah terbukti secara empiris atau identik dengan ajaran Islam. Demikian pula, tidak setiap niat sesaat merupakan komitmen yang telah bertahan dalam berbagai keadaan.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p>Dalam penelitian ini, objek yang ditelaah adalah orientasi dan upaya terkait konsumsi <em>ḥalālan ṭayyiban</em> oleh anggota keluarga. Objek tersebut bukan organisasi sebagaimana dalam model awal Meyer dan Allen. Karena itu, penggunaannya memerlukan penyesuaian konseptual yang dinyatakan secara terbuka dan tidak boleh dianggap sebagai penerapan skala organisasi yang otomatis sah untuk keluarga.</p>
+<h2 id="teori-tiga-komponen-meyer-dan-allen">2. Teori Tiga Komponen Meyer dan Allen</h2>
+<p>Meyer dan Allen memahami komitmen organisasi sebagai keadaan psikologis yang mencirikan hubungan pekerja dengan organisasi dan berimplikasi pada keputusan untuk melanjutkan keanggotaannya. Mereka membedakan tiga komponen: afektif, <em>continuance</em> atau berdasarkan biaya meninggalkan, dan normatif. Ketiganya bukan tiga jenis orang yang harus dipisahkan secara mutlak, melainkan unsur hubungan yang dapat hadir dalam kadar berbeda pada orang yang sama.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>Komponen afektif berkaitan dengan keterikatan emosional, identifikasi, dan keterlibatan pekerja terhadap organisasi. Dalam penjelasan aslinya, pekerja dengan keterikatan afektif yang kuat cenderung tetap menjadi anggota karena ia ingin melakukannya. Keinginan tersebut perlu dipahami dalam hubungan konkret yang dibahas, bukan disederhanakan menjadi rasa senang sesaat.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p>Komponen <em>continuance</em> berkaitan dengan kesadaran akan biaya atau pengorbanan yang dirasakan apabila meninggalkan organisasi. Pekerja dapat bertahan karena ia menilai ada kebutuhan untuk tetap tinggal, misalnya berkaitan dengan alternatif yang terbatas atau sesuatu yang mungkin hilang. Dalam bahasa Indonesia istilah ini sering diterjemahkan sebagai komitmen berkelanjutan, tetapi yang ditekankan model asal bukan sekadar lamanya seseorang bertahan.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p>Komponen normatif menunjuk pada perasaan berkewajiban untuk meneruskan hubungan kerja: seseorang merasa seharusnya tetap berada dalam organisasi. Rasa wajib yang dialami pekerja merupakan keadaan yang diteliti secara psikologis. Istilah ‘normatif’ di sini tidak dengan sendirinya menunjuk pada norma hukum Islam atau membuktikan bahwa suatu kewajiban tertentu benar menurut fikih.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p>Ketiga komponen dapat beririsan. Seorang pekerja dapat menyukai pekerjaannya, menilai bahwa keluar akan membawa pengorbanan, sekaligus merasa berkewajiban untuk bertahan. Meyer dan Allen karena itu lebih memilih istilah komponen daripada mengelompokkan semua pekerja ke dalam satu tipe yang saling meniadakan.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
+<p>Dalam membahas pembentukan komitmen, Meyer dan Allen mengaitkan pengalaman kerja yang dipandang mendukung dan adil dengan komitmen afektif. Untuk <em>continuance</em>, mereka membahas investasi yang dapat hilang dan alternatif yang dipandang terbatas; bagi komponen normatif, mereka menelaah kemungkinan peran sosialisasi sebelum dan selama bekerja. Mereka juga mengakui bahwa bukti tentang pembentukan komponen normatif lebih terbatas daripada uraian teoritisnya. Faktor-faktor tersebut merupakan penjelasan dalam konteks kerja, bukan daftar penyebab yang sudah terbukti bagi keluarga.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
+<p>Pada komponen <em>continuance</em>, kesadaran pelaku merupakan bagian penting dari penjelasan. Dua pekerja dapat memiliki investasi yang mirip, tetapi hanya salah satu yang menyadari pengorbanan yang mungkin terjadi jika ia keluar. Karena itu, keberadaan biaya atau terbatasnya pilihan secara objektif tidak cukup, tanpa menelusuri bagaimana orang tersebut memahami akibat meninggalkan hubungan yang dimaksud.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
+<p>Meyer dan Allen mengajukan dugaan bahwa ketiga komponen dapat berhubungan dengan keberlanjutan keanggotaan, tetapi mempunyai hubungan yang berbeda dengan perilaku kerja lain. Tinjauan penelitian mereka juga memperlihatkan hasil yang tidak selalu sama dan mengingatkan keterbatasan desain untuk menyimpulkan sebab-akibat. Perbedaan dugaan dan hasil dalam organisasi ini tidak dapat langsung diubah menjadi prediksi tentang perilaku konsumsi keluarga.<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></p>
+<p>Pembedaan ini tidak menjadikan perilaku sebagai jendela yang sempurna ke dalam keadaan psikologis. Orang dapat sama-sama bertahan dalam organisasi dengan alasan berbeda. Sebaliknya, keadaan di luar kendali seseorang dapat membatasi tindakannya meskipun ia menyatakan keterikatan yang kuat. Hubungan antara komitmen dan perilaku perlu diteliti, bukan diasumsikan seragam.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
+<p>Buku Meyer dan Allen juga menyajikan skala yang disusun untuk menilai komitmen dalam konteks organisasi serta membahas pengujian dan persoalan pengukurannya. Item tentang bertahan di tempat kerja tidak dapat langsung diubah menjadi ukuran sah komitmen konsumsi keluarga. Apabila nantinya penelitian menggunakan instrumen kuantitatif, perumusan ulang dan pengujian yang sesuai konteks tetap diperlukan.<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p>Dalam ulasan pengukuran, kedua penulis mencatat bahwa sejumlah studi menemukan dua segi pada skala <em>continuance</em>, yaitu keterbatasan alternatif dan besarnya pengorbanan pribadi. Mereka juga mencatat korelasi yang cukup kuat antara skala afektif dan normatif. Hasil tersebut menunjukkan kegunaan sekaligus persoalan pembedaan konstruk dalam konteks asal; keberadaan tiga label tidak menjamin bahwa ketiganya selalu dapat dipisahkan secara mudah dalam penuturan seseorang.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a></p>
+<h2 id="batas-adaptasi-untuk-konsumsi-keluarga">3. Batas Adaptasi untuk Konsumsi Keluarga</h2>
+<p>Tiga komponen tersebut dapat digunakan sebagai kepekaan awal untuk menanyakan ragam hubungan anggota keluarga dengan pertimbangan konsumsi yang dianggap penting. Langkah ini merupakan pengembangan peneliti: sasaran komitmennya bergeser dari keanggotaan organisasi kepada orientasi dan praktik konsumsi. Pergeseran objek tersebut harus disebutkan, termasuk kemungkinan bahwa satu komponen tidak cocok atau tidak ditemukan dalam data.<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a></p>
+<p>Dari sisi afektif, peneliti dapat menanyakan apakah dan bagaimana seseorang merasakan keterikatan pada nilai atau praktik konsumsi yang dipahaminya. Perasaan tenang, kepedulian, atau kedekatan terhadap suatu nilai dapat menjadi bahan penelusuran apabila memang diungkapkan partisipan. Akan tetapi, tidak adanya ungkapan emosional tertentu tidak otomatis berarti tidak ada komitmen.<a href="#fn18" class="footnote-ref" id="fnref18" role="doc-noteref"><sup>18</sup></a></p>
+<p>Dari sisi <em>continuance</em>, pertanyaan yang lebih dekat dengan pengertian asal adalah apakah pelaku memperkirakan adanya pengorbanan, hilangnya sesuatu, atau terbatasnya alternatif apabila ia meninggalkan suatu praktik yang selama ini dipertahankan. Hal itu tidak boleh diasumsikan lebih dahulu; orang mungkin justru tidak memahami pilihannya melalui pertimbangan semacam itu.<a href="#fn19" class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a></p>
+<p>Perlu dibedakan pula antara biaya meninggalkan suatu hubungan atau praktik dan biaya untuk menjalankan pilihan yang dianggap halal dan baik. Harga yang lebih tinggi, jarak, dan keterbatasan ketersediaan dapat menjadi hambatan untuk melakukan suatu pilihan; hal-hal tersebut tidak otomatis merupakan komitmen <em>continuance</em> dalam pengertian Meyer dan Allen. Maknanya harus ditanyakan kepada pelaku dan dilihat dalam situasi yang bersangkutan.</p>
+<p>Dari sisi normatif, peneliti dapat menelusuri rasa wajib yang diceritakan anggota keluarga, termasuk dari mana perasaan itu menurut mereka berasal. Jawaban mungkin berkaitan dengan keyakinan agama, tanggung jawab, kebiasaan, atau harapan orang lain. Rasa wajib yang dituturkan tetap harus dibedakan dari pertanyaan normatif tentang apa yang diwajibkan syariat.<a href="#fn20" class="footnote-ref" id="fnref20" role="doc-noteref"><sup>20</sup></a></p>
+<p>Sebagai ilustrasi hipotetis, seseorang mungkin menyatakan bahwa ia ingin mempertahankan cara memilih makanan karena merasa dekat dengan nilai yang diyakininya, sekaligus merasa mempunyai kewajiban kepada keluarganya. Kedua pernyataan itu dapat dibaca sebagai kemungkinan keterkaitan afektif dan rasa wajib, bukan dipaksa memilih hanya satu. Peneliti masih harus menanyakan apa arti kedua alasan tersebut bagi pelaku dan apakah ia menghubungkannya dengan tindakan yang diceritakan.<a href="#fn21" class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a></p>
+<p>Dalam contoh yang sama, dugaan <em>continuance</em> baru layak ditelusuri bila pelaku sendiri melihat adanya kehilangan atau pengorbanan apabila ia meninggalkan cara yang selama ini dipertahankan. Misalnya, ia dapat menceritakan bahwa meninggalkan cara itu berarti kehilangan penyedia yang selama ini ia percayai dan mengulangi upaya mencari penyedia lain. Cerita tersebut tidak dapat diasumsikan ada; kehilangan yang dibayangkan pun harus dibedakan dari harga yang ia bayar untuk menjalankan praktik tersebut. Contoh ini bukan data lapangan.<a href="#fn22" class="footnote-ref" id="fnref22" role="doc-noteref"><sup>22</sup></a></p>
+<p>Pertanyaan-pertanyaan tersebut bukan daftar kategori yang harus diisi oleh setiap partisipan. Peneliti harus menyediakan ruang bagi alasan lain, perubahan keadaan, atau jawaban yang tidak dapat dimasukkan secara memadai ke dalam tiga komponen. Dalam pendekatan kualitatif, ketiganya berfungsi sebagai lensa awal, bukan diagnosis otomatis atau alat ukur yang telah tervalidasi untuk populasi penelitian.</p>
+<h2 id="komitmen-keagamaan-dalam-kehidupan-sehari-hari">4. Komitmen Keagamaan dalam Kehidupan Sehari-hari</h2>
+<p>Komitmen keagamaan tidak selalu dapat dipahami hanya dari satu tindakan atau tanda keanggotaan. Stark dan Glock membedakan aspek keyakinan, praktik, pengalaman, dan pengetahuan dalam penelitian mereka tentang religiositas. Mereka juga membahas konsekuensi keagamaan sebagai persoalan yang perlu dibedakan dari empat aspek tersebut. Kerangka ini berasal dari studi atas kelompok Kristen di Amerika Serikat sehingga tidak langsung menjadi ukuran baku bagi keluarga Muslim Bangkalan.<a href="#fn23" class="footnote-ref" id="fnref23" role="doc-noteref"><sup>23</sup></a></p>
+<p>Perbedaan aspek itu membuka kemungkinan bahwa seseorang mengetahui suatu ajaran, menafsirkannya dengan cara tertentu, dan menghadapi keadaan yang memengaruhi praktiknya. Hubungan antara pengetahuan, keyakinan, pengalaman, dan tindakan harus diperiksa; salah satu aspek tidak boleh dianggap otomatis mewakili seluruh kehidupan beragama seseorang.</p>
+<p>Pembedaan dimensi berguna sebagai pengingat bahwa pernyataan keyakinan dan suatu praktik mempunyai makna yang perlu ditanyakan masing-masing. Akan tetapi, kajian tentang dimensi agama tidak sama dengan model tiga komponen komitmen organisasi. Peneliti tidak seharusnya menganggap keyakinan identik dengan afektif, praktik identik dengan <em>continuance</em>, atau pengetahuan identik dengan normatif; masing-masing berasal dari pertanyaan dan objek kajian yang berbeda.<a href="#fn24" class="footnote-ref" id="fnref24" role="doc-noteref"><sup>24</sup></a></p>
+<p>Meredith B. McGuire mengajak peneliti memperhatikan agama sebagaimana dialami, dipraktikkan, dan diungkapkan dalam kehidupan sehari-hari. Ia juga menekankan bahwa pengalaman individual terbentuk dalam dunia sosial bersama orang lain. Sudut pandang ini membantu penelitian mendengar praktik dan penuturan anggota keluarga tanpa terlebih dahulu menyamakan pengalaman mereka dengan satu gambaran resmi yang seragam.<a href="#fn25" class="footnote-ref" id="fnref25" role="doc-noteref"><sup>25</sup></a></p>
+<p>Daan Beekers meneliti orang dewasa muda Muslim dan Kristen yang berupaya menjalankan agama dalam masyarakat Belanda. Penelitiannya memperlihatkan bahwa upaya tersebut dapat berlangsung bersama kesibukan, kebiasaan, keraguan, dan tantangan lain. Temuan itu memberi alasan untuk menelusuri proses komitmen dalam konteks nyata, bukan menganggap keteguhan sebagai keadaan yang bebas dari kesulitan.<a href="#fn26" class="footnote-ref" id="fnref26" role="doc-noteref"><sup>26</sup></a></p>
+<p>Meskipun demikian, konteks Beekers bersifat khusus: peserta yang diteliti adalah orang muda dalam lingkungan sosial Belanda. Hasilnya tidak boleh dipindahkan sebagai gambaran faktual keluarga Muslim Bangkalan. Gagasan tentang kehidupan sehari-hari menjadi bantuan untuk mengajukan pertanyaan, sedangkan jawaban mengenai lokasi penelitian ini tetap memerlukan data tersendiri.<a href="#fn27" class="footnote-ref" id="fnref27" role="doc-noteref"><sup>27</sup></a></p>
+<p>Pembacaan sosiologis atas pengalaman beragama bersifat deskriptif dan interpretatif. Ia tidak menggantikan sumber ajaran atau keputusan fikih ketika peneliti membahas apa yang diperintahkan, dianjurkan, atau dilarang dalam Islam. Pembedaan antara pengalaman yang dituturkan dan dasar normatif ini penting untuk mencegah peneliti menghakimi partisipan maupun mengubah keterangan mereka menjadi dalil hukum.</p>
+<h2 id="komitmen-dalam-perspektif-islam">5. Komitmen dalam Perspektif Islam</h2>
+<p>Dalam perspektif normatif Islam, perhatian kepada konsumsi berhubungan dengan petunjuk mengenai apa yang halal dan baik. QS al-Baqarah [2]: 168 menyeru manusia untuk memakan sebagian yang halal lagi baik di bumi, sedangkan QS al-Māʾidah [5]: 88 menghubungkan rezeki yang halal lagi baik dengan ketakwaan. Kedua ayat tersebut secara langsung berbicara tentang makanan; penerapannya pada jenis produk lain memerlukan penjelasan dan dasar yang sesuai.<a href="#fn28" class="footnote-ref" id="fnref28" role="doc-noteref"><sup>28</sup></a></p>
+<p>Perhatian kepada rezeki tidak berhenti pada sifat benda. QS al-Baqarah [2]: 188 melarang memakan harta di antara sesama dengan jalan yang batil. Dalam dialog dengan ayat konsumsi di atas, larangan ini mengarahkan peneliti untuk membedakan pertanyaan tentang makanan atau barang yang digunakan dari pertanyaan tentang cara harta dan barang itu diperoleh. Hubungan kedua kelompok ayat dengan pilihan konsumsi keluarga merupakan pembacaan peneliti yang perlu dijelaskan dengan ketentuan fikih terkait.<a href="#fn29" class="footnote-ref" id="fnref29" role="doc-noteref"><sup>29</sup></a></p>
+<p>QS al-Taḥrīm [66]: 6 menyeru orang beriman untuk menjaga diri dan keluarganya dari api neraka. Ayat ini dapat dibaca sebagai horizon umum tanggung jawab keagamaan dalam keluarga, tetapi tidak secara khusus merinci tata cara memilih produk atau pembagian peran konsumsi. Rincian kewajiban keluarga dan nafkah dibahas dalam Bagian F; pengalaman pembagian peran pada keluarga tertentu tetap perlu diteliti.<a href="#fn30" class="footnote-ref" id="fnref30" role="doc-noteref"><sup>30</sup></a></p>
+<p>Ajaran tentang keteguhan juga memberikan horizon untuk memahami kesinambungan orientasi keagamaan. QS Fuṣṣilat [41]: 30 menyebut orang yang menyatakan Allah sebagai Tuhan mereka lalu tetap dalam pendirian. Ayat tersebut berbicara tentang iman dan keteguhan secara umum, bukan merumuskan teori tiga komponen Meyer dan Allen atau secara khusus mendefinisikan komitmen konsumsi.<a href="#fn31" class="footnote-ref" id="fnref31" role="doc-noteref"><sup>31</sup></a></p>
+<p>Dalam hadis tentang niat, al-Bukhārī meriwayatkan bahwa amal berkaitan dengan niat dan bahwa seseorang memperoleh sesuai dengan apa yang diniatkannya. Bagi kerangka normatif penelitian, riwayat ini menegaskan pentingnya arah batin dalam penilaian amal. Namun, peneliti tidak memiliki akses langsung kepada niat batin; ia perlu membedakan penuturan partisipan dari putusan tentang kualitas niatnya.<a href="#fn32" class="footnote-ref" id="fnref32" role="doc-noteref"><sup>32</sup></a></p>
+<p>Riwayat lain dalam <em>Ṣaḥīḥ al-Bukhārī</em> menekankan amalan yang dilakukan secara terus-menerus meskipun sedikit dan mengingatkan agar orang mengambil amalan sesuai kemampuannya. Riwayat ini membantu memahami nilai kesinambungan dalam amal, tetapi tidak mengubah ketentuan halal-haram atau menjadikan setiap keterbatasan sebagai alasan hukum yang otomatis membolehkan semua pilihan.<a href="#fn33" class="footnote-ref" id="fnref33" role="doc-noteref"><sup>33</sup></a></p>
+<p>Al-Ghazālī dalam <em>Iḥyāʾ ʿUlūm al-Dīn</em> membahas perhatian pada kehalalan makanan, termasuk cara memperolehnya, dan menguraikan derajat halal serta haram. Pembacaan ini memperluas perhatian dari benda yang dimakan ke cara perolehan dan kehati-hatian. Namun, makna <em>ṭayyib</em> dalam pembahasan klasiknya tidak boleh begitu saja disamakan dengan satu indikator modern, misalnya keamanan gizi atau ada tidaknya label.<a href="#fn34" class="footnote-ref" id="fnref34" role="doc-noteref"><sup>34</sup></a></p>
+<p>Al-Ghazālī juga menguraikan tingkatan <em>waraʿ</em> atau kehati-hatian. Hal ini membuka pertanyaan tentang cara seseorang menghadapi ketidakjelasan dan informasi baru. Tingkat kehati-hatian tidak seluruhnya sama: pilihan yang lebih ketat tidak otomatis wajib bagi semua orang. Kedudukan hukum setiap persoalan tetap memerlukan pemeriksaan tersendiri.<a href="#fn35" class="footnote-ref" id="fnref35" role="doc-noteref"><sup>35</sup></a></p>
+<p>Niat, keteguhan, dan perhatian terhadap halal serta kebaikan dapat menjadi unsur dialog antara Bagian A dan fikih konsumsi pada Bagian D. Hubungan tersebut adalah sintesis peneliti berdasarkan sumber yang berbeda. Keteguhan dalam ajaran Islam tidak identik dengan komponen <em>continuance</em>, dan rasa wajib dalam model organisasi tidak identik dengan keseluruhan kewajiban syariat.<a href="#fn36" class="footnote-ref" id="fnref36" role="doc-noteref"><sup>36</sup></a></p>
+<p>Pembedaan ini juga menghindari penyamaan antara penilaian atas suatu tindakan dan penilaian menyeluruh atas seseorang. Status suatu makanan, cara memperolehnya, kondisi yang dihadapi, serta pemahaman dan niat yang diceritakan pelaku merupakan persoalan yang saling terkait, tetapi masing-masing memerlukan dasar pemeriksaan yang tepat.</p>
+<h2 id="rumusan-kerja-untuk-penelitian-keluarga-muslim">6. Rumusan Kerja untuk Penelitian Keluarga Muslim</h2>
+<p>Berdasarkan dialog antara teori komitmen, kajian kehidupan beragama, dan sumber normatif, komitmen konsumsi <em>ḥalālan ṭayyiban</em> dirumuskan sebagai orientasi dan upaya yang relatif berkelanjutan untuk menjadikan pemahaman tentang halal dan <em>ṭayyib</em> sebagai pertimbangan dalam memilih, memperoleh, dan menggunakan produk. Rumusan ini adalah sintesis awal peneliti, bukan definisi langsung Meyer dan Allen, Lieberman, atau al-Ghazālī, dan bukan instrumen yang telah teruji.<a href="#fn37" class="footnote-ref" id="fnref37" role="doc-noteref"><sup>37</sup></a></p>
+<p>Rumusan ini sengaja mencakup orientasi dan upaya, sedangkan definisi Meyer dan Allen mengenai komitmen organisasi secara khusus menyebut keadaan psikologis. Upaya dalam penelitian keluarga bukan ukuran langsung yang selalu setara dengan keadaan batin: ia perlu dibaca bersama penjelasan pelaku, kesempatan bertindak, dan perubahan konteks. Perluasan ke praktik itu adalah keputusan konseptual penelitian, bukan isi definisi asli model organisasi.<a href="#fn38" class="footnote-ref" id="fnref38" role="doc-noteref"><sup>38</sup></a></p>
+<p>Kata ‘orientasi’ menunjukkan arah perhatian dan nilai yang dipandang penting oleh pelaku; ‘upaya’ membuka perhatian pada tindakan dan cara menghadapi keadaan; sedangkan ‘relatif berkelanjutan’ menuntut penelusuran melampaui satu pernyataan atau satu kejadian. Rumusan itu tidak menuntut perilaku yang selalu sama, tidak pernah berubah, atau selalu berhasil mencapai hasil yang diinginkan.<a href="#fn39" class="footnote-ref" id="fnref39" role="doc-noteref"><sup>39</sup></a></p>
+<p>Pemahaman pelaku tentang halal dan <em>ṭayyib</em> perlu didengar sebagaimana ia jelaskan, termasuk sumber informasi dan batas pengetahuannya. Pemahaman tersebut tidak otomatis identik dengan ketentuan fikih, status sertifikasi, atau keamanan suatu produk. Peneliti perlu memisahkan deskripsi keyakinan partisipan dari pemeriksaan normatif dan faktual yang relevan.<a href="#fn40" class="footnote-ref" id="fnref40" role="doc-noteref"><sup>40</sup></a></p>
+<p>Keluarga menjadi konteks hubungan, bukan satu pikiran kolektif yang seragam. Anggota dapat mempunyai pengalaman, pengetahuan, kewenangan, dan tanggung jawab yang berbeda. Siapa yang memperoleh penghasilan, memilih, menyiapkan, atau menggunakan barang merupakan pertanyaan empiris; peran tidak boleh langsung dilekatkan pada jenis kelamin atau usia.<a href="#fn41" class="footnote-ref" id="fnref41" role="doc-noteref"><sup>41</sup></a></p>
+<p>Sebagai ilustrasi hipotetis, seorang anggota keluarga dapat menjelaskan bahwa ia mempertimbangkan bahan makanan, sementara anggota lain lebih sering menentukan tempat pembelian. Peneliti masih perlu menanyakan alasan, informasi, dan keterbatasan masing-masing. Contoh ini hanya menunjukkan kemungkinan cara menelusuri data, bukan menggambarkan keluarga yang telah diteliti di Bangkalan.</p>
+<p>Jika rancangan penelitian memungkinkan, peneliti dapat membandingkan penuturan pada lebih dari satu kesempatan, memperhatikan tindakan yang disetujui untuk diamati, dan menelaah bahan yang relevan. Perubahan pilihan, kesempatan, akses informasi, harga, kebutuhan kesehatan, dan ketersediaan alternatif membantu memberikan konteks bagi penilaian atas keberlanjutan upaya.<a href="#fn42" class="footnote-ref" id="fnref42" role="doc-noteref"><sup>42</sup></a></p>
+<p>Dalam pembacaan data, langkah pertama ialah merekonstruksi situasi dan alasan dengan kata-kata partisipan, termasuk perubahan yang ia ceritakan. Setelah itu, peneliti dapat mempertimbangkan apakah suatu penjelasan lebih berkaitan dengan keterikatan, rasa wajib, atau pengorbanan yang dibayangkan ketika meninggalkan praktik. Kategori lain tetap dapat dipertahankan apabila penjelasan pelaku tidak cocok dengan ketiganya. Kesaksian yang saling berbeda antarsumber diperlakukan sebagai persoalan analisis, bukan langsung disingkirkan demi memperoleh cerita yang seragam.<a href="#fn43" class="footnote-ref" id="fnref43" role="doc-noteref"><sup>43</sup></a></p>
+<p>Satu pembelian, satu label, atau satu pernyataan tidak memadai untuk menetapkan tingkat komitmen. Kesulitan ekonomi atau keterbatasan pilihan juga tidak otomatis menunjukkan komitmen yang lemah; sebaliknya, pengakuan adanya komitmen tidak dengan sendirinya membuktikan bahwa semua pilihan telah memenuhi ketentuan. Kesimpulan harus mengikuti bukti yang diperoleh dan lingkup metode yang digunakan.</p>
+<h2 id="sintesis-dan-hubungan-dengan-bagian-lain">7. Sintesis dan Hubungan dengan Bagian Lain</h2>
+<p>Bagian A menyediakan dasar komitmen dan batas adaptasi model organisasi. Bagian B mengkaji konsumsi; Bagian C menggunakan fenomenologi sosial Schutz untuk menafsirkan pengalaman, pengetahuan, dan motif pelaku. Motif sebab dan tujuan Schutz tidak otomatis sama dengan komponen afektif, <em>continuance</em>, atau normatif Meyer dan Allen.<a href="#fn44" class="footnote-ref" id="fnref44" role="doc-noteref"><sup>44</sup></a></p>
+<p>Bagian D dan E memberi kerangka normatif fikih konsumsi al-Ghazālī dan maqāṣid syariah; Bagian F membahas hukum keluarga Islam. Ketiganya membantu membaca ketentuan dan tujuan yang relevan, sementara teori sosial membantu memahami pengalaman tanpa mengubah deskripsi sosiologis menjadi putusan hukum.</p>
+<p>Peneliti membedakan keterangan partisipan, penafsiran komitmen, dan penilaian normatif yang memerlukan dasar tersendiri. Kategori teori tidak harus memuat semua pengalaman; contoh hipotetis bukan hasil penelitian.<a href="#fn45" class="footnote-ref" id="fnref45" role="doc-noteref"><sup>45</sup></a></p>
+<p>Rumusan ini merupakan titik berangkat yang dapat diperjelas setelah penelitian lapangan. Kesimpulan tentang komitmen konsumsi <em>ḥalālan ṭayyiban</em> keluarga Muslim di Bangkalan tetap memerlukan analisis kontekstual dan pemeriksaan sumber normatif yang relevan.</p>
+<h2 id="daftar-pustaka-bagian-a">Daftar Pustaka Bagian A</h2>
+<p>Al-Bukhārī, Muḥammad ibn Ismāʿīl. <em>Ṣaḥīḥ al-Bukhārī</em>. Kitāb Badʾ al-Waḥy, no. 1, dan Kitāb al-Riqāq, no. 6465. Versi digital: <a href="https://sunnah.com/bukhari:1" class="uri">https://sunnah.com/bukhari:1</a> dan <a href="https://sunnah.com/bukhari:6465" class="uri">https://sunnah.com/bukhari:6465</a>.</p>
+<p>Al-Ghazālī, Abū Ḥāmid. <em>Iḥyāʾ ʿUlūm al-Dīn</em>. Jilid 2. Pengantar Badawī Ṭabānah. Semarang: Maktabah wa Maṭbaʿah Karya Toha Putra, t.t.</p>
+<p>Beekers, Daan. <em>Young Muslims and Christians in a Secular Europe: Pursuing Religious Commitment in the Netherlands</em>. London: Bloomsbury Academic, 2022. Terbit pertama 2021.</p>
+<p>Kementerian Agama Republik Indonesia. <em>Al-Qur’an dan Terjemahannya</em>. Edisi penyempurnaan 2019. Jakarta: Lajnah Pentashihan Mushaf Al-Qur’an, 2019.</p>
+<p>Lieberman, Marcel S. <em>Commitment, Value, and Moral Realism</em>. Cambridge: Cambridge University Press, 1998.</p>
+<p>McGuire, Meredith B. <em>Lived Religion: Faith and Practice in Everyday Life</em>. New York: Oxford University Press, 2008.</p>
+<p>Meyer, John P., dan Natalie J. Allen. <em>Commitment in the Workplace: Theory, Research, and Application</em>. Thousand Oaks, CA: SAGE Publications, 1997.</p>
+<p>Schutz, Alfred. <em>The Phenomenology of the Social World</em>. Diterjemahkan oleh George Walsh dan Frederick Lehnert. Evanston: Northwestern University Press, 1967. Terbit pertama terjemahan 1967; cetakan PDF unggahan tidak dipastikan.</p>
+<p>Stark, Rodney, dan Charles Y. Glock. <em>American Piety: The Nature of Religious Commitment</em>. Berkeley: University of California Press, 1968.</p>
+<aside id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>John P. Meyer dan Natalie J. Allen, <em>Commitment in the Workplace: Theory, Research, and Application</em> (Thousand Oaks, CA: SAGE Publications, 1997), 8–11.<a href="#fnref1" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn2"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 16, 20.<a href="#fnref2" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn3"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 9–10.<a href="#fnref3" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn4"><p>Marcel S. Lieberman, <em>Commitment, Value, and Moral Realism</em> (Cambridge: Cambridge University Press, 1998), 4–5, 62.<a href="#fnref4" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn5"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 1–5, 57; pembatasan penggunaannya merupakan pilihan peneliti.<a href="#fnref5" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn6"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13.<a href="#fnref6" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn7"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13.<a href="#fnref7" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn8"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 122.<a href="#fnref8" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn9"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11; pembedaan dari norma fikih merupakan penerapan peneliti.<a href="#fnref9" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn10"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 13, 20–21.<a href="#fnref10" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn11"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 42, 45–46, 56–58, 61–65.<a href="#fnref11" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn12"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 56–58.<a href="#fnref12" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn13"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 24–25, 29–30, 39.<a href="#fnref13" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn14"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 9–10, 39–40; penerapan pada kondisi konsumsi merupakan pengembangan peneliti.<a href="#fnref14" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn15"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 116–123.<a href="#fnref15" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn16"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 120–123.<a href="#fnref16" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn17"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 16, 20–21; perubahan objek dan batas adaptasi dirumuskan oleh peneliti.<a href="#fnref17" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn18"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13; pertanyaan tentang konsumsi merupakan ilustrasi penerapan peneliti.<a href="#fnref18" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn19"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 122; pertanyaan tentang praktik keluarga merupakan penerapan peneliti.<a href="#fnref19" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn20"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13; pembedaan dari kewajiban syariat merupakan sintesis peneliti.<a href="#fnref20" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn21"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13; contoh konsumsi bersifat hipotetis dan merupakan penerapan peneliti.<a href="#fnref21" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn22"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 56–58, 122; contoh konsumsi bersifat hipotetis dan bukan kasus empiris.<a href="#fnref22" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn23"><p>Rodney Stark dan Charles Y. Glock, <em>American Piety: The Nature of Religious Commitment</em> (Berkeley: University of California Press, 1968), 14–16, 174. Salinan unggahan beresolusi rendah; ringkasan pembuka bab 9 dibandingkan dengan <a href="https://www.jstor.org/stable/jj.5973012" class="uri">https://www.jstor.org/stable/jj.5973012</a>.<a href="#fnref23" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn24"><p>Stark dan Glock, <em>American Piety</em>, 14–16, 174; Meyer dan Allen, <em>Commitment in the Workplace</em>, 11–13; pembedaan kedua model merupakan analisis peneliti.<a href="#fnref24" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn25"><p>Meredith B. McGuire, <em>Lived Religion: Faith and Practice in Everyday Life</em> (New York: Oxford University Press, 2008), 12–13; dibandingkan dengan pratinjau penerbit.<a href="#fnref25" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn26"><p>Daan Beekers, <em>Young Muslims and Christians in a Secular Europe: Pursuing Religious Commitment in the Netherlands</em> (London: Bloomsbury Academic, 2022), 4–6, 19–20. Terbit pertama 2021.<a href="#fnref26" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn27"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 5–6, 24–26.<a href="#fnref27" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn28"><p>Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, edisi penyempurnaan 2019 (Jakarta: Lajnah Pentashihan Mushaf Al-Qur’an, 2019), QS al-Baqarah [2]: 168, 34; QS al-Māʾidah [5]: 88, 164.<a href="#fnref28" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn29"><p>Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, QS al-Baqarah [2]: 188, 38; hubungannya dengan kajian konsumsi keluarga merupakan pembacaan peneliti.<a href="#fnref29" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn30"><p>Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, QS al-Taḥrīm [66]: 6, 827; hubungannya dengan penelitian konsumsi adalah sintesis peneliti.<a href="#fnref30" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn31"><p>Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, QS Fuṣṣilat [41]: 30, 698; hubungan dengan kajian komitmen konsumsi merupakan sintesis peneliti.<a href="#fnref31" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn32"><p>Muḥammad ibn Ismāʿīl al-Bukhārī, <em>Ṣaḥīḥ al-Bukhārī</em>, Kitāb Badʾ al-Waḥy, no. 1, <a href="https://sunnah.com/bukhari:1" class="uri">https://sunnah.com/bukhari:1</a>.<a href="#fnref32" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn33"><p>Al-Bukhārī, <em>Ṣaḥīḥ al-Bukhārī</em>, Kitāb al-Riqāq, no. 6465, <a href="https://sunnah.com/bukhari:6465" class="uri">https://sunnah.com/bukhari:6465</a>.<a href="#fnref33" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn34"><p>Abū Ḥāmid al-Ghazālī, <em>Iḥyāʾ ʿUlūm al-Dīn</em>, jil. 2 (Semarang: Karya Toha Putra, t.t.), 3, 95.<a href="#fnref34" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn35"><p>Al-Ghazālī, <em>Iḥyāʾ ʿUlūm al-Dīn</em>, jil. 2, 95; pertanyaan tentang pilihan produk merupakan penerapan peneliti.<a href="#fnref35" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn36"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11; Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, QS Fuṣṣilat [41]: 30; pembedaan istilah merupakan sintesis peneliti.<a href="#fnref36" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn37"><p>Bandingkan Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 16, 20; Lieberman, <em>Commitment, Value, and Moral Realism</em>, 4–5; Kementerian Agama Republik Indonesia, <em>Al-Qur’an dan Terjemahannya</em>, QS al-Baqarah [2]: 168 dan al-Māʾidah [5]: 88. Rumusan kerja disusun peneliti dan diselaraskan dengan Bagian B–F.<a href="#fnref37" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn38"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 9–11; Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 62; perluasan rumusan adalah sintesis peneliti.<a href="#fnref38" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn39"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 62; Meyer dan Allen, <em>Commitment in the Workplace</em>, 9–11. Penjelasan unsur rumusan merupakan pengembangan peneliti.<a href="#fnref39" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn40"><p>McGuire, <em>Lived Religion</em>, 12–13; al-Ghazālī, <em>Iḥyāʾ ʿUlūm al-Dīn</em>, jil. 2, 3, 95; pembedaan deskriptif dan normatif merupakan sintesis peneliti.<a href="#fnref40" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn41"><p>McGuire, <em>Lived Religion</em>, 12–13; penerapan pada pembagian peran keluarga merupakan pengembangan peneliti.<a href="#fnref41" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn42"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 19–20, 24–26; cara pengumpulan dan pembacaan data disesuaikan dengan rancangan penelitian.<a href="#fnref42" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn43"><p>Alfred Schutz, <em>The Phenomenology of the Social World</em>, terj. George Walsh dan Frederick Lehnert (Evanston: Northwestern University Press, 1967), 87–93, 205–206; Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13. Cetakan Schutz: lihat keterangan daftar pustaka.<a href="#fnref43" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn44"><p>Schutz, <em>Phenomenology of the Social World</em>, 87–93; Meyer dan Allen, <em>Commitment in the Workplace</em>, 11–13; pembedaan kedua model adalah analisis peneliti.<a href="#fnref44" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn45"><p>Schutz, <em>Phenomenology of the Social World</em>, 205–206; pembedaan analisis dan penilaian merupakan sintesis peneliti.<a href="#fnref45" class="footnote-back" role="doc-backlink"></a></p></li>
+</ol>
+</aside>
+</article>
+<div class="nav-bab"><a class="mati" href="#"><span class="ket">← Sebelumnya</span><span class="judul">—</span></a><a class="mati" href="#"><span class="ket">Selanjutnya →</span><span class="judul">Selesai</span></a></div><script>
+const K="kajian-baca:komitmen/v3";
+const baca=(()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return {}}})();
+const simpan=()=>localStorage.setItem(K,JSON.stringify(baca));
+const SLUG="komitmen/v3";
+const BAB=1;
+function tandaiSelesai(){
+  if(!BAB) return;
+  baca[SLUG]=baca[SLUG]||{}; baca[SLUG][BAB]=true; simpan(); paint();
+}
+function paint(){
+  const bisa=baca[SLUG]||{};
+  document.querySelectorAll('.daftar a[data-bab]').forEach(a=>{
+    const b=a.dataset.bab;
+    a.closest('li').classList.toggle('selesai', !!bisa[b]);
+    const ok=a.querySelector('.ok'); if(ok) ok.textContent = bisa[b]?'✓ selesai':'';
+  });
+  const tombol=document.getElementById('lanjut');
+  if(tombol){
+    const semua=[...document.querySelectorAll('.daftar a[data-bab]')];
+    const belum=semua.find(a=>!bisa[a.dataset.bab]);
+    if(belum){ tombol.href=belum.getAttribute('href');
+      tombol.textContent = semua.some(a=>bisa[a.dataset.bab]) ? 'Lanjutkan bacaan →' : 'Mulai baca →'; }
+    else if(semua.length){ tombol.href=semua[0].getAttribute('href'); tombol.textContent='Baca ulang dari awal →'; }
+  }
+  const hitung=Object.keys(bisa).length, total=document.querySelectorAll('.daftar a[data-bab]').length;
+  const teks=document.getElementById('progres-teks');
+  if(teks && total) teks.textContent = hitung+' dari '+total+' bab selesai';
+}
+const bar=document.getElementById('bar');
+if(bar){
+  addEventListener('scroll',()=>{
+    const h=document.documentElement;
+    const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100;
+    bar.style.width=Math.min(100,Math.max(0,p))+'%';
+    if(BAB && p>85) tandaiSelesai();
+  },{passive:true});
+}
+const btnSelesai=document.getElementById('tandai');
+if(btnSelesai) btnSelesai.addEventListener('click',e=>{e.preventDefault();tandaiSelesai();btnSelesai.textContent='✓ ditandai selesai';});
+paint();
+// bab pendek: seluruh isi sudah terlihat tanpa menggulir -> tandai setelah sebentar
+if(BAB){const d=document.documentElement;
+  if(d.scrollHeight<=d.clientHeight+40) setTimeout(tandaiSelesai,5000);}
+</script><footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
+<a href="https://kajian.zml.ai.id">kajian</a><br>
+Dibuat dan dirawat oleh <a href="https://byzamil.web.id" target="_blank" rel="noopener">Ainul Muzammil</a>
+— <i>ruang penyimpanan digital</i></footer>
+</div></body></html>

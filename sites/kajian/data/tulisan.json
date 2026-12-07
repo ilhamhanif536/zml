@@ -76,6 +76,69 @@
    ]
   },
   {
+   "slug": "komitmen",
+   "judul": "Komitmen",
+   "versi": [
+    {
+     "id": "v1",
+     "judul": "Komitmen",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "komitmen-v1.docx",
+     "berkas_pdf": "komitmen-v1.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-a-teori-komitmen",
+       "judul": "A. Teori Komitmen",
+       "menit": 29,
+       "kata": 5714
+      }
+     ],
+     "total_menit": 29,
+     "jumlah_bab": 1
+    },
+    {
+     "id": "v2",
+     "judul": "Komitmen",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "komitmen-v2.docx",
+     "berkas_pdf": "komitmen-v2.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-a-teori-komitmen",
+       "judul": "A. Teori Komitmen",
+       "menit": 37,
+       "kata": 7417
+      }
+     ],
+     "total_menit": 37,
+     "jumlah_bab": 1
+    },
+    {
+     "id": "v3",
+     "judul": "Komitmen",
+     "catatan": "",
+     "tanggal": "",
+     "berkas_docx": "komitmen-v3.docx",
+     "berkas_pdf": "komitmen-v3.pdf",
+     "bab": [
+      {
+       "no": 1,
+       "slug": "01-a-teori-komitmen",
+       "judul": "A. Teori Komitmen",
+       "menit": 19,
+       "kata": 3860
+      }
+     ],
+     "total_menit": 19,
+     "jumlah_bab": 1
+    }
+   ]
+  },
+  {
    "slug": "konsumsi-halal",
    "judul": "Konsumsi Halal",
    "versi": [

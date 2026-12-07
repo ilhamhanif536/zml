@@ -1,0 +1,380 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Komitmen (V1) — satu halaman</title>
+<meta name="description" content="Komitmen">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--kertas:#fcfbf8;--kartu:#fff;--garis:#e6e3db;--tinta:#22262a;--tinta2:#4a5157;
+--redup:#6f7671;--hijau:#1a7f52;--hijau-muda:#eaf5ef;--hijau-garis:#bfe0cf;--sorot:#fdf6e3}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding:0;background:var(--kertas);color:var(--tinta);
+font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:17.5px;line-height:1.75}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px 90px}
+a{color:#14603e}
+.top{position:sticky;top:0;z-index:20;background:rgba(252,251,248,.96);backdrop-filter:blur(6px);
+border-bottom:1px solid var(--garis)}
+.top .in{max-width:720px;margin:0 auto;padding:11px 22px;display:flex;gap:14px;align-items:center;
+font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px}
+.top a{color:var(--redup);text-decoration:none}
+.top a:hover{color:var(--hijau)}
+.top .kanan{margin-left:auto;display:flex;gap:14px;align-items:center}
+.jejak{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--redup);margin:26px 0 6px}
+.jejak a{color:var(--redup);text-decoration:none;border-bottom:1px dotted var(--garis)}
+.jejak a:hover{color:var(--hijau)}
+h1{font-size:clamp(26px,4.4vw,34px);line-height:1.22;margin:6px 0 10px;letter-spacing:-.015em}
+.meta-bab{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--redup);margin-bottom:26px;
+display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pil{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;background:var(--hijau-muda);
+color:#14603e;border:1px solid var(--hijau-garis);font-family:system-ui,sans-serif}
+article p{margin:0 0 1.15em;text-align:justify;hyphens:auto}
+article h2{font-size:22px;line-height:1.3;margin:2em 0 .6em;letter-spacing:-.01em}
+article h3{font-size:18.5px;margin:1.7em 0 .5em}
+article blockquote{margin:1.4em 0;padding:2px 0 2px 18px;border-left:3px solid var(--hijau-garis);
+color:var(--tinta2);font-style:italic}
+article ul,article ol{margin:0 0 1.1em;padding-left:1.4em}
+article li{margin:.35em 0}
+article table{width:100%;border-collapse:collapse;font-size:15px;margin:1.3em 0;
+font-family:system-ui,sans-serif}
+article th,article td{border:1px solid var(--garis);padding:8px 11px;text-align:left;vertical-align:top}
+article th{background:#f6f8f6}
+article img{max-width:100%;height:auto;border-radius:8px;margin:1em 0}
+article figure{margin:1.4em 0}
+article figcaption{font-size:13px;color:var(--redup);font-family:system-ui,sans-serif;margin-top:6px}
+hr{border:none;border-top:1px solid var(--garis);margin:2.4em 0}
+code{font-family:ui-monospace,monospace;font-size:.9em;background:#f2f4f2;padding:1px 5px;border-radius:4px}
+
+/* catatan kaki */
+.footnotes{margin-top:3em;padding-top:1.2em;border-top:1px solid var(--garis);
+font-size:14.5px;line-height:1.6;color:var(--tinta2);font-family:system-ui,sans-serif}
+.footnotes hr{display:none}
+.footnotes ol{padding-left:1.3em}
+.footnotes li{margin:.5em 0}
+.footnotes li p{display:inline;text-align:left}
+.footnotes a{text-decoration:none}
+sup.footnote-ref{font-size:.72em;line-height:0}
+.footnote-ref a{font-family:system-ui,sans-serif;text-decoration:none;padding:0 2px;color:#14603e}
+.footnote-back{font-size:12px;text-decoration:none;color:var(--redup)!important}
+
+/* navigasi bawah */
+.nav-bab{margin:46px 0 0;padding-top:22px;border-top:1px solid var(--garis);
+display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;font-family:system-ui,sans-serif}
+.nav-bab a{flex:1;min-width:200px;padding:14px 16px;border:1px solid var(--garis);border-radius:12px;
+background:var(--kartu);text-decoration:none;color:var(--tinta);transition:.15s}
+.nav-bab a:hover{border-color:var(--hijau-garis);background:var(--hijau-muda)}
+.nav-bab .ket{display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--redup);
+margin-bottom:3px}
+.nav-bab .judul{font-size:14px;font-weight:600;color:var(--hijau)}
+.nav-bab a.mati{opacity:.35;pointer-events:none}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;font-size:13.5px;font-weight:500;
+text-decoration:none;border:1px solid var(--hijau-garis);background:var(--kartu);color:var(--hijau);
+font-family:system-ui,sans-serif}
+.btn:hover{background:var(--hijau-muda)}
+.btn.isi{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.btn.isi:hover{background:#166a45}
+.baris-btn{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+.progres{height:3px;background:var(--garis);position:relative;overflow:hidden}
+.progres i{position:absolute;left:0;top:0;height:100%;width:0;background:var(--hijau);transition:width .1s}
+footer{margin:56px 0 0;padding-top:18px;border-top:1px solid var(--garis);font-size:12px;
+color:var(--redup);font-family:system-ui,sans-serif;line-height:1.7}
+footer a{color:var(--hijau);text-decoration:none}
+footer i{opacity:.85}
+
+/* daftar isi */
+.daftar{list-style:none;padding:0;margin:26px 0 0;font-family:system-ui,sans-serif}
+.daftar li{border-bottom:1px solid var(--garis)}
+.daftar li:last-child{border-bottom:none}
+.daftar a{display:flex;gap:14px;align-items:baseline;padding:14px 4px;text-decoration:none;color:var(--tinta)}
+.daftar a:hover{background:var(--hijau-muda)}
+.daftar .no{flex:none;width:34px;font-size:12.5px;color:var(--redup);font-variant-numeric:tabular-nums}
+.daftar .j{flex:1;font-size:15.5px;line-height:1.4}
+.daftar .ok{flex:none;font-size:12px;color:var(--hijau)}
+.daftar li.selesai .j{color:var(--redup)}
+.kotak{background:var(--kartu);border:1px solid var(--garis);border-radius:12px;padding:16px 18px;
+margin:24px 0;font-family:system-ui,sans-serif;font-size:13.5px;color:var(--tinta2)}
+.kotak h2{font-size:15px;margin:0 0 8px;color:var(--tinta)}
+@media(max-width:640px){
+ body{font-size:17px}
+ .wrap{padding:0 16px 70px}
+ article p{text-align:left}
+ .nav-bab a{min-width:100%}
+}
+@media print{
+ .top,.nav-bab,.baris-btn,.jejak,footer,.progres{display:none}
+ body{font-size:11pt;background:#fff}
+ .wrap{max-width:none;padding:0}
+ article p{text-align:justify}
+ a{color:#000;text-decoration:none}
+}
+</style></head><body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div class="top"><div class="in">
+  <a href="https://zml.ai.id">zml.ai.id</a>
+  <span aria-hidden="true">/</span><a href="https://kajian.zml.ai.id">kajian</a> / <a href="../../">Komitmen</a> / <a href="../">hasil susunan</a>
+  <span class="kanan"><a href="#" onclick="window.print();return false">Cetak</a></span>
+</div></div>
+<div class="wrap"><div class="jejak"><a href="https://kajian.zml.ai.id">kajian</a> /
+<a href="../../">komitmen</a> / <a href="../">hasil susunan</a> /
+<a href="./">V1</a> / satu halaman</div>
+<h1>Komitmen</h1>
+<div class="meta-bab"><span class="pil">V1</span>
+<span class="pil">1 bab</span><span>± 29 menit</span>
+<a href="./">kembali ke daftar isi</a></div><section id="bab-1"><h2 style="font-size:20px;color:#1a7f52;margin-top:2.4em">01. A. Teori Komitmen</h2><h2 id="pengertian-komitmen-dan-komitmen-keagamaan">1. Pengertian Komitmen dan Komitmen Keagamaan</h2>
+<p>Komitmen merupakan istilah yang digunakan untuk menjelaskan keterikatan seseorang pada suatu hubungan, tujuan, rencana, atau nilai. Akan tetapi, isi pengertiannya bergantung pada apa yang menjadi objek komitmen dan sudut pandang yang digunakan. Komitmen seorang pekerja kepada organisasi tidak dengan sendirinya sama dengan komitmen terhadap prinsip moral atau komitmen seseorang dalam kehidupan beragama.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>Dalam <em>American Piety</em>, Rodney Stark dan Charles Y. Glock menempatkan komitmen keagamaan sebagai pokok kajian tentang cara orang beragama. Mereka membedakan segi keyakinan, praktik, pengalaman, dan pengetahuan, serta mempertimbangkan konsekuensi agama dalam kehidupan. Dengan demikian, keberagamaan tidak diringkas menjadi satu pernyataan atau satu jenis kegiatan saja.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p>Meredith B. McGuire memandang agama dari bagaimana agama dialami dan dijalani dalam kehidupan sehari-hari. Dalam pendekatan ini, perhatian tidak berhenti pada keanggotaan lembaga atau kesesuaian dengan daftar ajaran. Peneliti juga memperhatikan praktik dan makna yang diungkapkan orang itu sendiri. Ini adalah titik berangkat McGuire, bukan rumusan satu skala komitmen yang berlaku untuk semua orang.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p>Daan Beekers membahas komitmen keagamaan melalui usaha orang muda Muslim dan Kristen untuk menjalani iman yang disadari dalam keseharian. Iman dalam penuturan para peserta bukan hanya sesuatu yang dimiliki, tetapi juga hubungan dengan Tuhan yang dipelihara melalui praktik, refleksi, dan dukungan sosial. Rumusan ini merangkum pendekatan Beekers terhadap kelompok yang ia teliti, bukan definisi universal yang ia tetapkan bagi semua pemeluk agama.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p>Dalam uraian berikut, bentuk atau dimensi dibedakan dari contoh. Indeks dan pertanyaan survei yang dikutip dari buku merupakan contoh cara penulis mengukur suatu aspek, bukan otomatis tindakan yang telah diamati. Kisah individu disebut sebagai kisah yang dilaporkan pengarang, sedangkan perumpamaan teoritis disebut sebagai ilustrasi pengarang. Pembedaan ini menjaga agar isi sumber tidak berubah menjadi fakta yang tidak pernah dinyatakan oleh sumber tersebut.</p>
+<h2 id="teori-tiga-komponen-komitmen-meyer-dan-allen">2. Teori Tiga Komponen Komitmen Meyer dan Allen</h2>
+<h3 id="a.-pengertian-dan-objek-komitmen-organisasi">a. Pengertian dan objek komitmen organisasi</h3>
+<p>Meyer dan Allen mendefinisikan komitmen organisasi sebagai keadaan psikologis yang mencirikan hubungan pekerja dengan organisasi dan berimplikasi terhadap keputusan untuk melanjutkan keanggotaannya. Objek yang dibahas dalam definisi tersebut ialah organisasi tempat orang bekerja. Mereka membedakan sifat atau bentuk komitmen dari sasaran yang menjadi arah komitmen itu.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p>Penulis juga membedakan pendekatan sikap dan pendekatan perilaku. Pendekatan sikap menyoroti cara pekerja memahami hubungannya dengan organisasi; pendekatan perilaku menyoroti keterikatan pada suatu rangkaian tindakan, seperti terus bekerja di organisasi. Dalam penjelasan mereka, keadaan psikologis dapat mendahului tindakan ataupun terbentuk ketika pekerja menafsirkan kembali tindakan yang sudah dilakukan.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>Untuk menjelaskan hubungan pekerja dan organisasi, keduanya membedakan tiga komponen, yakni afektif, <em>continuance</em>, dan normatif. Ketiganya menunjuk pada corak keadaan psikologis yang berbeda. Istilah komponen lebih tepat daripada tiga golongan pekerja yang terpisah, sebab satu orang dapat memperlihatkan lebih dari satu komponen dalam derajat yang berbeda.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<h3 id="b.-komponen-afektif-keterikatan-dan-keinginan">b. Komponen afektif: keterikatan dan keinginan</h3>
+<p>Komitmen afektif adalah keterikatan emosional, identifikasi, dan keterlibatan pekerja terhadap organisasi. Dalam penjelasan Meyer dan Allen, pekerja yang memiliki komitmen afektif kuat tetap bekerja karena ia <em>ingin</em> melanjutkan hubungan tersebut. Kuncinya ialah hubungan yang dirasakan bermakna, bukan sekadar fakta bahwa ia belum meninggalkan pekerjaan.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p>Contoh dalam buku terdapat pada skala afektif yang menanyakan apakah pekerja merasa persoalan organisasi juga menjadi persoalannya sendiri dan apakah organisasi mempunyai makna pribadi baginya. Itu adalah contoh butir yang digunakan untuk mengukur keterikatan, bukan kisah tentang seorang pekerja tertentu atau bukti bahwa setiap responden benar-benar mengalami keadaan itu.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<h3 id="c.-komponen-continuance-kesadaran-atas-biaya-meninggalkan">c. Komponen continuance: kesadaran atas biaya meninggalkan</h3>
+<p>Komitmen <em>continuance</em> menunjuk pada kesadaran akan biaya atau pengorbanan yang mungkin timbul apabila pekerja meninggalkan organisasi. Dalam rumusan penulis, seseorang terutama bertahan karena ia merasa <em>perlu</em> melakukannya. Yang penting adalah penilaian orang tersebut terhadap kerugian atau alternatif, sehingga <em>continuance</em> tidak cukup diterjemahkan sebagai lamanya masa kerja.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
+<p>Ilustrasi yang diajukan penulis ialah seorang pekerja yang telah lebih dari dua puluh tahun berada di perusahaan. Meskipun motivasi yang dahulu dimilikinya berkurang dan ia beberapa kali gagal memperoleh promosi, ia menilai bahwa pemberi kerja lain mungkin tidak menawarkan gaji serta tunjangan yang setara. Ini adalah ilustrasi konseptual dalam buku untuk membedakan alasan bertahan, bukan laporan tentang pekerja yang diidentifikasi secara empiris.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
+<p>Dalam pembahasan pengukuran, penulis mencatat dua segi yang ditemukan pada sejumlah studi, yaitu sedikitnya alternatif dan besarnya pengorbanan pribadi. Keduanya berhubungan dengan biaya meninggalkan, tetapi penelitian yang mereka tinjau belum sepenuhnya sepakat mengenai hubungan kedua segi tersebut. Pembedaan ini merupakan hasil pengukuran dalam konteks kerja, bukan dua komponen tambahan yang menggantikan model tiga komponen.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
+<h3 id="d.-komponen-normatif-rasa-berkewajiban">d. Komponen normatif: rasa berkewajiban</h3>
+<p>Komitmen normatif adalah perasaan bahwa seseorang <em>seharusnya</em> tetap bekerja dalam organisasi. Ia menyangkut rasa wajib atau loyalitas yang dialami pekerja, bukan sekadar keterikatan emosional atau perhitungan biaya keluar. Kata normatif di sini digunakan dalam model psikologis hubungan kerja dan harus dipahami sesuai objek tersebut.<a href="#fn13" class="footnote-ref" id="fnref13" role="doc-noteref"><sup>13</sup></a></p>
+<p>Sebagai contoh dalam buku, salah satu butir skala normatif yang direvisi menyatakan bahwa pekerja merasa organisasi layak mendapatkan loyalitasnya; butir lain menyangkut rasa bersalah jika ia meninggalkan organisasi pada saat itu. Kedua contoh adalah pernyataan dalam instrumen untuk dijawab responden, bukan laporan bahwa setiap pekerja memiliki perasaan tersebut.<a href="#fn14" class="footnote-ref" id="fnref14" role="doc-noteref"><sup>14</sup></a></p>
+<p>Meyer dan Allen memberi ilustrasi bahwa pekerja dapat merasa terikat secara emosional sekaligus merasa wajib untuk bertahan. Pekerja lain dapat menikmati pekerjaannya dan pada saat yang sama menganggap keluar akan sulit secara ekonomi. Ilustrasi ini menunjukkan mengapa penulis membahas komponen yang dapat beririsan, bukan memaksa setiap orang masuk hanya ke dalam satu jenis.<a href="#fn15" class="footnote-ref" id="fnref15" role="doc-noteref"><sup>15</sup></a></p>
+<p>Ketiga komponen mempunyai perbedaan pusat perhatian: keinginan untuk bertahan, kebutuhan yang terkait dengan biaya meninggalkan, dan rasa berkewajiban. Dalam penelitian yang ditinjau Meyer dan Allen, keterkaitan antarukuran, terutama afektif dan normatif, juga perlu diperhatikan. Karena itu, perbedaan teoretis tidak berarti ketiganya selalu mudah dipisahkan secara sempurna dalam pengukuran.<a href="#fn16" class="footnote-ref" id="fnref16" role="doc-noteref"><sup>16</sup></a></p>
+<h2 id="komitmen-tindakan-dan-nilai-menurut-lieberman">3. Komitmen, Tindakan, dan Nilai menurut Lieberman</h2>
+<p>Marcel S. Lieberman membahas komitmen dalam perdebatan filsafat moral. Perhatiannya meliputi komitmen kepada rencana, cita-cita, prinsip, tujuan politik, dan orang lain. Ia menghubungkan komitmen dengan kestabilan dari waktu ke waktu, daya mengarahkan tindakan, serta pemahaman dan identitas diri. Kestabilan tersebut tetap menyisakan kemungkinan peninjauan kembali.<a href="#fn17" class="footnote-ref" id="fnref17" role="doc-noteref"><sup>17</sup></a></p>
+<p>Lieberman membedakan dua kelompok yang menjadi fokus pembahasannya: komitmen yang menyerupai niat (<em>intention-like commitments</em>) dan komitmen substantif (<em>substantive commitments</em>). Perbedaan ini menyangkut apa yang menjadi objek dan seberapa langsung komitmen tersebut terhubung dengan tindakan tertentu, bukan pembagian antara orang yang beriman dan orang yang tidak beriman.<a href="#fn18" class="footnote-ref" id="fnref18" role="doc-noteref"><sup>18</sup></a></p>
+<h3 id="a.-komitmen-yang-menyerupai-niat">a. Komitmen yang menyerupai niat</h3>
+<p>Komitmen yang menyerupai niat merupakan ketetapan untuk menjalankan suatu rangkaian tindakan atau menyelesaikan rencana tertentu. Contoh konseptual yang digunakan Lieberman ialah komitmen menyelesaikan tulisan pada waktu yang ditentukan. Dalam contoh itu, isi komitmen terhubung cukup langsung dengan tindakan yang hendak diselesaikan. Ini adalah ilustrasi filsafat dalam buku, bukan kisah empiris tentang seorang penulis tertentu.<a href="#fn19" class="footnote-ref" id="fnref19" role="doc-noteref"><sup>19</sup></a></p>
+<p>Untuk menjelaskan kestabilan, Lieberman juga menggunakan contoh seseorang yang tidak segera menyerah ketika menghadapi teka-teki sulit. Ia kemudian mengakui bahwa hubungan komitmen memecahkan teka-teki dan niat tidak sesederhana hubungan komitmen menyelesaikan tulisan dan niat menyelesaikannya. Perbedaan itu memperlihatkan bahwa tidak semua komitmen dapat direduksi seluruhnya menjadi satu niat yang sederhana.<a href="#fn20" class="footnote-ref" id="fnref20" role="doc-noteref"><sup>20</sup></a></p>
+<h3 id="b.-komitmen-substantif">b. Komitmen substantif</h3>
+<p>Komitmen substantif menunjuk pada keterikatan yang lebih luas terhadap prinsip, cita-cita, tujuan, atau hubungan yang mempunyai tempat penting dalam kehidupan seseorang. Lieberman menyebut komitmen pada cita-cita moral dan politik, juga cita-cita menjadi dokter. Ia membedakan komitmen seperti itu dari ketetapan menyelesaikan suatu tindakan yang dapat disebutkan secara langsung.<a href="#fn21" class="footnote-ref" id="fnref21" role="doc-noteref"><sup>21</sup></a></p>
+<p>Contoh lain dari buku adalah komitmen terhadap keadilan dan persamaan hak. Menurut Lieberman, komitmen pada prinsip yang lebih abstrak itu tidak selalu menentukan satu tindakan yang sama dalam setiap keadaan. Ia dapat menjadi latar bagi penilaian dan tindakan ketika suatu situasi menuntutnya; tindakan khususnya tidak seluruhnya dapat ditentukan terlebih dahulu.<a href="#fn22" class="footnote-ref" id="fnref22" role="doc-noteref"><sup>22</sup></a></p>
+<h3 id="c.-ciri-komitmen-kestabilan-tindakan-dan-identitas">c. Ciri komitmen: kestabilan, tindakan, dan identitas</h3>
+<p>Pertama, kestabilan berarti komitmen mempunyai daya bertahan melampaui dorongan sesaat, tetapi tidak tertutup bagi revisi. Dalam ilustrasi Lieberman, seorang mahasiswa yang berkomitmen menjadi pengacara dapat memilih kurikulum tertentu; kemudian ia mungkin meninjau kembali tujuan itu setelah menilai bahwa pendidikan hukum tidak cocok baginya. Revisi tidak menghapus kenyataan bahwa komitmen semula telah memberi arah selama suatu waktu.<a href="#fn23" class="footnote-ref" id="fnref23" role="doc-noteref"><sup>23</sup></a></p>
+<p>Kedua, komitmen dapat mengarahkan dan mempertahankan tindakan. Contoh yang digunakan Lieberman ialah seorang detektif yang berkomitmen memecahkan perkara dan, berdasarkan keyakinannya mengenai seorang tersangka, melanjutkan penyelidikan. Contoh tersebut menggambarkan fungsi pengarah tindakan; itu bukan laporan hasil observasi terhadap detektif tertentu.<a href="#fn24" class="footnote-ref" id="fnref24" role="doc-noteref"><sup>24</sup></a></p>
+<p>Ketiga, komitmen substantif dapat berhubungan dengan cara seseorang memahami siapa dirinya. Lieberman menjelaskan bahwa komitmen semacam itu dapat menjadi latar bagi penyusunan rencana dan pembentukan identitas, lebih dekat kepada pusat pemahaman diri daripada kebijakan yang mudah diganti. Dalam contohnya, komitmen pada persahabatan memperlihatkan keterikatan yang tidak cukup dijelaskan sebagai niat menyelesaikan satu tugas.<a href="#fn25" class="footnote-ref" id="fnref25" role="doc-noteref"><sup>25</sup></a></p>
+<p>Ketiga ciri tersebut merupakan perangkat analisis filsafat, bukan daftar tiga jenis orang. Lieberman juga mengajukan argumen bahwa keyakinan evaluatif yang realistis diperlukan bagi komitmen. Argumen tersebut adalah posisi filsafat yang ia pertahankan dalam bukunya; uraian ini tidak menyajikannya sebagai hasil pengukuran psikologis atau sebagai ajaran agama tertentu.<a href="#fn26" class="footnote-ref" id="fnref26" role="doc-noteref"><sup>26</sup></a></p>
+<h2 id="komitmen-keagamaan-menurut-stark-dan-glock">4. Komitmen Keagamaan menurut Stark dan Glock</h2>
+<h3 id="a.-pengertian-dan-kedudukan-dimensi">a. Pengertian dan kedudukan dimensi</h3>
+<p>Dalam <em>American Piety</em>, Stark dan Glock memandang keberagamaan sebagai sesuatu yang dapat dinyatakan melalui beberapa segi yang berbeda. Mereka membahas apa yang dipercayai orang, apa yang dilakukannya sebagai praktik, apa yang diketahui, serta pengalaman yang dipahami sebagai hubungan dengan yang ilahi. Perhatian terhadap akibat agama dalam kehidupan juga diajukan sebagai persoalan tersendiri.<a href="#fn27" class="footnote-ref" id="fnref27" role="doc-noteref"><sup>27</sup></a></p>
+<p>Secara konseptual, penulis menyebut lima ranah: keyakinan, praktik, pengalaman, pengetahuan, dan konsekuensi. Namun, mereka secara terbuka mempertanyakan apakah konsekuensi merupakan bagian dari komitmen atau justru akibatnya. Jilid yang dibahas memusatkan analisis pada empat ranah pertama. Menyebut lima ranah konseptual tidak sama dengan mengatakan bahwa kelimanya diukur secara setara dalam jilid ini.<a href="#fn28" class="footnote-ref" id="fnref28" role="doc-noteref"><sup>28</sup></a></p>
+<p>Contoh dan ukuran dalam buku terutama dibangun dalam konteks kelompok Kristen Amerika. Bentuk khusus suatu keyakinan atau ritus dalam contoh mereka perlu dibaca sesuai konteks aslinya. Dimensi adalah kategori untuk membedakan segi keberagamaan; indeks adalah cara tertentu yang dipilih penulis untuk mengukur segi tersebut.<a href="#fn29" class="footnote-ref" id="fnref29" role="doc-noteref"><sup>29</sup></a></p>
+<h3 id="b.-dimensi-keyakinan">b. Dimensi keyakinan</h3>
+<p>Dimensi keyakinan berkaitan dengan penerimaan terhadap ajaran atau pandangan yang dianggap penting dalam suatu tradisi agama. Dalam buku ini, penulis tidak hanya bertanya apakah seseorang mengaku beragama, tetapi juga memeriksa isi dan kepastian keyakinannya. Mengetahui suatu ajaran dan menerima kebenarannya merupakan dua hal yang berhubungan, tetapi tidak identik.<a href="#fn30" class="footnote-ref" id="fnref30" role="doc-noteref"><sup>30</sup></a></p>
+<p>Contoh dari indeks ortodoksi yang disusun dalam buku ialah pertanyaan mengenai Tuhan personal, keilahian Yesus, mukjizat Alkitab, dan keberadaan Iblis. Keempatnya adalah pokok keyakinan Kristen yang digunakan sebagai butir pengukuran penulis. Penyebutan contoh tersebut tidak berarti bahwa seluruh agama memiliki butir doktrin yang sama.<a href="#fn31" class="footnote-ref" id="fnref31" role="doc-noteref"><sup>31</sup></a></p>
+<p>Dalam pembahasan keyakinan, penulis juga membedakan ortodoksi, partikularisme, dan etisisme. Ortodoksi berhubungan dengan penerimaan doktrin tradisional; partikularisme berkaitan dengan keyakinan bahwa kebenaran keselamatan hanya terdapat pada jalan tertentu; sedangkan etisisme menyangkut arti ajaran etis bagi kehidupan beragama. Ketiganya merupakan segi pembahasan keyakinan, bukan tiga golongan orang yang harus saling meniadakan.<a href="#fn32" class="footnote-ref" id="fnref32" role="doc-noteref"><sup>32</sup></a></p>
+<p>Contoh etisisme dalam buku ialah pandangan mengenai pentingnya berbuat baik dan mengasihi sesama bagi keselamatan. Pertanyaan itu merekam persetujuan atau pandangan responden tentang hubungan ajaran etika dan keselamatan; pertanyaan tersebut tidak dengan sendirinya mengamati seluruh tindakan etis responden.<a href="#fn33" class="footnote-ref" id="fnref33" role="doc-noteref"><sup>33</sup></a></p>
+<h3 id="c.-dimensi-praktik-ritual-dan-devosi">c. Dimensi praktik: ritual dan devosi</h3>
+<p>Dimensi praktik mencakup tindakan ibadah dan devosi yang dilakukan dalam kehidupan keagamaan. Stark dan Glock membedakan ritual dari devosi. Ritual menunjuk pada tindakan keagamaan yang relatif formal dan teratur menurut tata cara tradisi. Contoh yang disebut penulis dalam tradisi Kristen ialah menghadiri ibadah dan menerima komuni.<a href="#fn34" class="footnote-ref" id="fnref34" role="doc-noteref"><sup>34</sup></a></p>
+<p>Devosi menunjuk pada tindakan ibadah atau perenungan yang lebih personal dan sering dilakukan secara pribadi. Contoh yang diberikan dalam buku ialah doa pribadi dan pembacaan Alkitab. Penulis memandangnya berbeda dari ritus yang sangat formal, meskipun pembedaan ini tidak mengharuskan semua ritual selalu dilakukan bersama atau semua devosi selalu tersembunyi.<a href="#fn35" class="footnote-ref" id="fnref35" role="doc-noteref"><sup>35</sup></a></p>
+<p>Pembedaan ritual dan devosi menjelaskan mengapa satu ranah praktik dapat mempunyai lebih dari satu ukuran. Dalam ringkasan pengukuran buku, keterlibatan ritual dan devosionalisme dihitung sebagai dua indeks yang berbeda. Satu indeks tidak otomatis mewakili seluruh cara seseorang berpraktik.<a href="#fn36" class="footnote-ref" id="fnref36" role="doc-noteref"><sup>36</sup></a></p>
+<h3 id="d.-dimensi-pengalaman">d. Dimensi pengalaman</h3>
+<p>Dimensi pengalaman berkenaan dengan perasaan, persepsi, atau penghayatan yang dipahami oleh orang atau kelompok sebagai hubungan dengan kenyataan ilahi. Pengalaman ini bukan sekadar frekuensi kehadiran ibadah. Contoh pertanyaan dalam buku berkaitan dengan perasaan pernah berada dalam kehadiran Tuhan; yang diperoleh melalui pertanyaan tersebut ialah laporan responden tentang pengalamannya.<a href="#fn37" class="footnote-ref" id="fnref37" role="doc-noteref"><sup>37</sup></a></p>
+<p>Stark dan Glock menguraikan empat tipe pengalaman: <em>confirming</em>, <em>responsive</em>, <em>ecstatic</em>, dan <em>revelational</em>. Yang dibedakan ialah cara hubungan dengan yang ilahi dihayati dalam skema mereka. Tipe tersebut bukan empat golongan orang dan tidak dengan sendirinya merupakan jenjang nilai kesalehan.<a href="#fn38" class="footnote-ref" id="fnref38" role="doc-noteref"><sup>38</sup></a></p>
+<p>Pengalaman <em>confirming</em> atau peneguhan ialah kesadaran akan keberadaan atau kehadiran yang ilahi, tanpa harus disertai perasaan bahwa diri orang itu secara khusus diperhatikan. Contoh dalam instrumen yang dibahas buku ialah laporan bahwa seseorang merasa berada di hadirat Tuhan. Contoh itu menggambarkan pengalaman yang dinyatakan, bukan pembuktian tentang keadaan metafisisnya.<a href="#fn39" class="footnote-ref" id="fnref39" role="doc-noteref"><sup>39</sup></a></p>
+<p>Pengalaman <em>responsive</em> atau responsif ialah penghayatan bahwa hubungan tersebut bersifat timbal balik: yang ilahi juga dirasakan memperhatikan atau merespons orang itu. Buku menyebut subbentuk penyelamatan dan sanksi. Contoh pertanyaannya adalah perasaan telah diselamatkan dalam Kristus atau perasaan dihukum Tuhan karena sesuatu yang dilakukan; keduanya dicatat sebagai pengalaman yang dilaporkan.<a href="#fn40" class="footnote-ref" id="fnref40" role="doc-noteref"><sup>40</sup></a></p>
+<p>Pengalaman <em>ecstatic</em> atau ekstatis dalam skema penulis menunjuk pada hubungan afektif yang dirasakan lebih intim. Perumpamaan yang diberikan buku ialah relasi yang menyerupai cinta atau persahabatan. Perumpamaan ini menjelaskan sifat hubungan menurut konsep penulis; pada bagian pengukuran yang dibahas, ia bukan contoh responden yang diperoleh melalui butir terstruktur.<a href="#fn41" class="footnote-ref" id="fnref41" role="doc-noteref"><sup>41</sup></a></p>
+<p>Pengalaman <em>revelational</em> atau revelasional menunjuk pada penghayatan diri sebagai orang kepercayaan atau pihak yang ikut serta dalam tindakan yang ilahi. Itulah gambaran konseptual yang diberikan penulis; buku tidak menyajikan butir terstruktur untuk tipe ini dalam pengukuran yang dibahas. Contoh kasus konkret untuk tipe ini belum dapat diverifikasi dari bagian salinan yang ditelaah. Istilah sosiologis tersebut tidak disamakan dengan pengertian wahyu kenabian dalam Islam.<a href="#fn42" class="footnote-ref" id="fnref42" role="doc-noteref"><sup>42</sup></a></p>
+<p>Keterbatasan itu perlu ditegaskan: butir terstruktur untuk pengalaman ekstatis dan revelasional tidak dimasukkan dalam instrumen pengalaman yang dibahas, dan pertanyaan pengalaman tidak dimasukkan ke dalam survei nasional mereka. Karena itu, empat tipe tersebut tidak boleh dilaporkan seolah-olah seluruhnya telah diukur dalam kedua sampel. Uraian tentang pengalaman yang lebih intim dalam buku adalah kerangka dan dugaan penulis, bukan kewajiban bahwa setiap orang melewati empat tahap.<a href="#fn43" class="footnote-ref" id="fnref43" role="doc-noteref"><sup>43</sup></a></p>
+<h3 id="e.-dimensi-pengetahuan-dan-konsekuensi">e. Dimensi pengetahuan dan konsekuensi</h3>
+<p>Dimensi pengetahuan menyangkut apa yang diketahui orang tentang ajaran, kitab, ritus, dan tradisi agamanya. Dalam buku, penulis membahas pengetahuan tentang Sepuluh Perintah dan menanyakan apakah responden mengetahui bahwa perintah tersebut juga menjadi bagian dari warisan agama Yahudi. Ini adalah contoh pertanyaan pengetahuan dalam konteks studi mereka, bukan ukuran yang identik dengan keyakinan.<a href="#fn44" class="footnote-ref" id="fnref44" role="doc-noteref"><sup>44</sup></a></p>
+<p>Dimensi konsekuensi menunjuk pada pengaruh keyakinan, praktik, pengalaman, dan pengetahuan agama terhadap sikap atau tindakan di bidang kehidupan yang lebih luas. Sebagai gambaran umum, buku membicarakan apa yang menurut agama seharusnya dilakukan atau dipikirkan pemeluknya. Akan tetapi, penulis tidak memasukkan konsekuensi sebagai ranah yang diukur secara setara dalam jilid ini; karena itu tidak ada contoh perilaku empiris dari indeks konsekuensi yang dapat diklaim di sini.<a href="#fn45" class="footnote-ref" id="fnref45" role="doc-noteref"><sup>45</sup></a></p>
+<p>Contoh persoalan yang dibahas penulis ialah hubungan antara keyakinan Kristen tertentu dan prasangka terhadap orang Yahudi. Mereka menyebut hasil penelitian dalam buku mereka sebelumnya, lalu mempersoalkan tanggapan yang menyatakan bahwa orang yang berprasangka otomatis bukan orang yang sungguh religius. Menurut mereka, tanggapan semacam itu dapat menutup pengujian hubungan agama dan prasangka. Contoh ini merupakan pembahasan kajian terdahulu sebagaimana diceritakan dalam buku, bukan indeks konsekuensi yang diukur dalam jilid ini; hubungan tersebut tidak berarti semua penganut suatu agama mempunyai sikap yang sama.<a href="#fn46" class="footnote-ref" id="fnref46" role="doc-noteref"><sup>46</sup></a></p>
+<p>Buku tersebut merangkum lima indeks utama untuk empat ranah yang diteliti: ortodoksi, keterlibatan ritual, devosionalisme, pengalaman keagamaan, dan pengetahuan keagamaan. Praktik menghasilkan dua indeks karena ritual dan devosi dipisahkan. Terdapat pula ukuran tambahan seperti partikularisme dan etisisme. Jumlah indeks tidak boleh disamakan begitu saja dengan jumlah ranah konseptual.<a href="#fn47" class="footnote-ref" id="fnref47" role="doc-noteref"><sup>47</sup></a></p>
+<h3 id="f.-orientasi-intrinsik-dan-ekstrinsik-allport-dalam-pembahasan-stark-dan-glock">f. Orientasi intrinsik dan ekstrinsik Allport dalam pembahasan Stark dan Glock</h3>
+<p>Stark dan Glock juga membahas pembedaan Gordon W. Allport antara orientasi intrinsik dan ekstrinsik. Pembahasan di sini mengikuti uraian Allport sebagaimana disajikan dalam <em>American Piety</em>; karya Allport tidak digunakan sebagai sumber langsung. Orientasi menjelaskan cara dan motif seseorang menempatkan agama, sedangkan dimensi Stark–Glock membedakan ranah keyakinan, praktik, pengalaman, dan pengetahuan.<a href="#fn48" class="footnote-ref" id="fnref48" role="doc-noteref"><sup>48</sup></a></p>
+<p>Orientasi intrinsik menempatkan agama sebagai orientasi hidup yang dihayati dan diusahakan untuk mengarahkan kepentingan lain. Dalam rumusan yang dikutip Stark dan Glock, agama bukan hanya alat untuk tujuan yang terpisah, melainkan kerangka yang memberi arah kepada kehidupan. Sebagai perbandingan konseptual dalam pembahasan mereka, Stark dan Glock menyebut komitmen yang didasarkan pada tujuan moral yang tinggi dan membedakannya dari penggunaan agama demi rasa aman psikis. Perbandingan ini bukan identifikasi terhadap responden tertentu.<a href="#fn49" class="footnote-ref" id="fnref49" role="doc-noteref"><sup>49</sup></a></p>
+<p>Orientasi ekstrinsik memandang agama secara lebih instrumental. Contoh kepentingan yang disebut dalam kutipan Allport ialah rasa aman, kenyamanan, hubungan sosial, dan status. Contoh-contoh tersebut menjelaskan kemungkinan fungsi agama bagi seseorang; keberadaan salah satu kebutuhan itu tidak cukup untuk memastikan keseluruhan motif atau menilai keadaan batin orang lain.<a href="#fn50" class="footnote-ref" id="fnref50" role="doc-noteref"><sup>50</sup></a></p>
+<p>Stark dan Glock menilai pembedaan Allport penting, tetapi tidak memasukkan motif tertentu sebagai syarat definisi operasional mereka. Mereka mengkhawatirkan bahwa menjadikan motif dan akibat tertentu sebagai syarat sejak awal akan menutup kemungkinan menguji hubungan komitmen dengan motif atau akibat tersebut. Dengan demikian, kedua orientasi itu tidak boleh dikatakan sebagai indeks yang otomatis dipakai dalam penelitian mereka.<a href="#fn51" class="footnote-ref" id="fnref51" role="doc-noteref"><sup>51</sup></a></p>
+<h3 id="g.-hubungan-dalam-jemaat-hadirin-dan-komunitas">g. Hubungan dalam jemaat: hadirin dan komunitas</h3>
+<p>Pada pembahasan gereja sebagai komunitas moral, Stark dan Glock menggambarkan rentang antara <em>religious audience</em> dan <em>religious community</em>. Hadirin keagamaan menunjuk pada hubungan ketika orang berkumpul untuk kegiatan agama tetapi mempunyai sedikit ikatan antarpribadi. Contoh pembanding penulis ialah orang yang hadir bersama pada suatu pertunjukan: mereka berada di tempat yang sama tanpa harus saling mengenal secara dekat.<a href="#fn52" class="footnote-ref" id="fnref52" role="doc-noteref"><sup>52</sup></a></p>
+<p>Sebaliknya, komunitas keagamaan menunjuk pada hubungan ketika para anggota juga memiliki ikatan antarpribadi yang penting dalam kehidupan mereka. Dalam buku, pertanyaan tentang berapa banyak sahabat dekat yang berasal dari jemaat menjadi contoh cara menelusuri ikatan tersebut. Ini adalah pembedaan hubungan sosial, bukan penetapan bahwa salah satu kelompok orang memiliki iman yang pasti lebih baik.<a href="#fn53" class="footnote-ref" id="fnref53" role="doc-noteref"><sup>53</sup></a></p>
+<h2 id="agama-yang-dijalani-menurut-mcguire">5. Agama yang Dijalani menurut McGuire</h2>
+<h3 id="a.-pengertian-dan-perhatian-utama">a. Pengertian dan perhatian utama</h3>
+<p>Melalui konsep <em>lived religion</em>, McGuire mempelajari agama sebagaimana dialami, diungkapkan, dan dipraktikkan oleh individu dalam kehidupan sehari-hari. Ia mengingatkan bahwa identitas resmi, kehadiran di lembaga, keyakinan yang dinyatakan, dan praktik yang bermakna tidak selalu membentuk satu paket yang seragam. Oleh karena itu, penggambaran kehidupan beragama memerlukan perhatian pada cerita dan tindakan orang yang bersangkutan.<a href="#fn54" class="footnote-ref" id="fnref54" role="doc-noteref"><sup>54</sup></a></p>
+<p>Pendekatan ini tidak menyatakan bahwa agama semata-mata urusan pribadi yang terlepas dari masyarakat. Keluarga, pertemanan, organisasi, sejarah, dan sumber budaya berperan dalam membentuk pengalaman seseorang. McGuire juga tidak mengajukan daftar baku jenis komitmen; kisah-kisah yang dipaparkannya memperlihatkan keragaman praktik dan makna, bukan kelas orang yang harus diberi peringkat.<a href="#fn55" class="footnote-ref" id="fnref55" role="doc-noteref"><sup>55</sup></a></p>
+<h3 id="b.-praktik-identitas-dan-makna-dalam-kisah-kisah-sumber">b. Praktik, identitas, dan makna dalam kisah-kisah sumber</h3>
+<p>Kisah Peter memperlihatkan perbedaan antara keanggotaan lembaga dan keseluruhan kehidupan spiritual. Ia secara resmi terhubung dengan gereja Unitarian, mengikuti bentuk ibadah kontemplatif dan meditasi di tempat lain, serta memandang kegiatan untuk perdamaian dan keadilan sosial sebagai bagian inti spiritualitasnya. Semua rincian ini merupakan kasus yang dilaporkan McGuire.<a href="#fn56" class="footnote-ref" id="fnref56" role="doc-noteref"><sup>56</sup></a></p>
+<p>Kisah Margaret menunjukkan bahwa kegiatan yang tidak selalu dipandang sebagai ibadah resmi dapat memiliki arti spiritual bagi pelakunya. Margaret tidak aktif dalam gereja sejak masa sekolah, tetapi menggambarkan berkebun sebagai kegiatan yang menuntut kesabaran, harapan, dan kasih yang merawat. Ia juga terlibat dalam meditasi serta lingkaran penyembuhan. McGuire menyampaikan makna tersebut melalui penuturan Margaret, bukan menyatakan bahwa berkebun selalu merupakan praktik agama.<a href="#fn57" class="footnote-ref" id="fnref57" role="doc-noteref"><sup>57</sup></a></p>
+<p>Kisah Ron memperlihatkan jalinan antara praktik pribadi dan dukungan kelompok. Dalam penuturan yang dilaporkan McGuire, kelompok dua belas langkah dan hubungan saling bertanggung jawab membantu Ron menjaga diri agar tidak kembali minum alkohol; ia juga menggunakan doa-doa singkat dalam kesehariannya. McGuire menghadirkan kisah ini untuk menunjukkan keragaman cara praktik keagamaan dan sosial terjalin, bukan sebagai kategori tersendiri yang berlaku untuk semua orang.<a href="#fn58" class="footnote-ref" id="fnref58" role="doc-noteref"><sup>58</sup></a></p>
+<p>Kisah Laura menunjukkan hubungan antara keluarga, penyiapan makanan, dan makna religius. Laura tetap mengidentifikasi diri sebagai Katolik walaupun jarang mengikuti misa. Ia mengatakan bahwa membantu ibunya menyiapkan <em>tamales</em> untuk Natal atau makanan peringatan Hari Orang Mati merupakan praktik yang berharga secara religius baginya. Ini merupakan pengalaman Laura yang dilaporkan dalam buku, bukan aturan bahwa penyiapan makanan selalu mempunyai makna yang sama.<a href="#fn59" class="footnote-ref" id="fnref59" role="doc-noteref"><sup>59</sup></a></p>
+<p>Keempat kisah itu juga memperlihatkan bahwa istilah yang sama, seperti agama atau spiritualitas, dapat merujuk pada rangkaian praktik dan hubungan yang berbeda. McGuire mengkritik kecenderungan mereduksi Peter hanya pada keanggotaan lembaganya, Margaret pada ketidakanggotaannya di gereja, Laura pada jarangnya kehadiran misa, dan Ron pada satu label keagamaan. Kritiknya ditujukan pada keterbatasan gambaran tunggal, bukan pada penolakan bahwa lembaga agama penting.<a href="#fn60" class="footnote-ref" id="fnref60" role="doc-noteref"><sup>60</sup></a></p>
+<p>McGuire juga menggunakan gagasan koherensi praktis: suatu rangkaian praktik dapat dianggap masuk akal atau berguna bagi orang yang menjalaninya meskipun tidak selalu tersusun sebagai sistem teologi yang sepenuhnya seragam. Untuk menjelaskannya, ia menceritakan kembali contoh dari Robert Orsi tentang warga Italia-Amerika yang mengambil air dari replika gua Lourdes untuk praktik penyembuhan meskipun mengetahui bahwa air itu berasal dari jaringan air kota. Menurut penjelasan yang disampaikan McGuire, para pelaku tidak melihat pertentangan dalam praktik tersebut. Ini adalah kisah Orsi sebagaimana dikutip McGuire, bukan pengamatan langsung McGuire atau pembuktian medis atas khasiat air itu.<a href="#fn61" class="footnote-ref" id="fnref61" role="doc-noteref"><sup>61</sup></a></p>
+<h2 id="komitmen-dalam-islam-kehidupan-muslim-menurut-beekers">6. Komitmen dalam Islam: Kehidupan Muslim menurut Beekers</h2>
+<h3 id="a.-konteks-dan-pengertian-iman-yang-dijalani">a. Konteks dan pengertian iman yang dijalani</h3>
+<p>Beekers meneliti secara etnografis orang muda Muslim Sunni dan Kristen Protestan di Belanda yang berupaya menjalani agamanya secara aktif. Kerja lapangan dilakukan pada 2009–2012, terutama dengan orang dewasa muda berpendidikan tinggi berusia 18–28 tahun. Ia melakukan wawancara mendalam dengan 24 Muslim dan 24 Kristen. Kelompok yang dikaji mengenal arus pembaruan Islam dan Kristen, tetapi sebagian besar peserta tidak mengidentifikasi diri secara eksplisit atau menerima sepenuhnya semua pandangan arus tersebut.<a href="#fn62" class="footnote-ref" id="fnref62" role="doc-noteref"><sup>62</sup></a></p>
+<p>Bagi peserta yang dibahas Beekers, iman mempunyai arti relasional dan praktis: hubungan dengan Tuhan yang hendak diperkuat dengan memberi tempat penting kepada agama dalam kehidupan sehari-hari. Iman tidak hanya dipahami sebagai kepemilikan seperangkat proposisi, melainkan juga sesuatu yang diusahakan secara berkelanjutan. Penjelasan ini merangkum cara peserta dan penulis memahami iman dalam studi tersebut.<a href="#fn63" class="footnote-ref" id="fnref63" role="doc-noteref"><sup>63</sup></a></p>
+<p>Pembahasan berikut memusatkan perhatian pada kisah peserta Muslim dalam buku, sambil mempertahankan bahwa karya Beekers bersifat perbandingan dengan peserta Kristen. Tema belajar, penyerahan diri, niat, komunitas, dan rutinitas bukan lima jenis orang atau tahapan resmi yang harus dilalui seluruh Muslim. Tema-tema itu adalah cara menguraikan proses yang dilaporkan dalam etnografi.<a href="#fn64" class="footnote-ref" id="fnref64" role="doc-noteref"><sup>64</sup></a></p>
+<h3 id="b.-menjadi-lebih-sadar-dan-belajar-tentang-agama">b. Menjadi lebih sadar dan belajar tentang agama</h3>
+<p>Beekers menggunakan pembahasan <em>becoming committed</em> untuk menelusuri bagaimana keterlibatan yang lebih disadari muncul dalam perjalanan hidup peserta. Keterlibatan tersebut dapat mencakup mempelajari alasan suatu praktik, merenungkan iman, dan berusaha menjalankan ibadah. Ia tidak harus berarti putus seluruhnya dari keluarga atau pengalaman masa kecil.<a href="#fn65" class="footnote-ref" id="fnref65" role="doc-noteref"><sup>65</sup></a></p>
+<p>Contoh dari buku ialah Naima. Ia menjelaskan bahwa sekitar usia enam belas tahun ia mulai berusaha menjalankan salat yang telah dipelajarinya di rumah dengan lebih teratur. Ia juga ingin lebih memahami agamanya daripada sekadar melakukan suatu kebiasaan karena orang lain melakukannya. Beekers menggunakan kisah ini sebagai contoh perubahan menuju keterlibatan yang lebih disadari.<a href="#fn66" class="footnote-ref" id="fnref66" role="doc-noteref"><sup>66</sup></a></p>
+<p>Dalam kisah yang sama, Naima mengatakan bahwa ia dapat bertanya kepada ayahnya tentang Islam dan menyebut ibunya sebagai teladan dalam menjalankan agama. Contoh ini memperlihatkan bahwa penekanan pada belajar dan refleksi pribadi dalam studi Beekers tidak selalu berarti menolak seluruh pengaruh keluarga.<a href="#fn67" class="footnote-ref" id="fnref67" role="doc-noteref"><sup>67</sup></a></p>
+<h3 id="c.-penyerahan-diri-dan-kesadaran-pribadi">c. Penyerahan diri dan kesadaran pribadi</h3>
+<p>Beekers memakai istilah <em>authentic submission</em> untuk menjelaskan pertautan penyerahan diri kepada Tuhan dengan kesadaran dan kesungguhan pribadi dalam penuturan para pesertanya. Penyerahan diri mengacu pada upaya mengikuti kehendak Tuhan sebagaimana dipahami dalam ajaran; kesadaran pribadi menunjuk pada refleksi dan pilihan yang dirasakan bermakna oleh pelaku. Beekers menganalisis hubungan keduanya pada kelompok yang ia teliti, bukan merumuskan mazhab hukum baru.<a href="#fn68" class="footnote-ref" id="fnref68" role="doc-noteref"><sup>68</sup></a></p>
+<p>Contoh yang dikemukakan buku ialah penjelasan Aisha bahwa ia memakai kerudung untuk Tuhan, tetapi juga menganggap penting bahwa tindakannya sesuai dengan keyakinan di dalam dirinya. Pengertian kesungguhan dalam contoh ini disampaikan sebagai cara Aisha memaknai praktiknya; peneliti tidak dapat memastikan isi hati seseorang hanya dari penampilan luarnya.<a href="#fn69" class="footnote-ref" id="fnref69" role="doc-noteref"><sup>69</sup></a></p>
+<p>Beekers mencatat bahwa para peserta Muslim menempatkan Al-Qur’an dan hadis sebagai rujukan penting untuk memahami kehendak Tuhan. Di dalam buku itu pula ia menyebut riwayat tentang pentingnya niat yang dinisbatkan kepada al-Bukhārī ketika menjelaskan penuturan Idris. Dalam uraian ini, kedua keterangan tersebut dirujuk melalui buku Beekers; tidak diklaim sebagai pembacaan langsung terhadap mushaf atau kitab hadis yang terpisah.<a href="#fn70" class="footnote-ref" id="fnref70" role="doc-noteref"><sup>70</sup></a></p>
+<h3 id="d.-niat-dan-pemeriksaan-diri">d. Niat dan pemeriksaan diri</h3>
+<p>Niat, dalam pembahasan Beekers atas para peserta Muslim, berkaitan dengan kesungguhan tujuan ketika melakukan tindakan keagamaan. Pemeriksaan diri berarti upaya menanyakan kembali arah niat dan kesesuaian tindakan, bukan kemampuan peneliti menilai keikhlasan orang lain. Penulis membahasnya sebagai bagian dari penghayatan dan latihan moral yang diceritakan para peserta.<a href="#fn71" class="footnote-ref" id="fnref71" role="doc-noteref"><sup>71</sup></a></p>
+<p>Contoh sumbernya ialah Idris, yang berusaha menanyakan apakah praktik ibadahnya dilakukan untuk Tuhan atau untuk dipandang orang lain. Ia menyebut kekhawatiran tentang <em>riyāʾ</em>, yaitu pamer dalam amal. Beekers mencatat bahwa Idris berusaha menghindari bacaan yang terlalu indah ketika salat bersama keluarganya karena khawatir ingin dipandang oleh orang lain. Dalam kisah yang sama, Idris menekankan bahwa hati atau niat bukan satu-satunya aspek iman: tindakan dan ucapan tetap penting dalam pemahamannya.<a href="#fn72" class="footnote-ref" id="fnref72" role="doc-noteref"><sup>72</sup></a></p>
+<h3 id="e.-keyakinan-keraguan-dan-komunitas">e. Keyakinan, keraguan, dan komunitas</h3>
+<p>Beekers membahas hubungan antara keyakinan dan komunitas sebagai proses yang dapat berlangsung dua arah. Kegiatan bersama memberi kesempatan memperoleh pengetahuan, penguatan, dan hubungan dengan sesama; pada saat yang sama, keyakinan dapat mendorong seseorang ikut dalam kegiatan tersebut. Komunitas dalam pembahasan ini bukan sekadar kumpulan orang yang keyakinannya telah selesai terbentuk.<a href="#fn73" class="footnote-ref" id="fnref73" role="doc-noteref"><sup>73</sup></a></p>
+<p>Khadija merupakan contoh yang diuraikan Beekers. Ia belajar dengan teman-teman, mengikuti kelompok studi, menghadiri ceramah, membaca, dan bertanya kepada pamannya untuk memperkuat apa yang ia sebut <em>iman</em>. Ia menggambarkan iman sebagai kecintaan dan keyakinan yang perlu dijaga, bukan hanya sebagai sebutan identitas.<a href="#fn74" class="footnote-ref" id="fnref74" role="doc-noteref"><sup>74</sup></a></p>
+<p>Ketika Khadija menyebut adanya naik dan turun atau keraguan, Beekers menjelaskan bahwa dalam kasusnya hal itu tidak berarti ia meragukan keberadaan Tuhan atau menolak Islam. Ia merasa sulit terus-menerus menyadari pentingnya ajaran ketika perhatian tertarik pada hal lain. Ia menyebut kehadiran di masjid, ceramah, dan teman yang mendukung sebagai bagian dari upaya menjaga kesadaran tersebut.<a href="#fn75" class="footnote-ref" id="fnref75" role="doc-noteref"><sup>75</sup></a></p>
+<h3 id="f.-waktu-kebiasaan-dan-kerentanan-komitmen">f. Waktu, kebiasaan, dan kerentanan komitmen</h3>
+<p>Beekers menunjukkan bahwa upaya beragama juga berlangsung dalam pengaturan waktu dan rutinitas sehari-hari. Contoh dari buku kembali tampak pada Naima, yang menyatakan kesulitan menyediakan ruang dan waktu salat ketika bekerja dan belajar. Ia menceritakan bahwa pada hari kerja ia mengganti salat yang terlewat setelah pulang dan merasa tidak puas karena tidak melaksanakannya sebagaimana ia pahami seharusnya.<a href="#fn76" class="footnote-ref" id="fnref76" role="doc-noteref"><sup>76</sup></a></p>
+<p>Kisah tersebut disajikan Beekers sebagai pengalaman dan penilaian Naima sendiri, bukan sebagai keputusan fikih mengenai penggantian salat. Naima juga menjelaskan keinginannya untuk lebih menyadari apa yang dibaca dan kepada siapa ia berdoa. Dalam buku, persoalan waktu dengan demikian berhubungan dengan pelaksanaan tindakan sekaligus mutu perhatian yang diharapkan pelakunya.<a href="#fn77" class="footnote-ref" id="fnref77" role="doc-noteref"><sup>77</sup></a></p>
+<p>Naima menyebut <em>ihsan</em> ketika menjelaskan penghayatan ibadah yang menurutnya paling baik dan dekat dengan Tuhan. Beekers menyampaikan kutipan riwayat dalam koleksi al-Bukhārī yang menjelaskan ihsan sebagai beribadah seolah-olah melihat Allah, atau menyadari bahwa Allah melihat orang yang beribadah. Keterangan ini dirujuk melalui Beekers untuk menerangkan ideal yang dibicarakan Naima, bukan sebagai telaah langsung dan menyeluruh atas kitab hadis.<a href="#fn78" class="footnote-ref" id="fnref78" role="doc-noteref"><sup>78</sup></a></p>
+<p>Kebiasaan lain yang dibahas ialah penggunaan media. Idris menceritakan bahwa ia mendengarkan bacaan Al-Qur’an ketika naik kereta bawah tanah menuju universitas dan merasa praktik itu membantunya mengingat Tuhan serta lebih waspada terhadap tindakannya. Ini adalah contoh praktik yang dicatat Beekers, bukan anggapan bahwa setiap penggunaan media memiliki akibat keagamaan yang sama.<a href="#fn79" class="footnote-ref" id="fnref79" role="doc-noteref"><sup>79</sup></a></p>
+<p>Beekers menggunakan ungkapan <em>precarious piety</em> untuk menggambarkan kerentanan usaha kesalehan para peserta: komitmen yang mereka cita-citakan perlu terus dipelihara dalam kehidupan yang juga dipenuhi tuntutan dan daya tarik lain. Kerentanan tidak berarti ketiadaan komitmen. Contoh Naima tentang kesulitan mempertahankan waktu dan perhatian untuk salat memperlihatkan salah satu bentuk persoalan yang dibahasnya.<a href="#fn80" class="footnote-ref" id="fnref80" role="doc-noteref"><sup>80</sup></a></p>
+<p>Karena buku Beekers merupakan etnografi kelompok tertentu, kisah dan pandangan di atas menjelaskan pengalaman para pesertanya, bukan gambaran yang seragam tentang seluruh Muslim. Keterangan tentang Al-Qur’an, hadis, salat, dan niat dalam subbagian ini juga digunakan sebagaimana dibahas dalam buku tersebut. Uraian ini tidak menggantikan pembahasan normatif yang memerlukan pemeriksaan langsung terhadap sumber ajaran dan fikih yang bersangkutan.<a href="#fn81" class="footnote-ref" id="fnref81" role="doc-noteref"><sup>81</sup></a></p>
+<h2 id="sintesis-perbandingan-pandangan-para-ahli">7. Sintesis Perbandingan Pandangan Para Ahli</h2>
+<p>Meyer dan Allen memberi pengertian komitmen sebagai keadaan psikologis dalam hubungan pekerja–organisasi dan membedakan komponen afektif, <em>continuance</em>, serta normatif. Lieberman membahas komitmen yang menyerupai niat dan komitmen substantif, serta menyoroti kestabilan yang dapat direvisi, daya mengarahkan tindakan, dan hubungan dengan identitas. Kedua pandangan tersebut menjelaskan komitmen secara umum, tetapi tidak disajikan sebagai definisi khusus komitmen keagamaan.<a href="#fn82" class="footnote-ref" id="fnref82" role="doc-noteref"><sup>82</sup></a></p>
+<p>Stark dan Glock membedakan ranah-ranah ekspresi keberagamaan dan merumuskan ukuran yang sesuai dengan penelitian mereka. Pembahasan Allport yang mereka kutip menambahkan pertanyaan mengenai orientasi intrinsik dan ekstrinsik. Dimensi, indeks, tipe pengalaman, dan orientasi itu menjawab pertanyaan yang berbeda sehingga tidak tepat digabungkan menjadi satu daftar jenis yang seolah-olah berasal dari satu model.<a href="#fn83" class="footnote-ref" id="fnref83" role="doc-noteref"><sup>83</sup></a></p>
+<p>McGuire memusatkan perhatian pada keragaman agama yang dijalani dan makna praktik dalam cerita individu. Beekers menelusuri bagaimana iman yang disadari, niat, pembelajaran, komunitas, dan rutinitas terkait dalam usaha mempertahankan komitmen. Keduanya menggunakan kisah dan proses sosial; tidak tepat mengubah kisah Peter, Laura, Naima, atau Khadija menjadi jenis komitmen formal yang mereka susun sebagai skala.<a href="#fn84" class="footnote-ref" id="fnref84" role="doc-noteref"><sup>84</sup></a></p>
+<p>Keseluruhan pandangan tersebut menunjukkan bahwa komitmen tidak dapat disimpulkan dari satu tanda. Keterikatan, keyakinan, tindakan, dan pengalaman perlu dibedakan sesuai pertanyaan serta sumbernya; contoh-contoh di atas dipertahankan menurut jenis dan konteksnya dalam buku.</p>
+<h2 id="daftar-pustaka-bagian-a">Daftar Pustaka Bagian A</h2>
+<p>Beekers, Daan. <em>Young Muslims and Christians in a Secular Europe: Pursuing Religious Commitment in the Netherlands</em>. London: Bloomsbury Academic, 2022. Terbit pertama 2021.</p>
+<p>Lieberman, Marcel S. <em>Commitment, Value, and Moral Realism</em>. Cambridge: Cambridge University Press, 1998.</p>
+<p>McGuire, Meredith B. <em>Lived Religion: Faith and Practice in Everyday Life</em>. New York: Oxford University Press, 2008.</p>
+<p>Meyer, John P., dan Natalie J. Allen. <em>Commitment in the Workplace: Theory, Research, and Application</em>. Thousand Oaks, CA: SAGE Publications, 1997.</p>
+<p>Stark, Rodney, dan Charles Y. Glock. <em>American Piety: The Nature of Religious Commitment</em>. Berkeley: University of California Press, 1968. Tahun cetakan salinan unggahan tidak dipastikan.</p>
+<aside id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>John P. Meyer dan Natalie J. Allen, <em>Commitment in the Workplace: Theory, Research, and Application</em> (Thousand Oaks, CA: SAGE Publications, 1997), 8–11; Marcel S. Lieberman, <em>Commitment, Value, and Moral Realism</em> (Cambridge: Cambridge University Press, 1998), 4–5.<a href="#fnref1" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn2"><p>Rodney Stark dan Charles Y. Glock, <em>American Piety: The Nature of Religious Commitment</em> (Berkeley: University of California Press, 1968), 14–16. Tahun cetakan salinan unggahan tidak dapat dipastikan; 1968 adalah tahun terbit pertama.<a href="#fnref2" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn3"><p>Meredith B. McGuire, <em>Lived Religion: Faith and Practice in Everyday Life</em> (New York: Oxford University Press, 2008), 3–4, 11–13, 16–17.<a href="#fnref3" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn4"><p>Daan Beekers, <em>Young Muslims and Christians in a Secular Europe: Pursuing Religious Commitment in the Netherlands</em> (London: Bloomsbury Academic, 2022), 5–6, 35, 38. Buku terbit pertama pada 2021; 2022 adalah edisi unggahan.<a href="#fnref4" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn5"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 8–11, 16, 20.<a href="#fnref5" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn6"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 9–10.<a href="#fnref6" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn7"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13.<a href="#fnref7" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn8"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11.<a href="#fnref8" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn9"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 117–118, tabel A.1.<a href="#fnref9" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn10"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 56–58, 122.<a href="#fnref10" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn11"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 4.<a href="#fnref11" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn12"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 118, 122–123.<a href="#fnref12" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn13"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11.<a href="#fnref13" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn14"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 119, tabel A.1.<a href="#fnref14" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn15"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 13.<a href="#fnref15" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn16"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 120–123.<a href="#fnref16" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn17"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 4–5, 60, 86.<a href="#fnref17" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn18"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 59, 84–85.<a href="#fnref18" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn19"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 62, 84.<a href="#fnref19" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn20"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 62, 84–85.<a href="#fnref20" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn21"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 4–5, 59.<a href="#fnref21" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn22"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 84–85, 93.<a href="#fnref22" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn23"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 62.<a href="#fnref23" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn24"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 62–63.<a href="#fnref24" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn25"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 83–86.<a href="#fnref25" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn26"><p>Lieberman, <em>Commitment, Value, and Moral Realism</em>, 1–2, 5, 86–87.<a href="#fnref26" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn27"><p>Stark dan Glock, <em>American Piety</em>, 14–16.<a href="#fnref27" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn28"><p>Stark dan Glock, <em>American Piety</em>, 14–16, 174–175.<a href="#fnref28" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn29"><p>Stark dan Glock, <em>American Piety</em>, 14–15, 57–59, 174–175.<a href="#fnref29" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn30"><p>Stark dan Glock, <em>American Piety</em>, 14, 16, 57–58.<a href="#fnref30" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn31"><p>Stark dan Glock, <em>American Piety</em>, 58–59.<a href="#fnref31" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn32"><p>Stark dan Glock, <em>American Piety</em>, 57–58.<a href="#fnref32" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn33"><p>Stark dan Glock, <em>American Piety</em>, 72–73.<a href="#fnref33" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn34"><p>Stark dan Glock, <em>American Piety</em>, 15, 81.<a href="#fnref34" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn35"><p>Stark dan Glock, <em>American Piety</em>, 15, 108.<a href="#fnref35" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn36"><p>Stark dan Glock, <em>American Piety</em>, 174–175.<a href="#fnref36" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn37"><p>Stark dan Glock, <em>American Piety</em>, 15, 125–127, 130.<a href="#fnref37" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn38"><p>Stark dan Glock, <em>American Piety</em>, 126–128. Halaman uraian tipe dalam salinan unggahan buram; cocokkan kembali rincian pada eksemplar yang lebih jelas.<a href="#fnref38" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn39"><p>Stark dan Glock, <em>American Piety</em>, 127, 130.<a href="#fnref39" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn40"><p>Stark dan Glock, <em>American Piety</em>, 127, 132–133.<a href="#fnref40" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn41"><p>Stark dan Glock, <em>American Piety</em>, 127, 129.<a href="#fnref41" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn42"><p>Stark dan Glock, <em>American Piety</em>, 127, 129. Periksa eksemplar yang lebih jelas untuk penelusuran contoh kasus.<a href="#fnref42" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn43"><p>Stark dan Glock, <em>American Piety</em>, 128–129.<a href="#fnref43" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn44"><p>Stark dan Glock, <em>American Piety</em>, 16, 141, 143–145.<a href="#fnref44" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn45"><p>Stark dan Glock, <em>American Piety</em>, 16.<a href="#fnref45" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn46"><p>Stark dan Glock, <em>American Piety</em>, 19–20.<a href="#fnref46" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn47"><p>Stark dan Glock, <em>American Piety</em>, 174–175, bagan 1.<a href="#fnref47" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn48"><p>Gordon W. Allport, sebagaimana dibahas dalam Stark dan Glock, <em>American Piety</em>, 17–18.<a href="#fnref48" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn49"><p>Allport, sebagaimana dibahas dalam Stark dan Glock, <em>American Piety</em>, 18–19.<a href="#fnref49" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn50"><p>Allport, sebagaimana dibahas dalam Stark dan Glock, <em>American Piety</em>, 18.<a href="#fnref50" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn51"><p>Stark dan Glock, <em>American Piety</em>, 18–20.<a href="#fnref51" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn52"><p>Stark dan Glock, <em>American Piety</em>, 163–165.<a href="#fnref52" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn53"><p>Stark dan Glock, <em>American Piety</em>, 165.<a href="#fnref53" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn54"><p>McGuire, <em>Lived Religion</em>, 3–4, 11–13, 16–17.<a href="#fnref54" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn55"><p>McGuire, <em>Lived Religion</em>, 11–13, 16–17.<a href="#fnref55" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn56"><p>McGuire, <em>Lived Religion</em>, 6–7.<a href="#fnref56" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn57"><p>McGuire, <em>Lived Religion</em>, 7–8.<a href="#fnref57" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn58"><p>McGuire, <em>Lived Religion</em>, 8–9.<a href="#fnref58" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn59"><p>McGuire, <em>Lived Religion</em>, 9–11.<a href="#fnref59" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn60"><p>McGuire, <em>Lived Religion</em>, 11–12.<a href="#fnref60" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn61"><p>McGuire, <em>Lived Religion</em>, 15–16; contoh Robert Orsi disampaikan melalui McGuire.<a href="#fnref61" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn62"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 5–6, 24–27.<a href="#fnref62" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn63"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 35, 38.<a href="#fnref63" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn64"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 35, 65–66, 97, 121, 173–177.<a href="#fnref64" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn65"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 35, 39–43, 61–62.<a href="#fnref65" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn66"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 40–41.<a href="#fnref66" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn67"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 41–43.<a href="#fnref67" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn68"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 65–66, 80–83.<a href="#fnref68" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn69"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 75–76, 81.<a href="#fnref69" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn70"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 75, 88.<a href="#fnref70" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn71"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 87–89.<a href="#fnref71" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn72"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 88–89.<a href="#fnref72" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn73"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 97–100, 118–120.<a href="#fnref73" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn74"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 103–104.<a href="#fnref74" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn75"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 104–106.<a href="#fnref75" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn76"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 126–127.<a href="#fnref76" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn77"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 126–127.<a href="#fnref77" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn78"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 127; riwayat al-Bukhārī disampaikan melalui Beekers.<a href="#fnref78" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn79"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 168.<a href="#fnref79" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn80"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 126–127, 175–177.<a href="#fnref80" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn81"><p>Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 5–6, 75, 88–89, 126–127.<a href="#fnref81" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn82"><p>Meyer dan Allen, <em>Commitment in the Workplace</em>, 11, 13; Lieberman, <em>Commitment, Value, and Moral Realism</em>, 5, 84–86.<a href="#fnref82" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn83"><p>Stark dan Glock, <em>American Piety</em>, 14–18, 125–129, 174–175.<a href="#fnref83" class="footnote-back" role="doc-backlink"></a></p></li>
+<li id="fn84"><p>McGuire, <em>Lived Religion</em>, 6–12, 16–17; Beekers, <em>Young Muslims and Christians in a Secular Europe</em>, 35, 104–106, 175–177.<a href="#fnref84" class="footnote-back" role="doc-backlink"></a></p></li>
+</ol>
+</aside>
+</section><script>
+const K="kajian-baca:komitmen/v1";
+const baca=(()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return {}}})();
+const simpan=()=>localStorage.setItem(K,JSON.stringify(baca));
+const SLUG="komitmen/v1";
+const BAB=null;
+function tandaiSelesai(){
+  if(!BAB) return;
+  baca[SLUG]=baca[SLUG]||{}; baca[SLUG][BAB]=true; simpan(); paint();
+}
+function paint(){
+  const bisa=baca[SLUG]||{};
+  document.querySelectorAll('.daftar a[data-bab]').forEach(a=>{
+    const b=a.dataset.bab;
+    a.closest('li').classList.toggle('selesai', !!bisa[b]);
+    const ok=a.querySelector('.ok'); if(ok) ok.textContent = bisa[b]?'✓ selesai':'';
+  });
+  const tombol=document.getElementById('lanjut');
+  if(tombol){
+    const semua=[...document.querySelectorAll('.daftar a[data-bab]')];
+    const belum=semua.find(a=>!bisa[a.dataset.bab]);
+    if(belum){ tombol.href=belum.getAttribute('href');
+      tombol.textContent = semua.some(a=>bisa[a.dataset.bab]) ? 'Lanjutkan bacaan →' : 'Mulai baca →'; }
+    else if(semua.length){ tombol.href=semua[0].getAttribute('href'); tombol.textContent='Baca ulang dari awal →'; }
+  }
+  const hitung=Object.keys(bisa).length, total=document.querySelectorAll('.daftar a[data-bab]').length;
+  const teks=document.getElementById('progres-teks');
+  if(teks && total) teks.textContent = hitung+' dari '+total+' bab selesai';
+}
+const bar=document.getElementById('bar');
+if(bar){
+  addEventListener('scroll',()=>{
+    const h=document.documentElement;
+    const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100;
+    bar.style.width=Math.min(100,Math.max(0,p))+'%';
+    if(BAB && p>85) tandaiSelesai();
+  },{passive:true});
+}
+const btnSelesai=document.getElementById('tandai');
+if(btnSelesai) btnSelesai.addEventListener('click',e=>{e.preventDefault();tandaiSelesai();btnSelesai.textContent='✓ ditandai selesai';});
+paint();
+// bab pendek: seluruh isi sudah terlihat tanpa menggulir -> tandai setelah sebentar
+if(BAB){const d=document.documentElement;
+  if(d.scrollHeight<=d.clientHeight+40) setTimeout(tandaiSelesai,5000);}
+</script><footer>Bagian dari <a href="https://zml.ai.id">zml.ai.id</a> ·
+<a href="https://kajian.zml.ai.id">kajian</a><br>
+Dibuat dan dirawat oleh <a href="https://byzamil.web.id" target="_blank" rel="noopener">Ainul Muzammil</a>
+— <i>ruang penyimpanan digital</i></footer>
+</div></body></html>
