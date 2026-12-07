@@ -686,6 +686,16 @@ def halaman_sumber(sub: str, judul: str):
     tautan = f'<a class="btn" href="tulis/">Hasil susunan →</a>'
 
     if not os.path.exists(f):
+        # Jangan bikin halaman sumber palsu: kalau belum ada PDF sama sekali,
+        # biarkan skrip 17 yang membuatnya (lengkap dengan daftar berkas).
+        folder_berkas = os.path.join(d, "berkas")
+        ada_pdf = os.path.isdir(folder_berkas) and any(
+            x.lower().endswith(".pdf") for x in os.listdir(folder_berkas))
+        if not ada_pdf:
+            print(f"   catatan: /{sub}/ belum punya PDF sumber — halaman sumber "
+                  f"tidak dibuat")
+            print(f"            jalankan dulu: python3 scripts/17-bangun-kajian.py")
+            return
         h = kepala(f"{judul} — sumber kajian", f"Sumber kajian {judul}",
                    akar='<a href="https://kajian.zml.ai.id">kajian</a>')
         h += f"""<div class="jejak"><a href="https://kajian.zml.ai.id">kajian</a> / {html.escape(sub)}</div>

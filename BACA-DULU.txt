@@ -1,21 +1,31 @@
-PERBAIKAN KAJIAN — beranda tertimpa placeholder
-===============================================
-Penyebab: zml-logo-kredit.zip ikut membawa beranda placeholder.
-Isi sub-bahasan Anda TIDAK hilang.
+BACA DULU — SATU PERINTAH
+=========================
+    python3 scripts/21-jalan-sekali.py
 
-1) unzip -qo zml-perbaikan-kajian.zip
-   rm -f zml-perbaikan-kajian.zip
+Itu sudah mencakup semuanya, berurutan:
+    1. scripts/22-rapikan.py        buang sisa folder bernama lama
+    2. scripts/17-bangun-kajian.py  SUMBER: PDF dari kajian-zip/
+    3. scripts/20-tulis.py          HASIL SUSUNAN: DOCX dari tulisan/
+    4. scripts/19-perbaiki-beranda  beranda + sitemap
 
-2) python3 scripts/19-perbaiki-beranda.py
-   -> membaca folder sub-bahasan yang sudah ada
-   -> menulis ulang beranda + sitemap
-   -> TIDAK menghapus apa pun
+Lalu:
+    git add -A && git commit -m "kajian: perbarui bahan" && git push
 
-3) git add -A && git commit -m "kajian: pulihkan beranda" && git push
+ATURAN YANG TIDAK BOLEH DILUPAI
+-------------------------------
+  Skrip 17 dijalankan TANPA argumen.
+    --statis  tidak perlu lagi (sekarang BAKU)
+    --r2      hanya untuk R2 yang belum dikonfigurasi; skrip akan
+              memperingatkan dan tetap memakai mode statis
+  Dulu, lupa --statis membuat PDF tidak bisa dibuka (tautan /pustaka/ 404).
+  Sekarang skrip 21 selalu memanggilnya tanpa argumen, jadi tidak bisa lupa.
 
-Kalau ingin isi terbaru sekalian dari ZIP Anda:
-   python3 scripts/17-bangun-kajian.py --statis
-   git add -A && git commit -m "kajian: isi" && git push
+  Kalau ingin satu per satu (mis. ingin melihat keluaran tiap langkah):
+    python3 scripts/17-bangun-kajian.py
+    python3 scripts/20-tulis.py
 
-Skrip 17 kini hanya menghapus folder yang dibuatnya sendiri
-(bertanda .dibuat-skrip-17), jadi halaman buatan tangan aman.
+PANDUAN LENGKAP
+---------------
+  CARA-KAJIAN.txt    sumber PDF, ZIP, nama alamat, masalah umum
+  CARA-TULISAN.txt   DOCX -> halaman baca per bab, banyak versi
+  CARA-PASANG.txt    pemasangan awal, batas ukuran, pemulihan berkas

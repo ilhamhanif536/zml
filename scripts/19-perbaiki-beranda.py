@@ -101,11 +101,22 @@ def main():
             versi_tulis = versi_tulis or 1
 
         info = lama.get(nama, {})
+        # sumber PDF hanya dihitung dari <sub>/berkas/ (bukan dari hasil susunan)
+        pdf_sumber = 0
+        folder_berkas = os.path.join(d, "berkas")
+        if os.path.isdir(folder_berkas):
+            pdf_sumber = sum(1 for b in os.listdir(folder_berkas)
+                             if b.lower().endswith(".pdf"))
         subs.append({
             "slug": nama,
             "judul": info.get("judul") or judul_dari_slug(nama),
             "deskripsi": info.get("deskripsi", ""),
             "jumlah": pdf, "zip": zip_, "ukuran": ukuran,
+            "pdf_sumber": pdf_sumber,
+            # tanpa sumber, kartu langsung membuka hasil susunan
+            "alamat": (f"/{nama}" if pdf_sumber else
+                       (f"/{nama}/tulis/" if os.path.isdir(os.path.join(d, "tulis"))
+                        else f"/{nama}")),
             "tulis": versi_tulis,
         })
 
@@ -127,7 +138,7 @@ def main():
         if h["tulis"]:
             n_versi = h["tulis"]
             tanda = (f'<div class="tanda">Hasil susunan · {n_versi} versi</div>')
-        kartu.append(f"""<a class="kartu" href="/{h['slug']}">
+        kartu.append(f"""<a class="kartu" href="{h['alamat']}">
   <div class="no">{i:02d}</div>
   <h3>{html.escape(h['judul'])}</h3>
   <p>{html.escape(h['deskripsi']) if h['deskripsi'] else 'Buka untuk melihat daftar berkas.'}</p>

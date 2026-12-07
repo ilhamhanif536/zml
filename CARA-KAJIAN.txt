@@ -1,15 +1,119 @@
-KAJIAN — kajian.zml.ai.id
-=========================
-1) Taruh ZIP sub-bahasan di folder kajian-zip/  (mis. kosumsi.zip, produksi.zip)
-2) python3 scripts/17-bangun-kajian.py
-   -> menghasilkan sites/kajian/ (beranda + 1 halaman per sub-bahasan)
-   -> menyiapkan _kajian_unggah/<slug>/ (PDF + _paket.zip)
-3) git add -A && git commit -m "kajian: bangun halaman" && git push
-4) ./scripts/18-unggah-kajian.sh            # unggah PDF + ZIP ke R2
-5) Dashboard (sekali): buat project Pages "kajian-situs"
-   - Connect to Git, repo zml, build output directory: sites/kajian
-   - Custom domain: kajian.zml.ai.id
-   - Settings -> Functions -> R2 binding: PUSTAKA = zml-arsip -> Redeploy
+KAJIAN — SUMBER (PDF) — kajian.zml.ai.id
+========================================
+Halaman sumber: daftar PDF per sub-bahasan, bisa dibuka langsung di
+peramban atau diunduh. PDF DITITIPKAN ke dalam situs (bukan R2).
 
-URL tiap sub-bahasan: https://kajian.zml.ai.id/<slug>
-Tombol paket        : https://kajian.zml.ai.id/pustaka/kajian/<slug>/_paket.zip
+
+CARA TERCEPAT — SATU PERINTAH
+-----------------------------
+    python3 scripts/21-jalan-sekali.py
+
+  Itu menjalankan rapikan -> sumber -> hasil susunan -> beranda, berurutan.
+  Selesai itu:  git add -A && git commit -m "kajian: perbarui bahan" && git push
+
+  Kalau ingin hanya sumber saja (tanpa DOCX), cukup:
+
+    python3 scripts/17-bangun-kajian.py
+
+  TANPA argumen. JANGAN menulis --statis atau --r2:
+  - "--statis" tidak lagi diperlukan: mode statis sekarang BAKU.
+  - "--r2" hanya untuk R2 yang belum dikonfigurasi. Kalau diminta, skrip
+    akan memperingatkan dan tetap memakai mode statis supaya PDF tidak
+    pernah hilang dari situs.
+
+  Dulu, lupa menulis --statis membuat PDF tidak bisa dibuka (tautan
+  diarahkan ke /pustaka/... yang 404). Sekarang tidak bisa terulang.
+
+
+LANGKAH MEMPERBARUI SUMBER
+--------------------------
+1) taruh ZIP sub-bahasan di folder kajian-zip/
+
+     kajian-zip/Konsumsi-Halal.zip
+     kajian-zip/Hukum-Keluarga-Islam.zip
+     kajian-zip/Maqasid-Syariah.zip
+     kajian-zip/Fikih-Konsumsi-Al-Ghazali.zip
+
+   Nama ZIP = calon alamat halaman, KECUALI dipetakan lain di
+   sub-bahasan/*.txt (lihat bagian NAMA ZIP DI BAWAH).
+
+2) python3 scripts/17-bangun-kajian.py
+
+   Yang terjadi:
+     - ZIP diekstrak ke _kajian/<slug>/
+     - PDF disalin ke sites/kajian/<slug>/berkas/     <- yang dibuka di web
+     - ZIP PDF dipecah di sites/kajian/<slug>/_paket-*.zip (di bawah 23 MB)
+     - halaman sites/kajian/<slug>/index.html dibuat ulang
+     - sites/kajian/<slug>/tulis/ TIDAK disentuh (hasil susunan aman)
+     - beranda + katalog-kajian.csv + sitemap diperbarui
+     - di akhir dicetak:  batas ukuran : aman (tidak ada berkas > 25 MiB)
+
+3) git add -A && git commit -m "kajian: perbarui sumber" && git push
+
+   Tidak ada langkah unggah. Cloudflare Pages membangun sendiri dari git.
+   TIDAK perlu ./scripts/18-unggah-kajian.sh dan TIDAK perlu R2 binding.
+
+
+HASIL
+-----
+  https://kajian.zml.ai.id/<slug>/                     daftar PDF
+  https://kajian.zml.ai.id/<slug>/berkas/<nama>.pdf    PDF (langsung dibuka)
+  https://kajian.zml.ai.id/<slug>/_paket-1.zip         unduh semua (bagian 1)
+
+
+NAMA ZIP DI KECUALIKAN ALAMAT TAYANG
+------------------------------------
+Kalau nama ZIP berbeda dari alamat yang sudah tayang, tulis pemetaannya
+di sub-bahasan/<alamat>.txt :
+
+    Judul:      Konsumsi Halal
+    ZIP:        Konsumsi-Halal.zip
+    Alamat:     /konsumsi-halal
+
+Skrip mencocokkan nama ZIP tanpa membedakan tanda hubung, jadi
+Konsumsi.zip maupun Konsumsi-Halal.zip sama-sama menjadi /konsumsi-halal/.
+
+
+SUB YANG BELUM PUNYA ZIP
+------------------------
+  Tidak perlu ZIP untuk menampilkan hasil susunan. Contoh: tulisan/komitmen/
+  berisi DOCX tetapi kajian-zip/ belum punya Komitmen.zip.
+
+  Yang terjadi (dan itu benar):
+    - /komitmen/tulis/ tetap dibuat dan bisa dibaca
+    - halaman sumber /komitmen/ TIDAK dibuat (tidak ada daftar palsu)
+    - kartu beranda langsung menautkan ke /komitmen/tulis/
+
+  Begitu kajian-zip/Komitmen.zip ditambahkan dan skrip 17 dijalankan,
+  halaman sumber muncul dan kartu beranda kembali ke /komitmen/.
+
+
+MASALAH UMUM
+------------
+PDF tidak bisa dibuka / "Berkas tidak ditemukan"
+  -> jalankan ulang skrip 17 (TANPA argumen). PDF akan disalin kembali.
+  -> pastikan kajian-zip/ masih ada di komputer ini.
+
+Build Cloudflare gagal: "Pages only supports files up to 25 MiB"
+  -> artinya ada berkas > 25 MB di sites/kajian/. Skrip 17 mengecilkan PDF
+     besar (butuh ghostscript) dan memecah ZIP. Pasang dulu:
+         sudo apt-get install -y ghostscript
+     lalu jalankan ulang skrip 17 dan periksa baris "batas ukuran".
+
+"tidak ada .zip di kajian-zip/ dan tidak ada PDF di situs"
+  -> ZIP belum ditaruh, atau Anda menjalankan skrip di folder yang salah.
+     Cek: ls kajian-zip/
+
+Berkas sumber hilang dari repo (mis. setelah git pull / codespace baru)
+  -> ZIP ada di komputer: cukup jalankan skrip 17.
+  -> ZIP tidak ada lagi: pulihkan dari riwayat git
+         python3 scripts/23-pulihkan-sumber.py --cek    (lihat saja)
+         python3 scripts/23-pulihkan-sumber.py          (terapkan)
+
+
+URUTAN LENGKAP SAAT MEMPERBARUI BAHAN
+-------------------------------------
+    # 1. ZIP baru -> kajian-zip/ ;  DOCX baru -> tulisan/<sub>/
+    python3 scripts/17-bangun-kajian.py     # sumber dulu
+    python3 scripts/20-tulis.py             # hasil susunan kemudian
+    git add -A && git commit -m "kajian: perbarui bahan" && git push

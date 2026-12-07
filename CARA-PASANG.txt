@@ -4,8 +4,27 @@ Panduan ini menganggap repo Anda: /workspaces/zml
 Situs kajian: kajian.zml.ai.id (project Cloudflare Pages: kajian-situs,
 output dir: sites/kajian)
 
-Ringkas: taruh DOCX -> jalankan satu skrip -> push -> Cloudflare Pages
+Ringkas: taruh bahan -> SATU perintah -> push -> Cloudflare Pages
 membangun ulang sendiri. Tidak ada tombol deploy, tidak ada token.
+
+
+SATU PERINTAH (jalur utama)
+---------------------------
+  Setiap kali memperbarui bahan (ZIP sumber atau DOCX):
+
+    python3 scripts/21-jalan-sekali.py
+    git add -A && git commit -m "kajian: perbarui bahan" && git push
+
+  Skrip 21 menjalankan berurutan dan berhenti kalau ada yang gagal:
+
+      1. scripts/22-rapikan.py        buang sisa folder bernama lama
+      2. scripts/17-bangun-kajian.py  SUMBER: PDF dari kajian-zip/
+      3. scripts/20-tulis.py          HASIL SUSUNAN: DOCX dari tulisan/
+      4. scripts/19-perbaiki-beranda  beranda + sitemap
+
+  Bagian-bagian di bawah ini menjelaskan tiap langkah secara terpisah —
+  berguna saat memasang pertama kali atau mencari kesalahan. Untuk
+  pemakaian sehari-hari, cukup skrip 21 di atas.
 
 
 LANGKAH 0 — SIAPKAN (sekali per codespace, ~1 menit)
@@ -19,11 +38,11 @@ LANGKAH 0 — SIAPKAN (sekali per codespace, ~1 menit)
 
 LANGKAH 1 — MASUKKAN ZIP
 ------------------------
-  Upload zml-tulisan.zip ke folder /workspaces/zml (root repo), lalu:
+  Upload ZIP perbaikan ke folder /workspaces/zml (root repo), lalu:
 
   cd /workspaces/zml
-  unzip -qo zml-tulisan.zip
-  rm -f zml-tulisan.zip
+  unzip -qo <nama-zip-yang-anda-unduh>
+  rm -f <nama-zip-yang-anda-unduh>
 
   git status --short      # lihat apa yang berubah
   git add -A && git commit -m "kajian: generator tulisan" && git push
@@ -34,10 +53,10 @@ LANGKAH 1 — MASUKKAN ZIP
 
 LANGKAH 2 — TARUH DOCX
 ----------------------
-  mkdir -p tulisan/konsumsi
+  mkdir -p tulisan/konsumsi-halal
   # kalau berkas sudah ada di dalam codespace:
-  cp jalur/ke/berkas.docx tulisan/konsumsi/konsumsi-v1.docx
-  # kalau belum: seret berkas dari komputer ke folder tulisan/konsumsi
+  cp jalur/ke/berkas.docx tulisan/konsumsi-halal/konsumsi-halal-v1.docx
+  # kalau belum: seret berkas dari komputer ke folder tulisan/konsumsi-halal
   # di panel Explorer VS Code (atau klik kanan > Upload...)
 
   PENTING — NAMA FOLDER HARUS SAMA DENGAN ALAMAT YANG SUDAH TAYANG.
@@ -63,8 +82,8 @@ LANGKAH 2 — TARUH DOCX
        "tulisan/maqasid-syariah/maqasid-syariah-v1.docx"
 
   Aturan nama:  <sub>-v<N>.docx
-    tulisan/konsumsi/konsumsi-v1.docx  ->  /konsumsi/tulis/v1/
-    tulisan/konsumsi/konsumsi-v2.docx  ->  /konsumsi/tulis/v2/   (revisi)
+    tulisan/konsumsi-halal/konsumsi-halal-v1.docx  ->  /konsumsi-halal/tulis/v1/
+    tulisan/konsumsi-halal/konsumsi-halal-v2.docx  ->  /konsumsi-halal/tulis/v2/
     tulisan/riba/riba-v1.docx          ->  /riba/tulis/v1/
 
   Kalau lupa pola ini, skrip tetap jalan tapi versinya jadi v1 semua /
@@ -144,7 +163,7 @@ LANGKAH 6 — PRATINJAU LOKAL (opsional, sebelum push)
 
 MENAMBAH VERSI BARU NANTI
 -------------------------
-  cp hasil-revisi.docx tulisan/konsumsi/konsumsi-v3.docx
+  cp hasil-revisi.docx tulisan/konsumsi-halal/konsumsi-halal-v3.docx
   python3 scripts/20-tulis.py konsumsi
   git add -A && git commit -m "kajian: konsumsi v3" && git push
 
@@ -152,7 +171,7 @@ MENAMBAH VERSI BARU NANTI
 
 MENGHAPUS SEBUAH VERSI
 ----------------------
-  rm tulisan/konsumsi/konsumsi-v2.docx
+  rm tulisan/konsumsi-halal/konsumsi-halal-v2.docx
   python3 scripts/20-tulis.py konsumsi    # folder v2 dibersihkan + dilaporkan
   git add -A && git commit -m "kajian: tarik versi 2" && git push
 
@@ -251,7 +270,7 @@ URUTAN AMAN: SUMBER DULU, BARU HASIL SUSUNAN
   Versi skrip 17 sekarang MENYELAMATKAN folder <sub>/tulis/ sebelum membangun
   ulang, lalu mengembalikannya. Jadi urutan apa pun aman:
 
-    python3 scripts/17-bangun-kajian.py --statis
+    python3 scripts/17-bangun-kajian.py
     python3 scripts/20-tulis.py
 
   Di layar akan terlihat:
@@ -262,7 +281,7 @@ URUTAN AMAN: SUMBER DULU, BARU HASIL SUSUNAN
 
   Kalau ingin mengubah bahan sumber, urutan ini yang paling rapi:
     1) ganti ZIP di kajian-zip/
-    2) python3 scripts/17-bangun-kajian.py --statis
+    2) python3 scripts/17-bangun-kajian.py
     3) python3 scripts/20-tulis.py
     4) git add -A && git commit -m "kajian: perbarui sumber" && git push
 
@@ -283,7 +302,7 @@ MENGUBAH NAMA FILE ZIP (Sumber)
     kajian-zip/Konsumsi-Halal.zip
     tulisan/konsumsi-halal/konsumsi-halal-v1.docx
 
-  Lalu: python3 scripts/17-bangun-kajian.py --statis && python3 scripts/20-tulis.py
+  Lalu: python3 scripts/17-bangun-kajian.py && python3 scripts/20-tulis.py
 
 
 MERAPIKAN NAMA: /konsumsi  ->  /konsumsi-halal
@@ -349,7 +368,7 @@ KALAU PDF TIDAK BISA DIBUKA DARI WEB
     python3 scripts/23-pulihkan-sumber.py
 
     # 2. kalau PDF-nya masih ada tapi halaman sumber kosong:
-    python3 scripts/17-bangun-kajian.py --statis
+    python3 scripts/17-bangun-kajian.py
 
     # 3. hasil susunan (aman dijalankan kapan saja)
     python3 scripts/20-tulis.py
@@ -366,7 +385,7 @@ KALAU PDF TIDAK BISA DIBUKA DARI WEB
 
 URUTAN YANG DISARANKAN (supaya tidak terulang)
 ----------------------------------------------
-    python3 scripts/17-bangun-kajian.py --statis    # sumber dulu
+    python3 scripts/17-bangun-kajian.py    # sumber dulu
     python3 scripts/20-tulis.py                     # hasil susunan kemudian
 
   Kalau dibalik pun tidak merusak lagi: skrip 20 tidak akan menimpa halaman
@@ -381,15 +400,59 @@ MELIHAT DULU: ARTI PESAN SKRIP
      "total dipulihkan: 0.0 MB" itu wajar: mode --cek tidak menulis apa pun.
      Untuk benar-benar memulihkan, jalankan TANPA --cek.
 
-  python3 scripts/17-bangun-kajian.py --statis
+  python3 scripts/17-bangun-kajian.py
      "tidak ada ZIP di kajian-zip/"  -> berarti folder itu tidak ada di
      komputer ini. Kalau ZIP-nya ada (cek dengan: ls kajian-zip/), jalankan
      dari folder repo yang benar.
 
   KAPAN PERLU SKRIP 23, KAPAN TIDAK
      Kalau folder kajian-zip/ masih lengkap  -> TIDAK perlu skrip 23.
-         python3 scripts/17-bangun-kajian.py --statis
+         python3 scripts/17-bangun-kajian.py
          python3 scripts/20-tulis.py
 
      Skrip 23 hanya untuk keadaan berkas PDF sudah terhapus dari repo
      DAN ZIP aslinya tidak ada lagi di komputer ini.
+
+
+KENAPA PDF JADI "TIDAK TERSEDIA" — DAN CARA MENCEGAHNYA
+-------------------------------------------------------
+  Gejala:
+    - halaman sub tertulis "9 berkas PDF" tetapi daftar berkasnya kosong
+    - klik PDF -> 404 "Berkas tidak ditemukan"
+    - alamat PDF di halaman berbunyi /pustaka/kajian/...
+
+  Penyebab: skrip 17 dijalankan TANPA --statis. Dulu artinya "mode R2":
+  PDF tidak disalin ke situs, tautan diarahkan ke /pustaka/... (R2 belum
+  ada), dan folder berkas/ dikosongkan.
+
+  Sekarang TIDAK MUNGKIN TERULANG:
+    - mode statis adalah BAKU: cukup `python3 scripts/17-bangun-kajian.py`
+    - kalau `--r2` diminta, skrip memperingatkan dan tetap memakai mode
+      statis, supaya PDF tidak pernah hilang dari situs
+    - skrip 20 tidak membuat halaman sumber palsu untuk sub tanpa PDF;
+      ia hanya membuat /<sub>/tulis/ dan berhenti
+
+  ---> SELALU jalankan tanpa argumen, dalam urutan ini:
+
+      python3 scripts/17-bangun-kajian.py      # SUMBER (PDF)
+      python3 scripts/20-tulis.py              # HASIL SUSUNAN (DOCX)
+
+SUB YANG BELUM PUNYA ZIP
+------------------------
+  Tidak perlu ZIP untuk menampilkan hasil susunan. Contoh: tulisan/komitmen/
+  berisi DOCX, tetapi kajian-zip/ belum punya Komitmen.zip.
+
+  Yang terjadi (dan itu benar):
+    - /komitmen/tulis/ tetap dibuat dan bisa dibaca
+    - halaman /komitmen/ (sumber) TIDAK dibuat — tidak ada daftar palsu
+    - beranda menautkan kartu langsung ke /komitmen/tulis/
+
+  Begitu Anda menambahkan kajian-zip/Komitmen.zip dan menjalankan skrip 17,
+  halaman sumber muncul dan kartu beranda kembali ke /komitmen/.
+
+URUTAN LENGKAP SAAT MEMPERBARUI BAHAN
+-------------------------------------
+    # 1. taruh ZIP baru di kajian-zip/ dan DOCX baru di tulisan/<sub>/
+    python3 scripts/17-bangun-kajian.py
+    python3 scripts/20-tulis.py
+    git add -A && git commit -m "kajian: perbarui bahan" && git push

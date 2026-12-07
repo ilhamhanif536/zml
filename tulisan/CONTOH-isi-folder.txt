@@ -1,5 +1,1 @@
-Folder ini tempat Anda menaruh DOCX hasil susunan.
-
-  tulisan/konsumsi-halal/konsumsi-halal-v1.docx
-
-Setelah itu: python3 scripts/20-tulis.py
+Taruh DOCX di sini: tulisan/<sub>/<sub>-v<N>.docx

@@ -33,7 +33,11 @@ import zipfile
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARG = [a for a in sys.argv[1:] if not a.startswith("--")]
-MODE_STATIS = "--statis" in sys.argv          # PDF dititipkan ke dalam situs (tanpa R2)
+# DIAM-DIAM statis: PDF dititipkan ke dalam situs (tanpa R2).
+# R2 belum dikonfigurasi, jadi menjalankan skrip tanpa --statis pernah
+# menghasilkan tautan /pustaka/... yang 404 dan menghapus berkas sumber.
+# Untuk mode R2, tulis sendiri: --r2
+MODE_STATIS = "--r2" not in sys.argv
 BATAS_MB = 25                                  # batas berkas Cloudflare Pages
 SUMBER_ZIP = ARG[0] if ARG else os.path.join(AKAR, "kajian-zip")
 EKSTRAK = os.path.join(AKAR, "_kajian")
@@ -42,7 +46,7 @@ SITUS = os.path.join(AKAR, "sites", "kajian")
 DATA = os.path.join(SITUS, "data")
 META = os.path.join(AKAR, "data", "kajian.json")
 
-BASE_PDF = "/pustaka/kajian"          # mode R2 (default)
+BASE_PDF = "/pustaka/kajian"          # hanya dipakai bila --r2 diminta
 
 # ZIP yang lebih besar dari ini TIDAK dititipkan utuh ke situs.
 # Cloudflare Pages punya batas ~25 MB per berkas dan setiap build mengunduh
@@ -475,6 +479,15 @@ def main():
 
     print("==> membersihkan hasil sebelumnya (agar tidak menumpuk)")
     hasil, baris_csv = [], []
+
+    if not MODE_STATIS:
+        # Mode R2 belum dikonfigurasi: tautan /pustaka/... pasti 404.
+        # Daripada membuat situs rusak, bangun ulang dalam mode statis.
+        print("\n  !! mode R2 diminta (--r2), tetapi R2 belum dikonfigurasi.")
+        print("     Halaman akan dibangun ulang dalam mode statis agar PDF tetap")
+        print("     bisa dibuka dari web.")
+        globals()["MODE_STATIS"] = True
+        globals()["BASE_PDF"] = ""
 
     if modus_pulih:
         # ---- bangun ulang dari PDF yang sudah dititipkan ----

@@ -106,8 +106,8 @@ def main():
         dipakai = {info["zip"] for info in peta.values() if info["zip"]}
         kurang = [info["zip"] for info in peta.values() if info["zip"] and info["zip"] not in ada]
         if kurang:
-            print(f"  catatan: ZIP ini belum ada di kajian-zip/: {', '.join(kurang)}")
-            kerja += 1
+            print(f"  info: ZIP ini belum ada di kajian-zip/: {', '.join(kurang)}")
+            print("         (tidak masalah kalau sub itu memang belum disiapkan)")
         lain = ada - dipakai
         if lain:
             print(f"  catatan: ZIP ini tidak dipetakan di sub-bahasan/: {', '.join(sorted(lain))}")

@@ -1,11 +1,23 @@
-CARA TERSINGKAT
-===============
-1) unzip -qo zml-kitab.zip && rm -f zml-kitab.zip
-   git add -A && git commit -m "kitab: tema terang + sumber" && git push
+CARA TERSINGKAT — SATU PERINTAH
+===============================
+1) taruh bahan:
+     ZIP  -> kajian-zip/<Nama>.zip
+     DOCX -> tulisan/<sub>/<sub>-v<N>.docx
 
-2) ./scripts/15-unggah-mudah.sh --hanya 13
-   -> ditanya token sekali, lalu unggah otomatis
-   -> setelah berhasil: ./scripts/15-unggah-mudah.sh   (semua)
+2) jalankan:
 
-3) Dashboard (sekali): Pages -> kitab-situs -> Settings -> Functions
-   R2 binding: PUSTAKA = zml-arsip  ->  Deployments -> Redeploy
+     python3 scripts/21-jalan-sekali.py
+
+   Skrip itu menjalankan berurutan: rapikan -> sumber (PDF) -> hasil susunan
+   (DOCX) -> beranda + sitemap. Kalau satu langkah gagal, ia berhenti dan
+   memberi tahu langkah mana.
+
+3) kirim:
+
+     git add -A && git commit -m "kajian: perbarui bahan" && git push
+
+   Tidak ada unggah manual, token, atau R2 binding.
+   Cloudflare Pages membangun sendiri setiap kali push.
+
+Kalau PDF tidak bisa dibuka atau build gagal:
+   CARA-KAJIAN.txt -> bagian MASALAH UMUM

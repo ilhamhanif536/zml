@@ -3,6 +3,23 @@ TULISAN TERSUSUN — kajian.zml.ai.id
 Mengubah DOCX (footnote Turabian 8) menjadi halaman baca per bab
 + PDF + DOCX untuk diunduh — dan bisa banyak VERSI per sub-bahasan.
 
+
+CARA TERCEPAT — SATU PERINTAH
+-----------------------------
+    # 1. taruh DOCX:  tulisan/<sub>/<sub>-v<N>.docx
+    python3 scripts/21-jalan-sekali.py
+    git add -A && git commit -m "kajian: perbarui bahan" && git push
+
+  Skrip 21 menjalankan rapikan -> sumber (17) -> hasil susunan (20)
+  -> beranda (19). Kalau hanya ingin DOCX saja:
+
+    python3 scripts/20-tulis.py
+
+  Ingat: skrip 20 TIDAK membuat halaman sumber. Sub yang belum punya PDF
+  hanya mendapat /<sub>/tulis/ (dan beranda tidak menautkannya). Karena itu
+  untuk sub baru, pakai skrip 21 — supaya keduanya dibuat sekaligus.
+
+
 PERSIAPAN (sekali per codespace, ~1 menit)
 ------------------------------------------
   sudo apt-get update && sudo apt-get install -y pandoc libreoffice-writer
@@ -10,35 +27,37 @@ PERSIAPAN (sekali per codespace, ~1 menit)
 
 LANGKAH
 -------
-1) unzip -qo zml-tulisan.zip
-   rm -f zml-tulisan.zip
-   git add -A && git commit -m "kajian: generator tulisan" && git push
+1) (hanya sekali) unzip ZIP perbaikan di folder repo, lalu hapus ZIP-nya:
+     unzip -qo <nama-zip-yang-anda-unduh> && rm -f <nama-zip-yang-anda-unduh>
+   (lewatkan bila scripts/20-tulis.py sudah ada — berarti sudah terpasang)
 
-2) taruh DOCX ke folder sub-bahasan, satu file satu versi:
+2) taruh DOCX ke folder tulisan/, satu berkas satu versi:
 
-     tulisan/konsumsi/konsumsi-v1.docx
-     tulisan/konsumsi/konsumsi-v2.docx
-     tulisan/riba/riba-v1.docx
+     tulisan/konsumsi-halal/konsumsi-halal-v1.docx
+     tulisan/konsumsi-halal/konsumsi-halal-v2.docx
+     tulisan/komitmen/komitmen-v1.docx
 
    Pola nama  = <sub>-v<N>.docx
-   <sub>      = alamat halaman (/konsumsi, /riba, ...)
+   <sub>      = alamat halaman (/konsumsi-halal, /komitmen, ...)
+                Kalau nama ZIP berbeda, lihat sub-bahasan/<alamat>.txt
    v<N>       = nomor versi; v1 = paling awal, v2 = revisi, dst.
 
-3) python3 scripts/20-tulis.py
+3) python3 scripts/21-jalan-sekali.py      (disarankan: sekaligus sumber)
+   atau: python3 scripts/20-tulis.py       (hanya hasil susunan)
    git add -A && git commit -m "kajian: hasil susunan" && git push
 
-   (jalankan hanya untuk satu sub-bahasan: python3 scripts/20-tulis.py konsumsi)
+   (satu sub saja: python3 scripts/20-tulis.py konsumsi-halal)
 
 HASIL — SUMBER DAN HASIL DIPISAH
 --------------------------------
-  /konsumsi/                       SUMBER: PDF/berkas asli (halaman sub-bahasan)
-  /konsumsi/tulis/                 HASIL: daftar semua versi
-  /konsumsi/tulis/v1/              daftar isi versi 1
-  /konsumsi/tulis/v1/01-.../       satu halaman per bab (ada navigasi ← →)
-  /konsumsi/tulis/v1/lengkap.html  semua bab dalam satu halaman
-  /konsumsi/tulis/v1/berkas/konsumsi-v1.pdf    PDF
-  /konsumsi/tulis/v1/berkas/konsumsi-v1.docx   DOCX asli
-  /konsumsi/tulis/v2/...           idem untuk versi 2 (tidak menimpa v1)
+  /konsumsi-halal/                       SUMBER: PDF asli (halaman sub-bahasan)
+  /konsumsi-halal/tulis/                 HASIL: daftar semua versi
+  /konsumsi-halal/tulis/v1/              daftar isi versi 1
+  /konsumsi-halal/tulis/v1/01-.../       satu halaman per bab (navigasi ← →)
+  /konsumsi-halal/tulis/v1/lengkap.html  semua bab dalam satu halaman
+  /konsumsi-halal/tulis/v1/berkas/konsumsi-halal-v1.pdf    PDF
+  /konsumsi-halal/tulis/v1/berkas/konsumsi-halal-v1.docx   DOCX asli
+  /konsumsi-halal/tulis/v2/...           idem versi 2 (tidak menimpa v1)
 
 Jadi: sumber tetap di /<sub>/, hasil susunan selalu di /<sub>/tulis/<versi>/.
 Versi lama tidak pernah tertimpa dan tidak pernah dihapus.
@@ -46,8 +65,8 @@ Versi lama tidak pernah tertimpa dan tidak pernah dihapus.
 AMAN (tidak menimpa apa pun)
 -----------------------------
 - Menambah v3 hanya menambah folder /tulis/v3/ — v1 dan v2 tetap utuh.
-- Mengganti isi konsumsi-v2.docx lalu menjalankan ulang hanya menulis ulang v2.
-- Kalau konsumsi-v2.docx DIHAPUS dari folder tulisan/, jalankan ulang skrip:
+- Mengganti isi konsumsi-halal-v2.docx lalu menjalankan ulang hanya menulis ulang v2.
+- Kalau konsumsi-halal-v2.docx DIHAPUS dari folder tulisan/, jalankan ulang skrip:
   folder /tulis/v2/ dibersihkan (dan dilaporkan di layar).
 - Beranda kajian hanya diberi penanda "Hasil susunan · N versi";
   halaman sumber /<sub>/ hanya disisipi satu tombol "Hasil susunan →".
@@ -87,4 +106,5 @@ CATATAN TEKNIS
 - Pedoman: judul bab di DOCX memakai style Heading 1.
 - Catatan kaki Turabian dipertahankan; nomor diulang per bab (1..n).
 - Batas 25 MB per berkas untuk Cloudflare Pages.
+- Sub tanpa PDF sumber: halaman sumber tidak dibuat, /<sub>/tulis/ tetap ada.
 - Skrip ini idempoten: dijalankan berapa kali pun, hasilnya sama.
