@@ -186,9 +186,26 @@ def baca_peta_sub():
 
 
 def slug_zip(zipnya, peta):
-    """Slug halaman untuk sebuah berkas ZIP."""
+    """Slug halaman untuk sebuah berkas ZIP.
+
+    Dicocokkan berurutan:
+      1. nama berkas persis seperti di sub-bahasan/*.txt
+      2. nama tanpa tanda baca ("Konsumsi-Halal" == "KonsumsiHalal")
+      3. alamat yang ditulis di .txt sama dengan nama ZIP
+    Kalau tidak ada yang cocok, nama ZIP dipakai apa adanya.
+    """
+    def kunci(x):
+        x = os.path.splitext(x)[0] if x.lower().endswith(".zip") else x
+        return re.sub(r"[^a-z0-9]", "", x.lower())
+
     for alamat, info in peta.items():
         if info["zip"] and info["zip"].lower() == zipnya.lower():
+            return alamat
+    for alamat, info in peta.items():
+        if info["zip"] and kunci(info["zip"]) == kunci(zipnya):
+            return alamat
+    for alamat in peta:
+        if kunci(alamat) == kunci(zipnya):
             return alamat
     return slugify(os.path.splitext(zipnya)[0])
 
@@ -376,16 +393,29 @@ def baca_meta():
 
 
 def main():
-    if not os.path.isdir(SUMBER_ZIP):
-        print(f"!! folder ZIP tidak ada: {SUMBER_ZIP}")
-        print("   buat folder itu dan taruh ZIP sub-bahasan di dalamnya, mis.:")
-        print("   kajian-zip/konsumsi.zip  kajian-zip/produksi.zip")
-        sys.exit(1)
+    os.makedirs(SITUS, exist_ok=True)
+    zipnya = []
+    if os.path.isdir(SUMBER_ZIP):
+        zipnya = sorted(f for f in os.listdir(SUMBER_ZIP) if f.lower().endswith(".zip"))
+    else:
+        print(f"   catatan: folder ZIP tidak ada ({os.path.basename(SUMBER_ZIP)}/)")
+        print("   itu wajar bila bahan sudah diekstrak ke sites/kajian/<sub>/berkas/.")
 
-    zipnya = sorted(f for f in os.listdir(SUMBER_ZIP) if f.lower().endswith(".zip"))
+    # Kalau tidak ada ZIP, tapi PDF sudah dititipkan di sites/kajian/<sub>/berkas/,
+    # halaman sumber tetap bisa dibangun ulang dari berkas yang ada.
+    # Ini penting setelah ZIP dihapus dari git atau saat memulihkan.
+    modus_pulih = False
     if not zipnya:
-        print(f"!! tidak ada .zip di {SUMBER_ZIP}")
-        sys.exit(1)
+        ada_pdf = [nama for nama in os.listdir(SITUS)
+                   if os.path.isdir(os.path.join(SITUS, nama, "berkas"))
+                   and any(f.lower().endswith(".pdf")
+                           for f in os.listdir(os.path.join(SITUS, nama, "berkas")))]
+        if not ada_pdf:
+            print(f"!! tidak ada .zip di {SUMBER_ZIP} dan tidak ada PDF di situs")
+            sys.exit(1)
+        modus_pulih = True
+        print("==> tidak ada ZIP di kajian-zip/: membangun ulang dari PDF "
+              "yang sudah ada di sites/kajian/")
 
     meta = baca_meta()
     peta_meta = {m["slug"]: m for m in meta.get("sub_bahasan", [])}
@@ -400,12 +430,17 @@ def main():
     # PENTING: hasil susunan (skrip 20) ada di <sub>/tulis/ dan TIDAK BOLEH
     # ikut terhapus. Dulu seluruh folder sub dihapus, sehingga setiap kali
     # skrip 17 dijalankan ulang, semua halaman baca + PDF + DOCX hasil
-    # susunan hilang. Sekarang folder <sub>/tulis/ diselamatkan lebih dulu,
-    # lalu dikembalikan setelah halaman sumber dibuat ulang.
-    # alamat yang akan dibangun ulang pada jalan kali ini
-    akan_dibangun = {slug_zip(z, peta_sub) for z in zipnya}
+    # susunan hilang. Sekarang isi <sub>/tulis/ tidak pernah disentuh.
+    #
+    # Alamat yang akan dibangun ulang pada jalan kali ini:
+    if modus_pulih:
+        akan_dibangun = {nama for nama in os.listdir(SITUS)
+                         if os.path.isdir(os.path.join(SITUS, nama, "berkas"))
+                         and any(f.lower().endswith(".pdf")
+                                 for f in os.listdir(os.path.join(SITUS, nama, "berkas")))}
+    else:
+        akan_dibangun = {slug_zip(z, peta_sub) for z in zipnya}
 
-    selamat = {}
     for nama in os.listdir(SITUS):
         sub = os.path.join(SITUS, nama)
         if not os.path.isdir(sub):
@@ -420,25 +455,19 @@ def main():
             print(f"    {nama}: tidak ada ZIP sumbernya di "
                   f"{os.path.basename(SUMBER_ZIP)}/ — dibiarkan apa adanya")
             continue
+        # JANGAN menghapus seluruh folder: hasil susunan (tulis/) harus tetap ada.
+        # Yang dibuang hanya hal-hal yang memang dibuat ulang oleh skrip ini.
         tulis = os.path.join(sub, "tulis")
+        for isi in list(os.listdir(sub)):
+            # tulis/ = hasil susunan (milik skrip 20)
+            # berkas/ = SUMBER pada modus pulih — tidak boleh dihapus
+            if isi == "tulis" or (modus_pulih and isi == "berkas"):
+                continue
+            jalur = os.path.join(sub, isi)
+            shutil.rmtree(jalur) if os.path.isdir(jalur) else os.remove(jalur)
         if os.path.isdir(tulis):
-            cadangan = os.path.join(EKSTRAK, "_tulis", nama)
-            os.makedirs(os.path.dirname(cadangan), exist_ok=True)
-            if os.path.isdir(cadangan):
-                shutil.rmtree(cadangan)
-            shutil.copytree(tulis, cadangan)
-            selamat[nama] = cadangan
-            jumlah = sum(len(f) for _, _, f in os.walk(cadangan))
-            print(f"    hasil susunan {nama}: {jumlah} berkas diselamatkan")
-        if os.path.isdir(os.path.join(sub, "tulis")) and nama not in selamat:
-            print(f"    !! {nama}/tulis/ TIDAK DISENTUH (tidak bisa dicadangkan)")
-            for isi in os.listdir(sub):
-                if isi == "tulis":
-                    continue
-                jalur = os.path.join(sub, isi)
-                shutil.rmtree(jalur) if os.path.isdir(jalur) else os.remove(jalur)
-            continue
-        shutil.rmtree(sub)
+            jumlah = sum(len(f) for _, _, f in os.walk(tulis))
+            print(f"    hasil susunan {nama}: {jumlah} berkas dipertahankan")
 
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(UNGGAH, exist_ok=True)
@@ -446,6 +475,54 @@ def main():
 
     print("==> membersihkan hasil sebelumnya (agar tidak menumpuk)")
     hasil, baris_csv = [], []
+
+    if modus_pulih:
+        # ---- bangun ulang dari PDF yang sudah dititipkan ----
+        for urut, slug in enumerate(sorted(akan_dibangun), start=1):
+            folder = os.path.join(SITUS, slug, "berkas")
+            if not os.path.isdir(folder):
+                print(f"  {urut:>2}. {slug:<22}  (folder berkas/ tidak ada — dilewati)")
+                continue
+            daftar = sorted(f for f in os.listdir(folder) if f.lower().endswith(".pdf"))
+            if not daftar:
+                print(f"  {urut:>2}. {slug:<22}  (tidak ada PDF — dilewati)")
+                continue
+            m = peta_meta.get(slug, {})
+            judul = ((peta_sub.get(slug) or {}).get("judul")
+                     or m.get("judul") or judul_otomatis(slug))
+            pdfs = []
+            for b in daftar:
+                ukuran = os.path.getsize(os.path.join(folder, b))
+                pdfs.append({"nama": b, "rel": b, "ukuran": ukuran,
+                             "ukuran_enak": ukuran_enak(ukuran),
+                             "halaman": halaman_pdf(os.path.join(folder, b))})
+                baris_csv.append({
+                    "sub_bahasan": judul, "slug": slug, "berkas": b,
+                    "ukuran": ukuran_enak(ukuran), "halaman": "",
+                    "alamat": f"berkas/{b}", "sumber": m.get("sumber", ""),
+                })
+            paket = pecah_zip(folder, os.path.join(SITUS, slug, "_paket"),
+                              BATAS_PECAH_MB * 1024 * 1024)
+            total = sum(x["ukuran"] for x in pdfs)
+            hal = sum(x["halaman"] or 0 for x in pdfs) or None
+            hasil.append({
+                "urut": urut, "slug": slug, "judul": judul,
+                "deskripsi": m.get("deskripsi", ""),
+                "berkas": pdfs, "jumlah": len(pdfs),
+                "halaman": hal, "ukuran": total,
+                "ukuran_enak": ukuran_enak(total),
+                "zip": paket[0] if paket else "", "zip_ukuran": total,
+                "alamat_pdf": "berkas", "alamat_zip": paket[0] if paket else "",
+                "zip_ukuran_enak": ukuran_enak(
+                    sum(os.path.getsize(os.path.join(SITUS, slug, p)) for p in paket)),
+                "zip_bagian": paket,
+                "sumber": m.get("sumber", ""),
+            })
+            print(f"  {urut:>2}. {slug:<22} {len(pdfs):>2} PDF  {ukuran_enak(total):>9}")
+
+        buat_halaman(hasil, baris_csv)
+        return
+
     for urut, nama_zip in enumerate(zipnya, start=1):
         asal = os.path.join(SUMBER_ZIP, nama_zip)
         slug = slug_zip(nama_zip, peta_sub)
@@ -507,15 +584,17 @@ def main():
             tujuan_paket = os.path.join(SITUS, slug, "_paket.zip")
             if os.path.exists(tujuan_paket):
                 os.remove(tujuan_paket)
-            if os.path.getsize(asal) <= BATAS_TITIP_ZIP_MB * 1024 * 1024:
-                shutil.copy2(asal, tujuan_paket)
-                paket = ["_paket.zip"]
+            # Di mode statis, JANGAN pernah menyalin ZIP asli: isinya bisa
+            # 58 MB walau PDF-nya hanya 12 MB, dan Pages menolak berkas
+            # > 25 MiB. ZIP selalu dibuat ulang dari folder berkas/.
+            paket = pecah_zip(os.path.join(SITUS, slug, "berkas"),
+                              os.path.join(SITUS, slug, "_paket"),
+                              BATAS_PECAH_MB * 1024 * 1024)
+            ukuran = sum(os.path.getsize(os.path.join(SITUS, slug, p)) for p in paket)
+            if len(paket) == 1:
+                print(f"     ZIP dibuat dari PDF: {paket[0]} ({ukuran/1048576:.1f} MB)")
             else:
-                paket = pecah_zip(os.path.join(SITUS, slug, "berkas"),
-                                  os.path.join(SITUS, slug, "_paket"),
-                                  BATAS_PECAH_MB * 1024 * 1024)
-                ukuran = sum(os.path.getsize(os.path.join(SITUS, slug, p)) for p in paket)
-                print(f"     {nama_zip} besar -> {len(paket)} bagian ZIP PDF "
+                print(f"     ZIP dipecah {len(paket)} bagian "
                       f"(total {ukuran/1048576:.1f} MB, tiap bagian < {BATAS_PECAH_MB} MB)")
             alamat_pdf = "berkas"
 
@@ -550,6 +629,11 @@ def main():
         print(f"  {urut:>2}. {slug:<22} {len(pdfs):>2} PDF  {ukuran_enak(total_ukuran):>9}"
               f"  {('±' + str(total_hal) + ' hlm') if total_hal else ''}")
 
+    buat_halaman(hasil, baris_csv)
+
+
+def buat_halaman(hasil, baris_csv):
+    """Tulis data, katalog, dan semua halaman dari daftar hasil."""
     # ---------- data ----------
     json.dump({"dibuat_otomatis": True, "sub_bahasan": hasil},
               open(os.path.join(DATA, "kajian.json"), "w"), ensure_ascii=False, indent=1)
@@ -597,8 +681,7 @@ def main():
         if h["sumber"]:
             satu += f'<div class="kotak"><b>Sumber.</b> <a href="{html.escape(h["sumber"])}" target="_blank" rel="noopener">{html.escape(h["sumber"])}</a></div>'
         # kalau sub ini punya hasil susunan (skrip 20), beri jalan ke sana
-        if os.path.isdir(os.path.join(SITUS, h["slug"], "tulis")) or \
-                selamat.get(h["slug"]):
+        if os.path.isdir(os.path.join(SITUS, h["slug"], "tulis")):
             tautan = ('<div class="baris-btn" style="margin:22px 0">'
                       '<a class="btn" href="tulis/">Hasil susunan →</a></div>')
             if "</main>" in satu:
@@ -609,16 +692,6 @@ def main():
         os.makedirs(os.path.join(SITUS, h["slug"]), exist_ok=True)
         open(os.path.join(SITUS, h["slug"], "index.html"), "w").write(satu)
         open(os.path.join(SITUS, h["slug"], ".dibuat-skrip-17"), "w").write("dibuat otomatis\n")
-
-        # kembalikan hasil susunan yang diselamatkan di awal
-        cadangan = selamat.get(h["slug"])
-        if cadangan and os.path.isdir(cadangan):
-            tujuan_tulis = os.path.join(SITUS, h["slug"], "tulis")
-            if os.path.isdir(tujuan_tulis):
-                shutil.rmtree(tujuan_tulis)
-            shutil.copytree(cadangan, tujuan_tulis)
-            jumlah = sum(len(f) for _, _, f in os.walk(tujuan_tulis))
-            print(f"    hasil susunan {h['slug']}: dipulihkan ({jumlah} berkas)")
 
     # ---------- nama kembar: buang berkas yang isinya duplikat ----------
     # (mis. B02_al-Ghazali_X.pdf dan B-02_al-Ghazali_X.pdf)

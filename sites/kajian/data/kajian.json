@@ -42,10 +42,13 @@
    "ukuran_enak": "26.4 MB",
    "zip": "_paket.zip",
    "zip_ukuran": 27088705,
-   "alamat_pdf": "/pustaka/kajian/fenomenologi-sosial-schutz",
-   "alamat_zip": "/pustaka/kajian/fenomenologi-sosial-schutz/_paket.zip",
-   "zip_ukuran_enak": "25.8 MB",
-   "zip_bagian": [],
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "26.4 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip"
+   ],
    "sumber": ""
   },
   {
@@ -103,10 +106,13 @@
    "ukuran_enak": "29.1 MB",
    "zip": "_paket.zip",
    "zip_ukuran": 34514169,
-   "alamat_pdf": "/pustaka/kajian/fikih-konsumsi-al-ghazali",
-   "alamat_zip": "/pustaka/kajian/fikih-konsumsi-al-ghazali/_paket.zip",
-   "zip_ukuran_enak": "32.9 MB",
-   "zip_bagian": [],
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "29.1 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip"
+   ],
    "sumber": ""
   },
   {
@@ -304,10 +310,15 @@
    "ukuran_enak": "62.2 MB",
    "zip": "_paket.zip",
    "zip_ukuran": 64684565,
-   "alamat_pdf": "/pustaka/kajian/hukum-keluarga-islam",
-   "alamat_zip": "/pustaka/kajian/hukum-keluarga-islam/_paket.zip",
-   "zip_ukuran_enak": "61.7 MB",
-   "zip_bagian": [],
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "62.2 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip",
+    "_paket-4.zip"
+   ],
    "sumber": ""
   },
   {
@@ -386,10 +397,15 @@
    "ukuran_enak": "58.3 MB",
    "zip": "_paket.zip",
    "zip_ukuran": 59165801,
-   "alamat_pdf": "/pustaka/kajian/konsumsi-halal",
-   "alamat_zip": "/pustaka/kajian/konsumsi-halal/_paket.zip",
-   "zip_ukuran_enak": "56.4 MB",
-   "zip_bagian": [],
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "58.3 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip",
+    "_paket-4.zip"
+   ],
    "sumber": ""
   },
   {
@@ -475,10 +491,14 @@
    "ukuran_enak": "41.6 MB",
    "zip": "_paket.zip",
    "zip_ukuran": 45173312,
-   "alamat_pdf": "/pustaka/kajian/maqasid-syariah",
-   "alamat_zip": "/pustaka/kajian/maqasid-syariah/_paket.zip",
-   "zip_ukuran_enak": "43.1 MB",
-   "zip_bagian": [],
+   "alamat_pdf": "berkas",
+   "alamat_zip": "_paket.zip",
+   "zip_ukuran_enak": "41.6 MB",
+   "zip_bagian": [
+    "_paket-1.zip",
+    "_paket-2.zip",
+    "_paket-3.zip"
+   ],
    "sumber": ""
   }
  ]

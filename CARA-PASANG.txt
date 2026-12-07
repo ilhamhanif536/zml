@@ -331,3 +331,65 @@ UKURAN ZIP DAN BUILD CLOUDFLARE
   Bahan mentah di kajian-zip/ TIDAK disimpan di git (lihat .gitignore).
   Isinya sudah ada di sites/kajian/<sub>/berkas/. Berkas ZIP aslinya tetap
   ada di komputer; yang berhenti hanyalah pelacakan git-nya.
+
+
+KALAU PDF TIDAK BISA DIBUKA DARI WEB
+------------------------------------
+  Gejalanya: di halaman sub-bahasan tertulis "0 berkas" / "tidak tersedia",
+  atau alamat PDF-nya berbunyi 404 "Berkas tidak ditemukan".
+
+  Penyebab tersering: skrip 20 pernah membuat halaman sumber kosong karena
+  halaman aslinya sudah terhapus, atau skrip 17 dijalankan di Codespace baru
+  yang tidak punya folder kajian-zip/.
+
+  Perbaikannya berurutan:
+
+    # 1. pulihkan PDF yang hilang dari riwayat git (butuh repo, bukan ZIP)
+    python3 scripts/23-pulihkan-sumber.py --cek       # lihat dulu
+    python3 scripts/23-pulihkan-sumber.py
+
+    # 2. kalau PDF-nya masih ada tapi halaman sumber kosong:
+    python3 scripts/17-bangun-kajian.py --statis
+
+    # 3. hasil susunan (aman dijalankan kapan saja)
+    python3 scripts/20-tulis.py
+
+    # 4. kirim
+    git add -A && git commit -m "kajian: pulihkan berkas sumber" && git push
+
+  Skrip 17 sekarang bisa bekerja TANPA kajian-zip/: kalau folder itu tidak ada
+  tetapi PDF sudah ada di sites/kajian/<sub>/berkas/, halaman sumber dibangun
+  ulang dari berkas yang ada. Pesannya:
+
+      ==> tidak ada ZIP di kajian-zip/: membangun ulang dari PDF yang sudah ada
+        1. konsumsi-halal          9 PDF     58.3 MB
+
+URUTAN YANG DISARANKAN (supaya tidak terulang)
+----------------------------------------------
+    python3 scripts/17-bangun-kajian.py --statis    # sumber dulu
+    python3 scripts/20-tulis.py                     # hasil susunan kemudian
+
+  Kalau dibalik pun tidak merusak lagi: skrip 20 tidak akan menimpa halaman
+  sumber yang sudah memuat tautan PDF, dan akan memberi peringatan bila
+  halaman sumber kosong padahal PDF-nya ada.
+
+
+MELIHAT DULU: ARTI PESAN SKRIP
+------------------------------
+  python3 scripts/23-pulihkan-sumber.py --cek    -> LIHAT SAJA
+     Baris "(cek) nama.pdf" berarti berkas itu AKAN dipulihkan.
+     "total dipulihkan: 0.0 MB" itu wajar: mode --cek tidak menulis apa pun.
+     Untuk benar-benar memulihkan, jalankan TANPA --cek.
+
+  python3 scripts/17-bangun-kajian.py --statis
+     "tidak ada ZIP di kajian-zip/"  -> berarti folder itu tidak ada di
+     komputer ini. Kalau ZIP-nya ada (cek dengan: ls kajian-zip/), jalankan
+     dari folder repo yang benar.
+
+  KAPAN PERLU SKRIP 23, KAPAN TIDAK
+     Kalau folder kajian-zip/ masih lengkap  -> TIDAK perlu skrip 23.
+         python3 scripts/17-bangun-kajian.py --statis
+         python3 scripts/20-tulis.py
+
+     Skrip 23 hanya untuk keadaan berkas PDF sudah terhapus dari repo
+     DAN ZIP aslinya tidak ada lagi di komputer ini.

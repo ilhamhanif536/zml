@@ -118,8 +118,13 @@ def sub_kanonik(sub: str) -> str:
     # peta manual (sub-bahasan/*.txt) menang atas tebakan: di situlah
     # ditulis bahwa ZIP Konsumsi.zip tayang di alamat /konsumsi-halal
     peta = baca_peta_sub()
+
+    def kunci_zip(x):
+        return re.sub(r"[^a-z0-9]", "", os.path.splitext(x)[0].lower())
+
     for alamat, info in peta.items():
-        if sub in (alamat, slugify(os.path.splitext(info.get("zip", ""))[0])):
+        kandidat = {alamat, slugify(os.path.splitext(info.get("zip", ""))[0])}
+        if sub in kandidat or kunci_zip(sub) == kunci_zip(info.get("zip", "")):
             if alamat in ada:
                 return alamat
 
@@ -693,6 +698,23 @@ ini. Berkas sumber ditambahkan lewat <code>scripts/17-bangun-kajian.py</code>.</
         return
 
     s = open(f, encoding="utf-8").read()
+
+    # PENJAGA: kalau folder berkas/ berisi PDF tetapi halaman ini tidak
+    # menautkannya, berarti halaman sumber sudah tertimpa halaman kosong
+    # (itu yang membuat PDF "tidak tersedia" dari web). JANGAN disunting;
+    # beri tahu pengguna untuk menjalankan skrip 17.
+    folder_berkas = os.path.join(d, "berkas")
+    if os.path.isdir(folder_berkas):
+        pdf = [x for x in os.listdir(folder_berkas) if x.lower().endswith(".pdf")]
+        # tautan PDF bisa relatif ("berkas/x.pdf") atau absolut ("/kajian/.../berkas/")
+        ada_tautan = ("berkas/" in s) or ("_paket" in s)
+        if pdf and not ada_tautan:
+            print(f"   !! sites/kajian/{sub}/index.html tidak memuat tautan berkas "
+                  f"padahal ada {len(pdf)} PDF")
+            print("      -> jalankan: python3 scripts/17-bangun-kajian.py --statis")
+            print("         (halaman sumber akan dibuat ulang lengkap dengan tautan PDF)")
+            return
+
     if 'href="tulis/"' in s or 'href="/' + sub + '/tulis/"' in s:
         return
     sisip = f'<div class="baris-btn" style="margin:22px 0">{tautan}</div>\n</main>'
